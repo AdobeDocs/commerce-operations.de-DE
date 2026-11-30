@@ -4,9 +4,9 @@ description: Dieser Unterabschnitt enthält eine detaillierte Beschreibung der P
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
-source-git-commit: 41f455b05b7afecd8a476188c3b723a8e02235a4
+source-git-commit: b46bc52dc5a1c8ba561b06eec55ef9590fe8e486
 workflow-type: tm+mt
-source-wordcount: '648'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # Überblick: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -35,6 +35,8 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: Behebt das Problem, dass ein neu registrierter Kunde, der dieselbe Adresse für Versand und Rechnungsstellung bei der ersten Bestellung verwendet, diese Adresse während des nächsten Checkouts zweimal aufgeführt sieht.
 1. **ACP2E-5254**: Es wird ein Problem behoben, bei dem Produkte, die zu einer Anforderungsliste hinzugefügt wurden, nicht angezeigt werden, wenn ein Kunde die Liste öffnet, bis der Cache gelöscht wurde.
 1. **ACP2E-5268**: Behebt das Problem, dass das Erstellen eines konfigurierbaren Produkts fehlschlägt, wenn **[!UICONTROL Enable Frontend Resize]** auf **[!UICONTROL No]** gesetzt ist.
+1. **ACP2E-3752**: Es wird das Problem behoben, dass bei der Verarbeitung von Produktimporten die `Undefined array key "apply_to"` ausgibt, wenn viele Produktimportvorgänge erstellt werden.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: Behebt das Problem, dass Kundinnen und Kunden beim Anmelden auf einen Fehler stoßen, wenn Kategorieberechtigungen aktiviert sind.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: Es wurde ein Problem behoben, bei dem die Verarbeitung von Produktimporten den Fehler auslöst *Warnung: Undefinierter Array-Schlüssel „apply_to“* wenn viele Produktimportvorgänge erstellt wurden.
 1. **ACP2E-5280**: Behebt das Problem, dass Kundinnen und Kunden beim Anmelden einen Fehler erhalten, während die **[!UICONTROL Category Permissions]** aktiviert ist.
 1. **ACP2E-5295**: Behebt das Problem, dass die parallele Neuindizierung von Produktpreisen mit dem Fehler `Fail in child process` fehlschlägt, wenn sie nach dem **[!UICONTROL Inventory]** Indexer im selben Prozess ausgeführt wird.
