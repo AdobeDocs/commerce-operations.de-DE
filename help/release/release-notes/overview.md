@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0266f36925944eeb0e05b1d778b9a32560e16d7f
+source-git-commit: a75b2c1611fe02259f78779641696859456c8008
 workflow-type: tm+mt
-source-wordcount: '545'
+source-wordcount: '569'
 ht-degree: 1%
 ---
 
@@ -30,12 +30,16 @@ Die nachstehende Tabelle enthält Versionshinweise und wichtige Informationen f�
 - [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/release-notes)
 - [Adobe Commerce Optimizer](https://experienceleague.adobe.com/de/docs/commerce/optimizer/release-notes)
 
+**Aktualisierungen der Dokumentation**
+
+Einen konsolidierten Index der letzten Aktualisierungen der Adobe Commerce-Dokumentation zu Experience League und der Adobe Developer-Site finden Sie unter [Aktualisierungen der Dokumentation](../documentation-updates.md).
+
 >[!ENDSHADEBOX]
 
 >[!TIP]
 >
->- Wenn Sie neu bei Adobe Commerce sind, lesen Sie die Themen [Unternehmensarchitektur](../../implementation-playbook/architecture/enterprise-blueprint.md) und [Über Adobe Commerce](https://experienceleague.adobe.com/de/docs/commerce-admin/start/about), um sich zu orientieren.
->- Informationen zu Upgrades finden Sie unter [Empfohlene &#x200B;](../../upgrade/resources/recommended-reading.md).
+>- Wenn Sie Adobe Commerce noch nicht kennen, lesen Sie die Themen [Unternehmensarchitektur](../../implementation-playbook/architecture/enterprise-blueprint.md) und [Informationen zu Adobe Commerce](https://experienceleague.adobe.com/de/docs/commerce-admin/start/about), um sich zu orientieren.
+>- Informationen zu Upgrades finden Sie unter [Empfohlenes Lesen](../../upgrade/resources/recommended-reading.md).
 
 <table>
   <tbody>
@@ -48,7 +52,7 @@ Die nachstehende Tabelle enthält Versionshinweise und wichtige Informationen f�
             <li><a href="security/overview.md">Sicherheitspatches</a></li>
             <li><a href="../lifecycle-policy.md">Lebenszyklusrichtlinie für Software</a></li>
             <li><a href="../security-enforcement-policy.md">Sicherheits- und Compliance-Hinweis</a></li>
-            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Adobe-Sicherheitsbulletins und -beratungen</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Adobe-Sicherheitsbulletins und -ratgeber</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-admin/b2b/release-notes.html?lang=de">B2B für Adobe Commerce</a></li>
           </ul>
         </td>
@@ -64,14 +68,14 @@ Die nachstehende Tabelle enthält Versionshinweise und wichtige Informationen f�
       </td>
     </tr>
     <tr>
-      <td><strong>Services für Adobe Commerce</strong>
+      <td><strong>Dienste für Adobe Commerce</strong>
         <p>Erfahren Sie mehr über die neuesten Verbesserungen und Innovationen bei Commerce-Services.</p>
           <ul>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-admin/customers/audience-activation">Audience Activation</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/catalog-service/release-notes">Katalog-Service</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/live-search/release-notes">Live Search</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/payment-services/release-notes">Zahlungsdienste</a></li>
-            <li><a href="https://experienceleague.adobe.com/de/docs/commerce/aem-assets-integration/release-notes">AEM Assets-Integration für Commerce/a&gt;</li>
+            <li><a href="https://experienceleague.adobe.com/de/docs/commerce/aem-assets-integration/release-notes">AEM Assets-Integration für Commerce</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/product-recommendations/release-notes">Produkt Recommendations</a></li>
             <li><a href="https://experienceleague.adobe.com/de/docs/commerce/saas-data-export/release-notes">SaaS-Datenexportdienst</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/user-guides/integration-services/saas">Commerce Services-Connector</a></li>
