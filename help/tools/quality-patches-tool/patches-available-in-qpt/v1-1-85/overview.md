@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
+source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
@@ -68,8 +68,8 @@ QPT v1.1.85 enthält die folgenden Patches:
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: Es wurde das Problem behoben, dass die Client-IP-Adresse nicht korrekt ermittelt wurde.
 1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: Es wird ein Problem behoben, bei dem die Unternehmensprofil- und die Admin-Kunden-Bearbeitungsseite einen Fehler anzeigen, wenn einer Firmenadresse, die ohne eine Region gespeichert wurde, später eine Region zu ihrem Land hinzugefügt wurde.
 1. **ACP2E-5124**: Behebt das Problem, dass die Schaltfläche **[!UICONTROL Import]** nach einem fehlgeschlagenen Validieren in den Validierungsergebnissen verfügbar bleibt, wenn **[!UICONTROL Validation Strategy]** auf **[!UICONTROL Stop on Error]** gesetzt ist.
-1. **AC-17456**: Es wurde ein Problem behoben, bei dem die Bearbeitung des Bereichs **[!UICONTROL Global]** auf der Seite **[!UICONTROL Design Configuration]** im Admin-Bedienfeld einen *HTTP 500*-Fehler in PHP 8.4 und 8.5 zurückgab.
-1. **ACP2E-5212**: Es wurde ein Problem behoben, bei dem **[!UICONTROL Quick Order]** Nicht-CSV-Dateien akzeptiert, die mit einer `.csv`-Erweiterung umbenannt wurden.
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: Es wurde ein Problem behoben, bei dem die Bearbeitung des globalen Bereichs auf der Seite „Design-Konfiguration“ im Admin-Bedienfeld einen HTTP-Fehler 500 in PHP 8.4 und 8.5 zurückgab.
+1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: Es wurde ein Problem behoben, bei dem **[!UICONTROL Quick Order]** Nicht-CSV-Dateien akzeptiert, die mit einer `.csv`-Erweiterung umbenannt wurden.
 1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: Es wird das Problem behoben, dass Keywords nach mehreren durch Leerzeichen oder Kommas getrennten Bestellnummern im Auftragsraster des Admin-Bedienfelds keine übereinstimmenden Bestellungen zurückgeben.
 1. **ACP2E-5354**: Es wurde ein Problem behoben, durch das die Aktualisierung eines Kunden über die REST-API dazu führte, dass ein mit einem Unternehmenskonto verknüpfter Kunde mehrmals im Admin-**[!UICONTROL Customers]**-Raster angezeigt wurde.
 1. **ACP2E-5208**: Es wird das Problem behoben, dass der Abschnitt **[!UICONTROL Requisition List]** bei jeder Seitennavigation der Storefront neu geladen wird, selbst wenn keine Änderungen vorgenommen wurden.
