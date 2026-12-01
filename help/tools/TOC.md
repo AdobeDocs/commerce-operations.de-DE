@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 73b960d8735c3bfc493bbafc77f0d5857ee047b2
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '11543'
+source-wordcount: '11555'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741: Beim Speichern eines verknüpften Produkts wird ein anderes Produkt aus der Storefront mit benutzerdefiniertem Lager ausgeblendet](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5088: Der beständige Warenkorb wird gelöscht, wenn die Kundensitzung abläuft](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124: Importschaltfläche in Validierungsergebnissen verfügbar nach fehlgeschlagener Validierung, wenn Validierungsstrategie bei Fehler angehalten ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456: HTTP 500-Fehler beim Bearbeiten des globalen Bereichs auf der Seite Design-Konfiguration in PHP 8.4 und 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
       - [ACP2E-5212: Schnellbestellung akzeptiert Nicht-CSV-Dateien, die mit der Erweiterung .csv umbenannt wurden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
