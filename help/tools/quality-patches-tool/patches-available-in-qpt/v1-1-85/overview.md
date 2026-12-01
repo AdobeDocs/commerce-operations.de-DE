@@ -24,34 +24,29 @@ feature_v2:
     internal-label: Shopping Cart
   - id: a507b1ed-4937-53da-97ae-57d36bd5b9e0
     internal-label: Price Rules
-  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
-    internal-label: Accounts
   - id: c4f010fa-1478-4300-a88d-706fbc036a7a
     internal-label: APIs and SDKs
   - id: 601e4abe-d9bf-58de-a779-32ed6794dcbe
     internal-label: Data Import/Export
-  - id: c18ed297-2187-4aec-affb-9d9654eca6fc
-    internal-label: Catalog management
-  - id: 125c1f49-aefd-5f34-a252-288937f95f6b
-    internal-label: Marketing Tools
+  - id: e9004f3c-09ae-5d24-acd2-fa0987fdb66e
+    internal-label: Companies
 subfeature_v2:
-  - id: f56d26ed-050b-4fb7-b29b-8e6e994e80a2
-    internal-label: B2B
   - id: e0ca0e7a-9738-48d1-b98b-615468ab4aaf
     internal-label: REST API
-  - id: 618ab558-d6ad-5352-99d6-d5702c6fdf80
-    internal-label: Tools and External Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: 98818099bc9c7a40bbcea5f3898dc88f574da13b
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
@@ -66,11 +61,11 @@ QPT v1.1.85 enthält die folgenden Patches:
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: Es wird das Problem behoben, dass gleichzeitige `customerCart` GraphQL-Abfragen oder `POST /V1/carts/mine` REST-Anfragen doppelte aktive Warenkörbe für Kunden erstellen, die noch keinen aktiven Warenkorb haben.
 1. **ACP2E-5088**: Behebt das Problem, dass der beständige Warenkorb eines Kunden gelöscht wird, wenn seine Sitzung abläuft.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: Es wurde das Problem behoben, dass die Client-IP-Adresse nicht korrekt ermittelt wurde.
-1. **ACP2E-5092**: Es wird ein Problem behoben, bei dem die Seite **[!UICONTROL Company Profile]** und die Admin-Kundenbearbeitungsseite einen Fehler anzeigen, wenn einer Firmenadresse, die ohne eine Region gespeichert wurde, später eine Region zu ihrem Land hinzugefügt wurde.
-1. **ACP2E-5124**: Behebt das Problem, dass die Schaltfläche **[!UICONTROL Import]** nach einem fehlgeschlagenen Validieren in den Validierungsergebnissen verfügbar bleibt, wenn **[!UICONTROL Validation Strategy]** auf **[!UICONTROL Stop on Error]** gesetzt ist.
-1. **AC-17456**: Es wurde ein Problem behoben, bei dem die Bearbeitung des Bereichs **[!UICONTROL Global]** auf der Seite **[!UICONTROL Design Configuration]** im Admin-Bedienfeld einen *HTTP 500*-Fehler in PHP 8.4 und 8.5 zurückgab.
-1. **ACP2E-5212**: Es wurde ein Problem behoben, bei dem **[!UICONTROL Quick Order]** Nicht-CSV-Dateien akzeptiert, die mit einer `.csv`-Erweiterung umbenannt wurden.
-1. **ACP2E-5300**: Es wird das Problem behoben, dass Keywords nach mehreren durch Leerzeichen oder Kommas getrennten Ordnungsnummern im Admin-Bedienfeld-**[!UICONTROL Orders]**-Raster keine übereinstimmenden Bestellungen zurückgeben.
+1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: Es wird ein Problem behoben, bei dem die Unternehmensprofil- und die Admin-Kunden-Bearbeitungsseite einen Fehler anzeigen, wenn einer Firmenadresse, die ohne eine Region gespeichert wurde, später eine Region zu ihrem Land hinzugefügt wurde.
+1. **[ACP2E-5124](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)**: Behebt das Problem, dass die Schaltfläche **[!UICONTROL Import]** nach einem fehlgeschlagenen Validieren in den Validierungsergebnissen verfügbar bleibt, wenn **[!UICONTROL Validation Strategy]** auf **[!UICONTROL Stop on Error]** gesetzt ist.
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: Es wurde ein Problem behoben, bei dem die Bearbeitung des globalen Bereichs auf der Seite „Design-Konfiguration“ im Admin-Bedienfeld einen HTTP-Fehler 500 in PHP 8.4 und 8.5 zurückgab.
+1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: Es wurde ein Problem behoben, bei dem **[!UICONTROL Quick Order]** Nicht-CSV-Dateien akzeptiert, die mit einer `.csv`-Erweiterung umbenannt wurden.
+1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: Es wird das Problem behoben, dass Keywords nach mehreren durch Leerzeichen oder Kommas getrennten Bestellnummern im Auftragsraster des Admin-Bedienfelds keine übereinstimmenden Bestellungen zurückgeben.
 1. **ACP2E-5354**: Es wurde ein Problem behoben, durch das die Aktualisierung eines Kunden über die REST-API dazu führte, dass ein mit einem Unternehmenskonto verknüpfter Kunde mehrmals im Admin-**[!UICONTROL Customers]**-Raster angezeigt wurde.
 1. **ACP2E-5208**: Es wird das Problem behoben, dass der Abschnitt **[!UICONTROL Requisition List]** bei jeder Seitennavigation der Storefront neu geladen wird, selbst wenn keine Änderungen vorgenommen wurden.
 

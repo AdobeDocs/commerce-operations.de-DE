@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: 73b960d8735c3bfc493bbafc77f0d5857ee047b2
 workflow-type: tm+mt
-source-wordcount: '11466'
+source-wordcount: '11543'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,11 @@ ht-degree: 0%
       - [ACP2E-4741: Beim Speichern eines verknüpften Produkts wird ein anderes Produkt aus der Storefront mit benutzerdefiniertem Lager ausgeblendet](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5124: Importschaltfläche in Validierungsergebnissen verfügbar nach fehlgeschlagener Validierung, wenn Validierungsstrategie bei Fehler angehalten ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
+      - [AC-17456: HTTP 500-Fehler beim Bearbeiten des globalen Bereichs auf der Seite Design-Konfiguration in PHP 8.4 und 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+      - [ACP2E-5212: Schnellbestellung akzeptiert Nicht-CSV-Dateien, die mit der Erweiterung .csv umbenannt wurden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
+      - [ACP2E-5300: Admin-Bedienfeld Bestellungen Raster-Keyword-Suche gibt keine Ergebnisse für mehrere Bestellnummern zurück](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+      - [ACP2E-5092: Firmenadresse ohne Region verursacht Fehler, nachdem Länderregion hinzugefügt wurde](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075: Kategoriebasierte Warenkorbpreisregel überragt dynamisch-preisgebundene Bundle-Kinder](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077: Gleichzeitige Abfragen von CustomerCart GraphQL oder POST-/V1/carts/mine-REST-Anfragen erstellen doppelte aktive Warenkörbe](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: Client-IP-Adresse wurde nicht korrekt ermittelt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
