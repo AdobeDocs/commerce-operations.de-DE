@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
+source-git-commit: b5fcab2851e57e0b195514dd987e32b4f1f7a972
 workflow-type: tm+mt
-source-wordcount: '11571'
+source-wordcount: '11584'
 ht-degree: 0%
 ---
 
@@ -53,7 +53,7 @@ ht-degree: 0%
   - [Verwaltete Warnhinweise für Adobe Commerce: Warnhinweis für CPU](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce-cpu-warning-alert.md)
 - Quality Patches Tool {#quality-patches-tool}
   - [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
-  - [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de){target="_blank"}
+  - [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
   - [Nutzung](quality-patches-tool/usage.md)
   - [Versionshinweise](quality-patches-tool/release-notes.md)
   - Im Quality Patches Tool verfügbare Patches {#patches-available-in-qpt}
@@ -901,8 +901,8 @@ ht-degree: 0%
       - [ACSD-67603: Sitemap-Generierung lange Verarbeitungszeiten für Produkte mit aktivierter Bildeinbindung](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67603.md)
       - [ACSD-67093: Beim Abrufen von Bestellungen über GraphQL mithilfe des Datumsbereichsfilters werden falsche Ergebnisse zurückgegeben](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67093.md)
       - [ACSD-67652: Bundle-Produktstatus, der in GraphQL-Aufrufen mit untergeordneten und übergeordneten Produkten als nicht vorrätig zurückgegeben wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67652.md)
-      - [ACSD-60624: Das Hochladen eines Bildes schlägt aufgrund leerer Inhalte in den Abschnitten „Bild“, „Banner“ und „Schieberegler“ in [!DNL Page Builder] fehl](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)
-      - [ACSD-67904: Bestellungen können nicht aufgegeben werden, wenn der Stadtname Ziffern (0-9), kaufmännisches Und-Zeichen (&amp;), Punkte (.) oder Klammern () enthält](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)
+      - [ACSD-60624: Das Hochladen eines Bildes schlägt aufgrund leerer Inhalte in den Abschnitten „Bild“, „Banner“ und „Schieberegler“ in [!DNL Page Builder]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md) fehl
+      - [ACSD-67904: Bestellungen können nicht aufgegeben werden, wenn der Stadtname Ziffern (0-9), kaufmännisches Und-Zeichen (&amp;), Punkte (.) oder Klammern ()](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md) enthält
       - [ACSD-67459: Produkte mit Beschreibungen, die länger als 65.536 Zeichen sind, können nicht importiert werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67459.md)
     - v1.1.72 {#v1-1-72}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.72](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-72/overview.md)
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741: Beim Speichern eines verknüpften Produkts wird ein anderes Produkt aus der Storefront mit benutzerdefiniertem Lager ausgeblendet](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208: Der Abschnitt „Anforderungsliste“ wird bei jeder Seitennavigation der Storefront ohne Änderungen neu geladen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
       - [ACP2E-5354: Firmenkonto-Kunde wird nach der REST-API-Aktualisierung mehrmals im Admin-Kundenraster angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088: Der beständige Warenkorb wird gelöscht, wenn die Kundensitzung abläuft](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124: Importschaltfläche in Validierungsergebnissen verfügbar nach fehlgeschlagener Validierung, wenn Validierungsstrategie bei Fehler angehalten ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
@@ -1147,7 +1148,7 @@ ht-degree: 0%
   - [Die Registerkarte „Warnhinweise“](observation-for-adobe-commerce/alerts-tab.md)
   - [Die Registerkarte WAF](observation-for-adobe-commerce/waf-tab.md)
   - [Die Registerkarte CDN](observation-for-adobe-commerce/cdn-tab.md)
-  - [Die Registerkarte  [!DNL RabbitMQ] &#x200B;](observation-for-adobe-commerce/rabbitmq-tab.md)
+  - [Die Registerkarte  [!DNL RabbitMQ] ](observation-for-adobe-commerce/rabbitmq-tab.md)
   - [Registerkarte „Cron“](observation-for-adobe-commerce/cron-tab.md)
   - [Registerkarte Indizierung](observation-for-adobe-commerce/indexing-tab.md)
   - [Die Registerkarte Schnellansicht](observation-for-adobe-commerce/oac-quickview-tab.md)
@@ -1175,6 +1176,6 @@ ht-degree: 0%
     - [Daten, die eine manuelle Migration erfordern](data-migration-tool/migrate-data/manual.md)
     - [Schritte nach der Datenmigration](data-migration-tool/migrate-data/post-migration.md)
   - Ressourcen {#resources}
-    - [Fehlerbehebung](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
+    - [Fehlerbehebung](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
     - [Changelog](https://github.com/magento/data-migration-tool/blob/2.4/CHANGELOG.md)
-- [Zurück zu den Betriebshandbüchern](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=de)
+- [Zurück zu den Betriebshandbüchern](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
