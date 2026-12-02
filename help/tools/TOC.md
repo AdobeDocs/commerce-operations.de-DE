@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 1927e71b2753fe6e790b6f8eb5984648ff95ff61
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11600'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,10 @@ ht-degree: 0%
       - [ACP2E-4929: Attributbeschriftungen auf der Seite Produkte vergleichen zeigen Übersetzungen aus einer anderen Shop-Ansicht anstelle der aktuellen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254: Produkte, die zur Anforderungsliste hinzugefügt wurden, werden erst angezeigt, wenn der Kunde die Liste öffnet, nachdem der Cache gelöscht wurde](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094: Seitenladevorgänge sind langsamer, wenn die Umgebungsvariable MAGENTO_DC_* festgelegt wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221: Der Indexer für Catalog-Produktberechtigungen dauert länger, wenn Quick Order in Installationen mit vielen Stores und Kundengruppen aktiviert ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
+      - [ACP2E-5185: Beim Verschieben einer Kategorie in der Kategoriestruktur wird ein Fehler angezeigt oder es dauert mehrere Minuten, wenn der Speicher viele URL-Neuschreibungen hat](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
       - [ACP2E-5146: Ein Admin-Benutzer, der auf bestimmte Websites beschränkt ist, kann keine Kunden löschen, wenn der Kunde dieselbe ID hat](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: Bei aktivierten Kategorieberechtigungen tritt beim Anmelden ein Fehler auf](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248: Admin-Benutzer ohne **[!UICONTROL Edit Product Status]**-Berechtigung siehe Veraltungsfehler auf **[!UICONTROL Add Product]**-Seite in PHP 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
