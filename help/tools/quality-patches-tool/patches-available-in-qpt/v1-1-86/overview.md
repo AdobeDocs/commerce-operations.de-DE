@@ -46,9 +46,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 53e6296c0925048f8dbdd394e7ffd436de7a84a3
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '655'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -72,12 +72,12 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**: Es wurde ein Problem behoben, bei dem beim Verschieben einer Kategorie in der Kategoriestruktur der Fehler „Es gab einen Fehler beim Verschieben einer Kategorie“ angezeigt wurde oder es mehrere Minuten dauert, bis der Vorgang abgeschlossen ist, wenn der Store viele URL-Neuschreibungen aufweist.
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: Es wird das Problem behoben, dass bestimmte REST-API-Anfragen in eine Endlosschleife geraten, wenn der Cache für EAV-Typen und -Attribute deaktiviert ist.
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**: Es wird das Problem behoben, dass beim Wechsel von **[!UICONTROL In-Store Delivery]** zu einer anderen Versandmethode die verknüpfte Speicheradresse nicht aus dem Warenkorb gelöscht wird.
+1. **[ACP2E-5254](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)**: Es wurde ein Problem behoben, bei dem Produkte, die zu einer Anforderungsliste hinzugefügt wurden, erst dann angezeigt wurden, wenn ein Kunde die Liste öffnet, bis der Cache gelöscht wurde.
 1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**: Es wurde ein Problem behoben, bei dem der **[!UICONTROL Catalog Product Permissions]**-Indexer erheblich länger dauert, wenn **[!UICONTROL Quick Order]** in Installationen mit vielen Stores und Kundengruppen aktiviert ist.
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: Es wurde das Problem behoben, dass Admin-Benutzer ohne die Berechtigung **[!UICONTROL Edit Product Status]** beim Öffnen der Seite **[!UICONTROL Add Product]** in PHP 8.5 den Fehler *null als Array-Offset* als veraltet ansehen.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: Es wird ein Problem behoben, bei dem ein neu registrierter Kunde, der dieselbe Adresse für den Versand und die Rechnungsstellung bei seiner ersten Bestellung verwendet, diese Adresse während seines nächsten Checkouts zweimal aufgeführt sieht.
-1. **ACP2E-5254**: Es wurde ein Problem behoben, bei dem Produkte, die zu einer Anforderungsliste hinzugefügt wurden, erst dann angezeigt wurden, wenn ein Kunde die Liste öffnet, bis der Cache gelöscht wurde.
 1. **ACP2E-5268**: Es wird das Problem behoben, dass das Erstellen eines konfigurierbaren Produkts fehlschlägt, wenn **[!UICONTROL Enable Frontend Resize]** auf **[!UICONTROL No]** gesetzt ist.
-1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: Es wurde das Problem behoben, dass Kundinnen und Kunden beim Anmelden auf einen Fehler stoßen, während **[!UICONTROL Category Permissions]** aktiviert ist.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: Es wurde ein Problem behoben, bei dem Kundinnen und Kunden beim Anmelden auf einen Fehler stoßen, während Kategorieberechtigungen aktiviert waren.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: Es wurde ein Problem behoben, bei dem die Verarbeitung von Produktimporten den Fehler auslöst *Warnung: Nicht definierter Array-Schlüssel „apply_to“*, wenn viele Produktimportvorgänge erstellt wurden.
 1. **ACP2E-5295**: Behebt das Problem, dass die parallele Neuindizierung von Produktpreisen mit dem Fehler `Fail in child process` fehlschlägt, wenn sie nach dem Indexer **[!UICONTROL Inventory]** im selben Prozess ausgeführt wird.
 1. **ACP2E-5298**: Es wurde das Problem behoben, dass Admin-Benutzer mit schreibgeschütztem Zugriff auf Warenkorbpreisregeln Gutscheincodes generieren oder löschen können.
