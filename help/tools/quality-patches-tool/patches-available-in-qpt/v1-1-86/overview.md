@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c5a467bfad3f5eb4e05cfbeb2a8f311e76675cca
+source-git-commit: 53e6296c0925048f8dbdd394e7ffd436de7a84a3
 workflow-type: tm+mt
 source-wordcount: '655'
 ht-degree: 0%
@@ -62,8 +62,8 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**: Es wurde ein Problem behoben, bei dem das Anzeigen oder Bearbeiten von **[!UICONTROL Category Permissions]** für eine Kategorie mit vielen Berechtigungen dazu führen kann, dass der Browser nicht mehr reagiert.
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**: Es wurde ein Problem behoben, bei dem beim Anzeigen oder Speichern einer RMA in der Admin-Liste die RMA-Nummer im Bericht **[!UICONTROL Action Logs]** nicht angezeigt wurde.
 1. **ACP2E-5057**: Es wurde ein Problem behoben, bei dem [!DNL GraphQL] Abfragen für Bundle-Produkte globale Preise für Bundle-Optionen anstelle von Website-spezifischen Preisen zurückgeben, wenn **[!UICONTROL Catalog Price Scope]** auf **[!UICONTROL Website]** gesetzt war.
+1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)**: Es wurde das Problem behoben, dass das Laden von Seiten erheblich langsamer war, wenn eine `MAGENTO_DC_*`-Umgebungsvariable festgelegt wurde.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: Es wird ein Problem behoben, bei dem die Nachricht Nicht verfügbar auf Lager nicht immer auf der Produktseite angezeigt wird, wenn der Warenkorb des Käufers bereits die volle verfügbare Menge enthält.
-1. **ACP2E-5094**: Es wurde das Problem behoben, dass das Laden von Seiten erheblich langsamer war, wenn eine `MAGENTO_DC_*`-Umgebungsvariable festgelegt wurde.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: Es wurde das Problem behoben, dass eine Kategorie-Merchandising-Regel UND-Bedingungen nicht mit einer Bedingung kombinieren kann, die einem von mehreren Werten entspricht.
 1. **[ACP2E-5134](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5134.md)**: Es wird ein Problem behoben, bei dem das Entfernen eines in einem Bundle enthaltenen Produkts aus dem freigegebenen Katalog eines Unternehmens das Bundle-Produkt im Warenkorb lässt und einen Fehler im Warenkorb und während des Checkouts verursacht.
 1. **[ACP2E-5118](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5118.md)**: Behebt das Problem, dass die Vorschau von [!DNL Page Builder] nicht gerendert wird, wenn der Cache von **[!UICONTROL Translations]** deaktiviert ist.
