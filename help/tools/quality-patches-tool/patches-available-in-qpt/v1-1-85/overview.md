@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '347'
 ht-degree: 0%
 ---
 
@@ -56,6 +56,8 @@ Dieser Unterabschnitt enthält eine detaillierte Beschreibung der Probleme, die 
 
 QPT v1.1.85 enthält die folgenden Patches:
 
+1. **[ACP2E-5354](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)**: Es wird ein Problem behoben, bei dem durch die Aktualisierung eines Kunden über die REST-API ein mit einem Unternehmenskonto verknüpfter Kunde mehrmals im Admin-Kundenraster angezeigt wird.
+1. **ACP2E-5208**: Es wird das Problem behoben, dass der Abschnitt **[!UICONTROL Requisition List]** bei jeder Seitennavigation der Storefront neu geladen wird, selbst wenn keine Änderungen vorgenommen wurden.
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: Es wird das Problem behoben, dass eine Regel mit einem festen Betrag im Warenkorb mit einer Kategoriebedingung fälschlicherweise einen Rabatt auf alle untergeordneten Elemente eines Dynamischer-Preis-Bundle-Produkts angewendet hat, wenn die Regel nur mit dem übergeordneten Bundle-Produkt übereinstimmt.
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: Es wird das Problem behoben, dass Attributbeschriftungen auf der Seite **[!UICONTROL Compare Products]** Übersetzungen aus einer anderen Store-Ansicht anstelle der aktuellen Store-Ansicht anzeigen.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: Es wird das Problem behoben, dass gleichzeitige `customerCart` GraphQL-Abfragen oder `POST /V1/carts/mine` REST-Anfragen doppelte aktive Warenkörbe für Kunden erstellen, die noch keinen aktiven Warenkorb haben.
