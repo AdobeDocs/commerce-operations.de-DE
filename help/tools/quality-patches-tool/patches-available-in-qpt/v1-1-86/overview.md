@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6b09a8b5a2eef10561a73804371faf8bf2aa1c56
+source-git-commit: b828cf66adadcf6ab9ac4c98a3dc8a487bf6dede
 workflow-type: tm+mt
 source-wordcount: '649'
 ht-degree: 0%
@@ -65,9 +65,9 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: Es wird ein Problem behoben, bei dem die Nachricht Nicht verfügbar auf Lager nicht immer auf der Produktseite angezeigt wird, wenn der Warenkorb des Käufers bereits die volle verfügbare Menge enthält.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: Es wurde das Problem behoben, dass eine Kategorie-Merchandising-Regel UND-Bedingungen nicht mit einer Bedingung kombinieren kann, die einem von mehreren Werten entspricht.
 1. **ACP2E-5094**: Es wurde das Problem behoben, dass das Laden von Seiten erheblich langsamer war, wenn eine `MAGENTO_DC_*`-Umgebungsvariable festgelegt wurde.
+1. **[ACP2E-5146](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)**: Es wurde ein Problem behoben, bei dem ein Admin-Benutzer, der auf bestimmte Websites beschränkt ist, keine Kunden löschen kann, wenn ein Kunde auf einer anderen Website dieselbe ID wie der Admin-Benutzer hat.
 1. **[ACP2E-5134](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5134.md)**: Es wird ein Problem behoben, bei dem das Entfernen eines in einem Bundle enthaltenen Produkts aus dem freigegebenen Katalog eines Unternehmens das Bundle-Produkt im Warenkorb lässt und einen Fehler im Warenkorb und während des Checkouts verursacht.
 1. **[ACP2E-5118](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5118.md)**: Behebt das Problem, dass die Vorschau von [!DNL Page Builder] nicht gerendert wird, wenn der Cache von **[!UICONTROL Translations]** deaktiviert ist.
-1. **ACP2E-5146**: Es wurde ein Problem behoben, bei dem ein Admin-Benutzer, der auf bestimmte Websites beschränkt ist, keine Kunden löschen kann, wenn ein Kunde auf einer anderen Website dieselbe ID wie der Admin-Benutzer hat.
 1. **[ACP2E-5176](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5176.md)**: Es wurde das Problem behoben, dass E-Commerce-Ereignisse, die über Google Tag Manager an Google Analytics 4 gesendet wurden, das Universal Analytics-Format verwenden und mehrere Checkout-Ereignisse auslassen.
 1. **ACP2E-5185**: Es wird ein Problem behoben, bei dem beim Verschieben einer Kategorie in der Kategoriestruktur der Fehler `There was a category move error` angezeigt wird oder es mehrere Minuten dauert, bis er abgeschlossen ist, wenn der Store viele URL-Neuschreibungen aufweist.
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: Es wird das Problem behoben, dass bestimmte REST-API-Anfragen in eine Endlosschleife geraten, wenn der Cache für EAV-Typen und -Attribute deaktiviert ist.
