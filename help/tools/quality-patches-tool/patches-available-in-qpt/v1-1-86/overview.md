@@ -44,7 +44,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3f9ccb1effcad7baa33ffd9c758b379950f84f1
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
 source-wordcount: '660'
 ht-degree: 0%
@@ -59,7 +59,7 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)**: Es wird das Problem behoben, dass beim Aktualisieren der Seite beim Erstellen einer Bestellung in Admin dieselbe SKU mehrmals hinzugefügt wird.
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**: Es wurde ein Problem behoben, bei dem das Anzeigen oder Bearbeiten von **[!UICONTROL Category Permissions]** für eine Kategorie mit vielen Berechtigungen dazu führen kann, dass der Browser nicht mehr reagiert.
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**: Es wurde ein Problem behoben, bei dem beim Anzeigen oder Speichern einer RMA in der Admin-Liste die RMA-Nummer im Bericht **[!UICONTROL Action Logs]** nicht angezeigt wurde.
-1. **ACP2E-5057**: Es wurde ein Problem behoben, bei dem [!DNL GraphQL] Abfragen für Bundle-Produkte globale Preise für Bundle-Optionen anstelle von Website-spezifischen Preisen zurückgeben, wenn **[!UICONTROL Catalog Price Scope]** auf **[!UICONTROL Website]** gesetzt war.
+1. **[ACP2E-5057](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)**: Es wurde ein Problem behoben, bei dem [!DNL GraphQL] Abfragen für Bundle-Produkte globale Preise für Bundle-Optionen anstelle von Website-spezifischen Preisen zurückgeben, wenn **[!UICONTROL Catalog Price Scope]** auf **[!UICONTROL Website]** gesetzt war.
 1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)**: Es wurde das Problem behoben, dass das Laden von Seiten erheblich langsamer war, wenn eine `MAGENTO_DC_*`-Umgebungsvariable festgelegt wurde.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: Es wird ein Problem behoben, bei dem die Nachricht Nicht verfügbar auf Lager nicht immer auf der Produktseite angezeigt wird, wenn der Warenkorb des Käufers bereits die volle verfügbare Menge enthält.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: Es wurde das Problem behoben, dass eine Kategorie-Merchandising-Regel UND-Bedingungen nicht mit einer Bedingung kombinieren kann, die einem von mehreren Werten entspricht.
@@ -77,7 +77,7 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **ACP2E-5268**: Es wird das Problem behoben, dass das Erstellen eines konfigurierbaren Produkts fehlschlägt, wenn **[!UICONTROL Enable Frontend Resize]** auf **[!UICONTROL No]** gesetzt ist.
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: Es wurde ein Problem behoben, bei dem Kundinnen und Kunden beim Anmelden auf einen Fehler stoßen, während Kategorieberechtigungen aktiviert waren.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: Es wurde ein Problem behoben, bei dem die Verarbeitung von Produktimporten den Fehler auslöst *Warnung: Nicht definierter Array-Schlüssel „apply_to“*, wenn viele Produktimportvorgänge erstellt wurden.
-1. **ACP2E-5295**: Behebt das Problem, dass die parallele Neuindizierung von Produktpreisen mit dem Fehler `Fail in child process` fehlschlägt, wenn sie nach dem Indexer **[!UICONTROL Inventory]** im selben Prozess ausgeführt wird.
+1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: Behebt das Problem, dass die parallele Neuindizierung von Produktpreisen mit dem Fehler `Fail in child process` fehlschlägt, wenn sie nach dem Indexer **[!UICONTROL Inventory]** im selben Prozess ausgeführt wird.
 1. **ACP2E-5298**: Es wurde das Problem behoben, dass Admin-Benutzer mit schreibgeschütztem Zugriff auf Warenkorbpreisregeln Gutscheincodes generieren oder löschen können.
 1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: Es wurde ein Problem behoben, bei dem das Aktualisieren eines Kundensegments mit einer **[!UICONTROL Total Number of Orders]**-Bedingung, die den **[!UICONTROL is not]**-Operator und den Wert von einem oder mehreren verwendet, mit dem Fehler *Unbekannter Operator* fehlschlug.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: Es wird das Problem behoben, dass Kundinnen und Kunden doppelte E-Mails zur Bestellbestätigung für dieselbe Bestellung erhalten.
