@@ -44,7 +44,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
+source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
 workflow-type: tm+mt
 source-wordcount: '660'
 ht-degree: 0%
@@ -78,7 +78,7 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: Es wurde ein Problem behoben, bei dem Kundinnen und Kunden beim Anmelden auf einen Fehler stoßen, während Kategorieberechtigungen aktiviert waren.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: Es wurde ein Problem behoben, bei dem die Verarbeitung von Produktimporten den Fehler auslöst *Warnung: Nicht definierter Array-Schlüssel „apply_to“*, wenn viele Produktimportvorgänge erstellt wurden.
 1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: Behebt das Problem, dass die parallele Neuindizierung von Produktpreisen mit dem Fehler `Fail in child process` fehlschlägt, wenn sie nach dem Indexer **[!UICONTROL Inventory]** im selben Prozess ausgeführt wird.
-1. **ACP2E-5298**: Es wurde das Problem behoben, dass Admin-Benutzer mit schreibgeschütztem Zugriff auf Warenkorbpreisregeln Gutscheincodes generieren oder löschen können.
+1. **[ACP2E-5298](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)**: Es wurde das Problem behoben, dass Admin-Benutzer mit schreibgeschütztem Zugriff auf Warenkorbpreisregeln Gutscheincodes generieren oder löschen können.
 1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: Es wurde ein Problem behoben, bei dem das Aktualisieren eines Kundensegments mit einer **[!UICONTROL Total Number of Orders]**-Bedingung, die den **[!UICONTROL is not]**-Operator und den Wert von einem oder mehreren verwendet, mit dem Fehler *Unbekannter Operator* fehlschlug.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: Es wird das Problem behoben, dass Kundinnen und Kunden doppelte E-Mails zur Bestellbestätigung für dieselbe Bestellung erhalten.
 
