@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
+source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
 workflow-type: tm+mt
-source-wordcount: '11684'
+source-wordcount: '11756'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,10 @@ ht-degree: 0%
       - [ACP2E-4929: Attributbeschriftungen auf der Seite Produkte vergleichen zeigen Übersetzungen aus einer anderen Shop-Ansicht anstelle der aktuellen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5298: Admin-Benutzer mit Lesezugriff auf Warenkorbpreisregeln generieren oder löschen Gutscheincodes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
+      - [ACP2E-5295: Die parallele Neuindizierung von Produktpreisen schlägt mit einem untergeordneten Prozessfehler fehl, wenn sie nach dem Inventar-Indexer ausgeführt wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057: GraphQL gibt globale Bundle-Optionspreise anstelle von Website-Preisen zurück, wenn der Katalogpreisbereich auf Website festgelegt ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333: Aktualisieren des Kundensegments mit der Bedingung „Gesamtzahl der Bestellungen“ und „Ist nicht Benutzer“ schlägt mit einem unbekannten Benutzerfehler fehl](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254: Produkte, die zur Anforderungsliste hinzugefügt wurden, werden erst angezeigt, wenn der Kunde die Liste öffnet, nachdem der Cache gelöscht wurde](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094: Seitenladevorgänge sind langsamer, wenn die Umgebungsvariable MAGENTO_DC_* festgelegt wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221: Der Indexer für Catalog-Produktberechtigungen dauert länger, wenn Quick Order in Installationen mit vielen Stores und Kundengruppen aktiviert ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
