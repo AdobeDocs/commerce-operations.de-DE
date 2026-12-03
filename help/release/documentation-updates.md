@@ -5,8 +5,8 @@ TQID: 'https://experienceleague.adobe.com/ZPz09-WXfFBUHpCGlYefQbg60BrE0rhV2bYbw8
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
-last-update: 2026-11-24
-source-git-commit: db2be1422a830563f7f5f211c5fa8894b3da9386
+last-update: 2026-12-02
+source-git-commit: f1b1a3a2bac5cf83998ad36603ff54bcc3530b4f
 workflow-type: tm+mt
 source-wordcount: '294'
 ht-degree: 0%
