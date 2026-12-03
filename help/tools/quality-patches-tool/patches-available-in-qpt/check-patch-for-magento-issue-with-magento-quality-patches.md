@@ -56,7 +56,7 @@ Das Tool soll Ihnen die Möglichkeit geben, selbst Patches für Probleme zu erst
 
 ## Im Quality Patches Tool verfügbare Patches
 
-Eine Liste der verfügbaren Patches finden Sie im [Quality Patches Tool](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) in unserer Entwicklerdokumentation.
+Eine Liste der verfügbaren Patches finden Sie im [Quality Patches Tool](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) in unserer Entwicklerdokumentation.
 
 ## Installieren und Verwenden des Quality Patches Tools
 
@@ -68,11 +68,11 @@ Weitere Informationen zur Installation und Verwendung von QPT zum Anwenden und Z
 
 ### Installieren und Verwenden von QPT für Adobe Commerce in der Cloud-Infrastruktur
 
-Siehe [Cloud für Adobe Commerce > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) in unserer Entwicklerdokumentation für Details zur Installation und Verwendung von QPT zum Anwenden und Zurücksetzen von Patches auf Adobe Commerce in der Cloud-Infrastruktur.
+Siehe [Cloud für Adobe Commerce > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) in unserer Entwicklerdokumentation für Details zur Installation und Verwendung von QPT zum Anwenden und Zurücksetzen von Patches auf Adobe Commerce in der Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 * Versionshinweise zum Quality Patches Tool {#quality-patches-tool-release-notes}
   * [Quality Patches Tool v1.0.3-1.0.26 - Versionshinweise](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Quality Patches Tool v1.1.0-1.1.x - Versionshinweise](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-* [Anwenden von Composer-Patches, die von Adobe bereitgestellt werden](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento), im _Handbuch für Support und Tools zu Adobe_.
+* [Anwenden von Composer-Patches, die von Adobe bereitgestellt werden](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento), im _Handbuch für Support und Tools zu Adobe_.
