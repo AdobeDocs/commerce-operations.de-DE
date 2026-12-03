@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -46,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: f3f9ccb1effcad7baa33ffd9c758b379950f84f1
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '660'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -81,7 +79,7 @@ QPT v1.1.86 enthält die folgenden Patches:
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: Es wurde ein Problem behoben, bei dem die Verarbeitung von Produktimporten den Fehler auslöst *Warnung: Nicht definierter Array-Schlüssel „apply_to“*, wenn viele Produktimportvorgänge erstellt wurden.
 1. **ACP2E-5295**: Behebt das Problem, dass die parallele Neuindizierung von Produktpreisen mit dem Fehler `Fail in child process` fehlschlägt, wenn sie nach dem Indexer **[!UICONTROL Inventory]** im selben Prozess ausgeführt wird.
 1. **ACP2E-5298**: Es wurde das Problem behoben, dass Admin-Benutzer mit schreibgeschütztem Zugriff auf Warenkorbpreisregeln Gutscheincodes generieren oder löschen können.
-1. **ACP2E-5333**: Es wird das Problem behoben, dass das Aktualisieren eines Kundensegments mit einer **[!UICONTROL Total Number of Orders]**-Bedingung, die den **[!UICONTROL is not]**-Operator und den Wert von einem oder mehreren verwendet, mit dem Fehler `Unknown operator specified` fehlschlägt.
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: Es wurde ein Problem behoben, bei dem das Aktualisieren eines Kundensegments mit einer **[!UICONTROL Total Number of Orders]**-Bedingung, die den **[!UICONTROL is not]**-Operator und den Wert von einem oder mehreren verwendet, mit dem Fehler *Unbekannter Operator* fehlschlug.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: Es wird das Problem behoben, dass Kundinnen und Kunden doppelte E-Mails zur Bestellbestätigung für dieselbe Bestellung erhalten.
 
 Navigieren Sie im Menü links zu einer bestimmten Patch-Seite.
