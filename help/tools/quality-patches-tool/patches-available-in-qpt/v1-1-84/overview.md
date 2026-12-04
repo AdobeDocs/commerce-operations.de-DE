@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Metadata
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6b09a8b5a2eef10561a73804371faf8bf2aa1c56
+source-git-commit: 08b1175809e8e7d2ecaac49ed5ea7db1ca20b058
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '546'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.84
@@ -51,10 +51,6 @@ QPT v1.1.84 enthält die folgenden Patches:
 1. **[ACP2E-5009](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5009.md)**: Es wurde ein Problem behoben, bei dem bei der Datenmigration von Magento Open Source zu Adobe Commerce geplante Designänderungen für Kategorien und geplante Produktaktualisierungen für **[!UICONTROL Special Price]** nicht korrekt migriert wurden, wodurch einige geplante Aktualisierungen während der Migration fehlten oder übersprungen wurden und die Migrationsleistung verbessert wurde.
 1. **[ACP2E-5017](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5017.md)**: Es wurde ein Problem behoben, bei dem die Abfrage des Kunden `role` über GraphQL den *internen Server-Fehler* zurückgibt, wenn der Kunde keinem Unternehmen zugewiesen wurde.
 1. **[ACP2E-5029](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5029.md)**: Es wurde ein Problem behoben, bei dem Änderungen an Katalogpreisregeln erst dann in **[!DNL Live Search]** angezeigt wurden, wenn eine manuelle Resynchronisierung durchgeführt wurde.
-1. **[ACP2E-5027](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5027.md)**: Behebt das Problem, dass Indexer in einer Schleife stecken bleiben und die Neuindizierung nicht abgeschlossen werden kann, wenn die Dateisperrung aktiviert ist.
-1. **[ACP2E-5041](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5041.md)**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts während eines geplanten Updates die Storefront nach dem Ende des Updates veranlasst wurde, den regulären Preis anstelle des **[!UICONTROL Special Price]** anzuzeigen.
-1. **[ACP2E-5009](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5009.md)**: Es wurde ein Problem behoben, bei dem bei der Datenmigration von Magento Open Source zu Adobe Commerce geplante Designänderungen für Kategorien und geplante Produktaktualisierungen für **[!UICONTROL Special Price]** nicht korrekt migriert wurden, wodurch einige geplante Aktualisierungen während der Migration fehlten oder übersprungen wurden und die Migrationsleistung verbessert wurde.
-1. **[ACP2E-5017](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5017.md)**: Es wurde ein Problem behoben, bei dem die Abfrage des Kunden `role` über GraphQL den *internen Server-Fehler* zurückgibt, wenn der Kunde keinem Unternehmen zugewiesen wurde.
 1. **[ACP2E-5027](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5027.md)**: Behebt das Problem, dass Indexer in einer Schleife stecken bleiben und die Neuindizierung nicht abgeschlossen werden kann, wenn die Dateisperrung aktiviert ist.
 1. **[ACP2E-5041](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5041.md)**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts während eines geplanten Updates die Storefront nach dem Ende des Updates veranlasst wurde, den regulären Preis anstelle des **[!UICONTROL Special Price]** anzuzeigen.
 1. **[ACP2E-5183](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-5183.md)**: Behebt das Problem, dass die Bereitstellung statischer Inhalte in PHP 8.5 beim Kompilieren einer `LESS`-Datei, die die `@magento_import`-Direktive verwendet, fehlschlägt.
