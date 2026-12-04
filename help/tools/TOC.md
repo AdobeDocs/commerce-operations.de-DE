@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
-source-wordcount: '11756'
+source-wordcount: '11770'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,7 @@ ht-degree: 0%
       - [ACP2E-4929: Attributbeschriftungen auf der Seite Produkte vergleichen zeigen Übersetzungen aus einer anderen Shop-Ansicht anstelle der aktuellen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5268: Das Erstellen konfigurierbarer Produkte schlägt fehl, wenn die Option „Frontend-Größe aktivieren“ auf „Nein“ festgelegt ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
       - [ACP2E-5298: Admin-Benutzer mit Lesezugriff auf Warenkorbpreisregeln generieren oder löschen Gutscheincodes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
       - [ACP2E-5295: Die parallele Neuindizierung von Produktpreisen schlägt mit einem untergeordneten Prozessfehler fehl, wenn sie nach dem Inventar-Indexer ausgeführt wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
       - [ACP2E-5057: GraphQL gibt globale Bundle-Optionspreise anstelle von Website-Preisen zurück, wenn der Katalogpreisbereich auf Website festgelegt ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
