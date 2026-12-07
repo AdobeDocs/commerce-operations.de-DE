@@ -1,9 +1,8 @@
 ---
 source-git-commit: 44f5debe62afeb55d301a769ca8a3af957e5b6fd
 workflow-type: tm+mt
-source-wordcount: '9246'
-ht-degree: 1%
-
+source-wordcount: '9453'
+ht-degree: 3%
 ---
 # bin/Magento (Adobe Commerce On-Premise)
 
@@ -15,17 +14,17 @@ ht-degree: 1%
 
 **Version**: 2.4.9
 
-Diese Referenz enthält 147 Befehle, die über das `bin/magento` Befehlszeilen-Tool verfügbar sind.
-Die anfängliche Liste wird automatisch mit dem `bin/magento list`-Befehl in Adobe Commerce generiert.
+Diese Referenz enthält 147 Befehle, die über das Befehlszeilen-Tool `bin/magento` verfügbar sind.
+Die anfängliche Liste wird automatisch mit dem Befehl `bin/magento list` in Adobe Commerce generiert.
 
 ## Allgemein
 
-Verwenden Sie das [&#x200B; „CLI-Befehle hinzufügen](https://developer.adobe.com/commerce/php/development/cli-commands/) um einen benutzerdefinierten CLI-Befehl hinzuzufügen.
+Verwenden Sie das Handbuch [„CLI-Befehle hinzufügen“](https://developer.adobe.com/commerce/php/development/cli-commands/), um einen benutzerdefinierten CLI-Befehl hinzuzufügen.
 
-Sie können `bin/magento` CLI-Befehle über Tastaturbefehle anstelle des vollständigen Befehlsnamens aufrufen. Beispielsweise können Sie `bin/magento setup:upgrade` mithilfe von `bin/magento s:up` aufrufen, `bin/magento s:upg`. Unter [Verknüpfungssyntax](https://symfony.com/doc/current/components/console/usage.html#shortcut-syntax) erfahren Sie, wie Sie Verknüpfungen mit beliebigen CLI-Befehlen verwenden.
+Sie können `bin/magento` CLI-Befehle über Tastaturbefehle anstelle des vollständigen Befehlsnamens aufrufen. Sie können `bin/magento setup:upgrade` beispielsweise aufrufen mit `bin/magento s:up`, `bin/magento s:upg`. Unter [Verknüpfungssyntax](https://symfony.com/doc/current/components/console/usage.html#shortcut-syntax) erfahren Sie, wie Sie Verknüpfungen mit einem beliebigen CLI-Befehl verwenden.
 
 Diese Referenzdokumentation wird aus dem Programm-Quell-Code generiert. Um die Dokumentation zu ändern, sollten Sie Folgendes öffnen
-eine Pull-Anfrage für den entsprechenden Befehl im entsprechenden [Codebase](https://github.com/magento)-Repository. Siehe
+Eine Pull-Anfrage für den entsprechenden Befehl im relevanten [CodeBase](https://github.com/magento)-Repository. Siehe
 [Code-Beiträge](https://developer.adobe.com/commerce/contributor/guides/code-contributions/) für weitere Informationen.
 
 ### Globale Optionen
@@ -409,7 +408,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -453,7 +452,7 @@ Erstellen eines Dump der Anwendung
 
 #### `config-types`
 
-Durch Leerzeichen getrennte Liste von Konfigurationstypen oder Weglassen, um alle Bereiche ([, Themen, System, i18n) ]
+Durch Leerzeichen getrennte Liste von Konfigurationstypen oder Weglassen, um alle [Bereiche, Designs, System, i18n] zu sichern
 
 - Standard: `[]`
 - Array
@@ -495,7 +494,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 bin/magento braintree:migrate [--host HOST] [--dbname DBNAME] [--username USERNAME] [--password PASSWORD]
 ```
 
-Migrieren von gespeicherten Karten aus einer Magento 1-Datenbank
+Migrieren gespeicherter Karten aus einer Magento 1-Datenbank
 
 ### Optionen
 
@@ -1159,7 +1158,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--type`
 
-Typ der Quelldateien: [less]
+Quelldateityp: [weniger]
 
 - Standard: `less`
 - Erfordert einen Wert
@@ -1275,7 +1274,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--ide`
 
-Format, in dem der Katalog generiert wird. Unterstützt: [phpstorm, vscode]
+Format, in dem der Katalog generiert wird. Unterstützt: [phpStorm, vscode]
 
 - Standard: `phpstorm`
 - Erfordert einen Wert
@@ -1660,7 +1659,7 @@ Der Ereignisanbieter, an den Ereignisse gesendet werden
 
 #### `--hipaaAuditRequired`
 
-Gibt an, dass das Ereignis Daten enthält, die HIPAA-Prüfungen unterliegen.
+Gibt an, dass das Ereignis Daten enthält, die einem HIPAA-Audit unterliegen.
 
 - Standard: `false`
 - Akzeptiert keinen Wert
@@ -1733,7 +1732,7 @@ Pfad (einschließlich Dateiname) zu einer Ausgabedatei. Wenn keine Datei angegeb
 
 #### `--magento`, `-m`
 
-Verwenden Sie den Parameter —magento, um die aktuelle Magento Codebasis zu analysieren. Lassen Sie den Parameter weg, wenn ein Verzeichnis angegeben ist.
+Verwenden Sie den Parameter —magento, um die aktuelle Magento-Codebasis zu analysieren. Lassen Sie den Parameter weg, wenn ein Verzeichnis angegeben ist.
 
 - Standard: `false`
 - Akzeptiert keinen Wert
@@ -1881,7 +1880,7 @@ Festlegen des Indexerdimensionsmodus
 
 #### `indexer`
 
-Indexername [CATALOG_PRODUCT_PRICE|CATALOGPERMISSIONS_CATEGORY]
+Indexername [catalog_product_price|catalogPermissions_category]
 
 
 #### `mode`
@@ -1932,7 +1931,7 @@ Legt den angegebenen Indexerstatus fest
 
 #### `status`
 
-Indexerstatustyp [ungültig|ausgesetzt|gültig]
+Indexerstatustyp [ungültig|Ausgesetzt|Gültig]
 
 - Erforderlich
 
@@ -2060,7 +2059,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 bin/magento info:dependencies:show-framework [-o|--output OUTPUT]
 ```
 
-Zeigt die Anzahl der Abhängigkeiten vom Magento-Framework an
+Zeigt die Anzahl der Abhängigkeiten vom Magento-Framework
 
 ### Optionen
 
@@ -2271,7 +2270,7 @@ Hinzufügen der IP-Adresse zur vorhandenen Liste
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2297,7 +2296,7 @@ Zulässige IP-Adressen (verwenden Sie „none“, um die Liste der zulässigen I
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2323,7 +2322,7 @@ Zulässige IP-Adressen (verwenden Sie „none“, um die Liste der zulässigen I
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2342,7 +2341,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2430,7 +2429,7 @@ Erzeugte statische Ansichtsdateien löschen. Erforderlich, wenn die Module stati
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2479,7 +2478,7 @@ Erzeugte statische Ansichtsdateien löschen. Erforderlich, wenn die Module stati
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2521,7 +2520,7 @@ Nur deaktivierte Module drucken
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2593,7 +2592,7 @@ Erzeugte statische Ansichtsdateien löschen. Erforderlich, wenn die Module stati
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -2932,7 +2931,7 @@ Aktualisieren von composer.json ohne Ausführen eines Composer-Updates
 bin/magento sampledata:remove [--no-update]
 ```
 
-Entfernen Sie alle Beispieldatenpakete aus „composer.json“
+Entfernen Sie alle Beispieldatenpakete aus composer.json
 
 ### Optionen
 
@@ -3149,7 +3148,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 bin/magento setup:backup [--code] [--media] [--db] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Ermöglicht die Sicherung der Code-Basis, der Medien und der Datenbank der Magento-Anwendung
+Ermöglicht die Sicherung der Code-Basis, der Medien und der Datenbank von Magento Application
 
 ### Optionen
 
@@ -3178,7 +3177,7 @@ Vollständige Datenbanksicherung durchführen
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -3306,7 +3305,7 @@ AMQP-Server-Benutzername
 
 #### `--amqp-password`
 
-AMQP-Server-Kennwort
+AMQ-Serverkennwort
 
 - Standard: &quot;
 - Erfordert einen Wert
@@ -3807,7 +3806,7 @@ Auf 0 gesetzt, um die Komprimierung zu deaktivieren (Standard ist 1, aktiviert)
 
 #### `--cache-backend-redis-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -3861,7 +3860,7 @@ Auf 0 gesetzt, um die Komprimierung zu deaktivieren (Standard ist 1, aktiviert)
 
 #### `--cache-backend-valkey-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -3934,7 +3933,7 @@ Auf 1 gesetzt, um den vollständigen Seiten-Cache zu komprimieren (zur Deaktivie
 
 #### `--page-cache-redis-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -3982,7 +3981,7 @@ Auf 1 gesetzt, um den vollständigen Seiten-Cache zu komprimieren (zur Deaktivie
 
 #### `--page-cache-valkey-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -4084,7 +4083,7 @@ ID-Präfix für Schlüssel
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4103,7 +4102,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4231,7 +4230,7 @@ Max. zulässige Zeitverzögerungsunterdrückung (in Sekunden)
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4288,7 +4287,7 @@ Checkout-Ressourcenname
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4345,7 +4344,7 @@ Name der Vertriebsressource
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4371,7 +4370,7 @@ Ermöglicht die Konvertierung alter Skripte (InstallSchema, UpgradeSchema) in da
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4390,7 +4389,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -4531,7 +4530,7 @@ AMQP-Server-Benutzername
 
 #### `--amqp-password`
 
-AMQP-Server-Kennwort
+AMQ-Serverkennwort
 
 - Standard: &quot;
 - Erfordert einen Wert
@@ -5032,7 +5031,7 @@ Auf 0 gesetzt, um die Komprimierung zu deaktivieren (Standard ist 1, aktiviert)
 
 #### `--cache-backend-redis-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -5086,7 +5085,7 @@ Auf 0 gesetzt, um die Komprimierung zu deaktivieren (Standard ist 1, aktiviert)
 
 #### `--cache-backend-valkey-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -5159,7 +5158,7 @@ Auf 1 gesetzt, um den vollständigen Seiten-Cache zu komprimieren (zur Deaktivie
 
 #### `--page-cache-redis-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -5207,7 +5206,7 @@ Auf 1 gesetzt, um den vollständigen Seiten-Cache zu komprimieren (zur Deaktivie
 
 #### `--page-cache-valkey-compression-lib`
 
-Komprimierungsbibliothek zur Verwendung [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
+Komprimierungsbibliothek zur Verwendung von [snappy,lzf,l4z,zstd,gzip] (leer lassen, um automatisch zu bestimmen)
 
 - Erfordert einen Wert
 
@@ -5315,31 +5314,31 @@ URL, unter der der Store verfügbar sein soll. Veraltet, verwenden Sie config:se
 
 #### `--language`
 
-Standardsprachcode. Veraltet, verwenden Sie config:set mit dem Pfad general/locale/code
+Standardsprachcode. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad „general/locale/code“
 
 - Erfordert einen Wert
 
 #### `--timezone`
 
-Standard-Zeitzonen-Code. Veraltet, verwenden Sie config:set mit dem Pfad general/locale/timezone
+Standard-Zeitzonen-Code. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad „general/locale/timezone“.
 
 - Erfordert einen Wert
 
 #### `--currency`
 
-Standard-Währungscode. Veraltet, verwenden Sie config:set mit dem Pfad currency/options/base, currency/options/default und currency/options/allow
+Standard-Währungscode. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad „currency/options/base“, „currency/options/default“ und „currency/options/allow“
 
 - Erfordert einen Wert
 
 #### `--use-rewrites`
 
-Verwenden Sie Neuschreibungen. Veraltet, verwenden Sie config:set mit dem Pfad web/seo/use_rewrites
+Verwenden Sie Neuschreibungen. Veraltet. Verwenden Sie config:set mit dem Pfad web/seo/use_rewrites.
 
 - Erfordert einen Wert
 
 #### `--use-secure`
 
-Verwenden Sie sichere URLs. Aktivieren Sie diese Option nur, wenn SSL verfügbar ist. Veraltet, verwenden Sie config:set mit dem Pfad web/secure/use_in_frontend
+Verwenden Sie sichere URLs. Aktivieren Sie diese Option nur, wenn SSL verfügbar ist. Veraltet. Verwenden Sie config:set mit dem Pfad web/secure/use_in_frontend.
 
 - Erfordert einen Wert
 
@@ -5351,13 +5350,13 @@ Basis-URL für die SSL-Verbindung. Veraltet, verwenden Sie config:set mit dem Pf
 
 #### `--use-secure-admin`
 
-Ausführen der Admin-Oberfläche mit SSL. Veraltet, verwenden Sie config:set mit dem Pfad web/secure/use_in_adminhtml
+Ausführen der Admin-Oberfläche mit SSL. Veraltet. Verwenden Sie config:set mit dem Pfad web/secure/use_in_adminhtml.
 
 - Erfordert einen Wert
 
 #### `--admin-use-security-key`
 
-Ob die Funktion „Sicherheitsschlüssel“ in den Admin-URLs und Formularen von Magento verwendet werden soll. Veraltet, verwenden Sie config:set mit dem Pfad admin/security/use_form_key
+Ob die Funktion „Sicherheitsschlüssel“ in den Magento Admin-URLs und -Formularen verwendet werden soll. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad admin/security/use_form_key.
 
 - Erfordert einen Wert
 
@@ -5417,13 +5416,13 @@ Auf 1 gesetzt, um die Authentifizierung zu aktivieren. (Standard ist 0, deaktivi
 
 #### `--elasticsearch-username`
 
-Elasticsearch-Benutzername. Nur anwendbar, wenn die HTTP-Authentifizierung aktiviert ist
+Elasticsearch-Benutzername. Nur anwendbar, wenn HTTP-Authentifizierung aktiviert ist
 
 - Erfordert einen Wert
 
 #### `--elasticsearch-password`
 
-Elasticsearch-Kennwort. Nur anwendbar, wenn die HTTP-Authentifizierung aktiviert ist
+Elasticsearch-Kennwort. Nur anwendbar, wenn HTTP-Authentifizierung aktiviert ist
 
 - Erfordert einen Wert
 
@@ -5459,13 +5458,13 @@ Auf 1 gesetzt, um die Authentifizierung zu aktivieren. (Standard ist 0, deaktivi
 
 #### `--opensearch-username`
 
-OpenSearch-Benutzername. Nur anwendbar, wenn die HTTP-Authentifizierung aktiviert ist
+OpenSearch-Benutzername. Nur anwendbar, wenn HTTP-Authentifizierung aktiviert ist
 
 - Erfordert einen Wert
 
 #### `--opensearch-password`
 
-OpenSearch-Kennwort. Nur anwendbar, wenn die HTTP-Authentifizierung aktiviert ist
+OpenSearch-Kennwort. Nur anwendbar, wenn HTTP-Authentifizierung aktiviert ist
 
 - Erfordert einen Wert
 
@@ -5529,7 +5528,7 @@ Interaktive Magento-Installation
 
 #### `--safe-mode`
 
-Sichere Installation von Magento mit Dumps bei destruktiven Vorgängen, z. B. Entfernen von Spalten
+Sichere Installation von Magento mit Dumps bei zerstörerischen Operationen, wie Säulenentfernung
 
 - Akzeptiert einen Wert
 
@@ -5541,14 +5540,14 @@ Wiederherstellen entfernter Daten aus Dumps
 
 #### `--dry-run`
 
-Die Magento-Installation wird im Trockenlaufmodus ausgeführt
+Die Magento-Installation wird im Trockenlauf-Modus ausgeführt
 
 - Standard: `false`
 - Akzeptiert einen Wert
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -5587,7 +5586,7 @@ Neuindex überspringen
 bin/magento setup:rollback [-c|--code-file CODE-FILE] [-m|--media-file MEDIA-FILE] [-d|--db-file DB-FILE] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Rollback der Magento-Anwendungs-Codebase, der Medien und der Datenbank
+Rollback der Magento-Anwendungs-Codebase, Medien und Datenbank
 
 ### Optionen
 
@@ -5613,7 +5612,7 @@ Basisname der Datenbank-Backup-Datei in var/backups
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -5766,7 +5765,7 @@ Keine Bilder bereitstellen.
 
 #### `--no-fonts`
 
-Stellen Sie keine Schriftarten bereit.
+Schriftarten-Dateien nicht bereitstellen.
 
 - Standard: `false`
 - Akzeptiert keinen Wert
@@ -5806,7 +5805,7 @@ Minimieren Sie keine HTML-Dateien.
 bin/magento setup:store-config:set [--base-url BASE-URL] [--language LANGUAGE] [--timezone TIMEZONE] [--currency CURRENCY] [--use-rewrites USE-REWRITES] [--use-secure USE-SECURE] [--base-url-secure BASE-URL-SECURE] [--use-secure-admin USE-SECURE-ADMIN] [--admin-use-security-key ADMIN-USE-SECURITY-KEY] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Installiert die Store-Konfiguration. Veraltet seit 2.2.0. Verwenden Sie stattdessen :set config.
+Installiert die Store-Konfiguration. Veraltet seit 2.2.0. Stattdessen Konfiguration :set verwenden
 
 ### Optionen
 
@@ -5820,31 +5819,31 @@ URL, unter der der Store verfügbar sein soll. Veraltet, verwenden Sie config:se
 
 #### `--language`
 
-Standardsprachcode. Veraltet, verwenden Sie config:set mit dem Pfad general/locale/code
+Standardsprachcode. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad „general/locale/code“
 
 - Erfordert einen Wert
 
 #### `--timezone`
 
-Standard-Zeitzonen-Code. Veraltet, verwenden Sie config:set mit dem Pfad general/locale/timezone
+Standard-Zeitzonen-Code. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad „general/locale/timezone“.
 
 - Erfordert einen Wert
 
 #### `--currency`
 
-Standard-Währungscode. Veraltet, verwenden Sie config:set mit dem Pfad currency/options/base, currency/options/default und currency/options/allow
+Standard-Währungscode. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad „currency/options/base“, „currency/options/default“ und „currency/options/allow“
 
 - Erfordert einen Wert
 
 #### `--use-rewrites`
 
-Verwenden Sie Neuschreibungen. Veraltet, verwenden Sie config:set mit dem Pfad web/seo/use_rewrites
+Verwenden Sie Neuschreibungen. Veraltet. Verwenden Sie config:set mit dem Pfad web/seo/use_rewrites.
 
 - Erfordert einen Wert
 
 #### `--use-secure`
 
-Verwenden Sie sichere URLs. Aktivieren Sie diese Option nur, wenn SSL verfügbar ist. Veraltet, verwenden Sie config:set mit dem Pfad web/secure/use_in_frontend
+Verwenden Sie sichere URLs. Aktivieren Sie diese Option nur, wenn SSL verfügbar ist. Veraltet. Verwenden Sie config:set mit dem Pfad web/secure/use_in_frontend.
 
 - Erfordert einen Wert
 
@@ -5856,19 +5855,19 @@ Basis-URL für die SSL-Verbindung. Veraltet, verwenden Sie config:set mit dem Pf
 
 #### `--use-secure-admin`
 
-Ausführen der Admin-Oberfläche mit SSL. Veraltet, verwenden Sie config:set mit dem Pfad web/secure/use_in_adminhtml
+Ausführen der Admin-Oberfläche mit SSL. Veraltet. Verwenden Sie config:set mit dem Pfad web/secure/use_in_adminhtml.
 
 - Erfordert einen Wert
 
 #### `--admin-use-security-key`
 
-Ob die Funktion „Sicherheitsschlüssel“ in den Admin-URLs und Formularen von Magento verwendet werden soll. Veraltet, verwenden Sie config:set mit dem Pfad admin/security/use_form_key
+Ob die Funktion „Sicherheitsschlüssel“ in den Magento Admin-URLs und -Formularen verwendet werden soll. Veraltet. Verwenden Sie die Konfiguration :set mit dem Pfad admin/security/use_form_key.
 
 - Erfordert einen Wert
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -5887,7 +5886,7 @@ Globale Optionen finden Sie unter [Globale Optionen](#global-options).
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
@@ -5898,7 +5897,7 @@ Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparamete
 bin/magento setup:upgrade [--keep-generated] [--convert-old-scripts [CONVERT-OLD-SCRIPTS]] [--safe-mode [SAFE-MODE]] [--data-restore [DATA-RESTORE]] [--dry-run [DRY-RUN]] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Führt Upgrades für die Magento-Anwendung, DB-Daten und das Schema durch
+Aktualisiert das Magento-Programm, die DB-Daten und das Schema
 
 ### Optionen
 
@@ -5920,7 +5919,7 @@ Ermöglicht die Konvertierung alter Skripte (InstallSchema, UpgradeSchema) in da
 
 #### `--safe-mode`
 
-Sichere Installation von Magento mit Dumps bei destruktiven Vorgängen, z. B. Entfernen von Spalten
+Sichere Installation von Magento mit Dumps bei zerstörerischen Operationen, wie Säulenentfernung
 
 - Akzeptiert einen Wert
 
@@ -5932,14 +5931,14 @@ Wiederherstellen entfernter Daten aus Dumps
 
 #### `--dry-run`
 
-Die Magento-Installation wird im Trockenlaufmodus ausgeführt
+Die Magento-Installation wird im Trockenlauf-Modus ausgeführt
 
 - Standard: `false`
 - Akzeptiert einen Wert
 
 #### `--magento-init-params`
 
-Fügen Sie zu einem beliebigen Befehl hinzu, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+Zu einem beliebigen Befehl hinzufügen, um Magento-Initialisierungsparameter anzupassen. Beispiel: `MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - Erfordert einen Wert
 
