@@ -29,7 +29,7 @@ ht-degree: 0%
 
 >[!INFO]
 >
->Anweisungen zum Anwenden von Patches für Ihre Adobe Commerce-Projekte finden Sie unter [Patches anwenden](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html#apply-individual-patches). Siehe [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Software-Update-Handbuch, um eine vollständige Liste der veröffentlichten Patches zu erhalten.
+>Anweisungen zum Anwenden von Patches für Ihre Adobe Commerce-Projekte finden Sie unter [Patches anwenden](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=de#apply-individual-patches). Siehe [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Software-Update-Handbuch, um eine vollständige Liste der veröffentlichten Patches zu erhalten.
 
 >[!INFO]
 >
