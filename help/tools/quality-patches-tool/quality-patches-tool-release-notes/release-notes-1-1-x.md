@@ -18,12 +18,12 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 2535eb43ef1af3084472b776ca3c74fd70afa158
+source-git-commit: a570c80f48f0c86f67ab87c40a08538cf0773f20
 workflow-type: tm+mt
-source-wordcount: '30078'
+source-wordcount: '30084'
 ht-degree: 0%
 ---
-# Versionshinweise
+# Quality Patches Tool v1.1.0-1.1.x - Versionshinweise
 
 [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) stellt individuelle Patches bereit, die von Adobe und der Magento Open Source-Community entwickelt wurden. Damit können Sie allgemeine Informationen zu allen einzelnen Patches, die für die installierte Version von Adobe Commerce verfügbar sind, anwenden, zurücksetzen und anzeigen. Sie können Patches auf Adobe Commerce- und Magento Open Source-Projekte anwenden, unabhängig davon, wer den Patch entwickelt hat. Sie können beispielsweise einen von der Community entwickelten Patch auf Adobe Commerce-Projekte anwenden.
 
