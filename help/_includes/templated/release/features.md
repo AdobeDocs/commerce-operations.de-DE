@@ -1,9 +1,8 @@
 ---
 source-git-commit: e2023b706755b61ac2cc1e0de1d214a1dfe20b8c
 workflow-type: tm+mt
-source-wordcount: '180'
+source-wordcount: '187'
 ht-degree: 8%
-
 ---
 # Commerce-Funktionen
 

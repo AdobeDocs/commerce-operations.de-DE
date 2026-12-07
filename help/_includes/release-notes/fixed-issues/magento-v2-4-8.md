@@ -54,7 +54,7 @@ Das System wurde aktualisiert, um die neueste Hauptversion 5.x der Bibliothek &q
 
 _AC-12023 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/edcd0dcc)_
 
-#### Upgrade von jQuery/Validate Library Dependency auf die neueste Nebenversion
+#### Aktualisieren von jQuery/Validate Library-Abhängigkeiten auf die neueste Nebenversion
 
 Upgrade von jQuery/Validate Library Dependency auf die neueste Nebenversion 1.20.0
 
@@ -139,7 +139,7 @@ _AC-13076 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/198
 
 ### Reihenfolge
 
-#### [Funktionsanfrage] Der Kunde schlägt vor, dass die Schaltfläche „Kommentar einreichen“ auf der Seite „Bestelldetails“ verwirrend ist und in etwas Anderes geändert werden sollte
+#### [Funktionsanfrage] Kunde schlägt vor, dass die Schaltfläche „Kommentar einreichen“ auf der Seite „Bestelldetails“ verwirrend ist und in etwas Anderes geändert werden sollte
 
 Um die Verwirrung zu minimieren, wurde die Beschriftung der Schaltfläche „Kommentar übermitteln“ auf der Seite mit den Bestelldetails in „Aktualisieren“ geändert.
 
@@ -149,13 +149,13 @@ _ACP2E-2709 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/4
 
 #### Wenn eine neue Version von Adobe Commerce installiert wird, werden festgelegte Indexer im Status Bereit angezeigt
 
-Nach der Installation von Magento muss der Indexerstatus standardmäßig im *Bereit*-Status sein.
+Nach der Installation von Magento muss der Indexerstatus standardmäßig im Status *Bereit* sein.
 
 _AC-11420 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/71432aeb)_
 
 #### Legen Sie in der vorhandenen Magento-Installation bei der Installation des Indexermoduls eines Drittanbieters Indexer standardmäßig in der Zeitplanung für die Aktualisierung fest.
 
-Alle neuen Indexer befinden sich standardmäßig im Modus [Nach Zeitplan aktualisieren]. Zuvor war der Standardmodus &quot;[ beim Speichern]. Dasselbe gilt auch für benutzerdefinierte Indexer.
+Alle neuen Indexer befinden sich standardmäßig im Modus [Nach Zeitplan aktualisieren]. Zuvor war der Standardmodus [Aktualisierung beim Speichern]. Dasselbe gilt auch für benutzerdefinierte Indexer.
 
 _AC-11421 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/71432aeb)_
 
@@ -179,7 +179,7 @@ _AC-13448 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/082
 
 #### Entfernen Sie alle vertraulichen Adobe-Copyright-Hinweise aus den Magento Open Source-Repositorys
 
-Alle Adobe-Hinweise zum vertraulichen Urheberrecht wurden aus den Open-Source-Repositorys entfernt, sodass nur die reduzierte Form des Adobe-Urheberrechts verwendet wird. Zuvor enthielten einige Dateien in den öffentlichen Repositorys Adobe-Hinweise auf vertrauliche Urheberrechte, die zu Eskalationen in der Community führten.
+Alle vertraulichen Adobe-Urheberrechtshinweise wurden aus den Open-Source-Repositorys entfernt, sodass nur die reduzierte Form des Adobe-Urheberrechts verwendet wird. Zuvor enthielten einige Dateien in den öffentlichen Repositorys Adobe-Hinweise auf vertrauliche Urheberrechte, die zu Eskalationen in der Community führten.
 
 _AC-13550 - [GitHub-Problem](https://github.com/magento/magento2/issues/39493) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/4bca5dfe)_
 
@@ -197,7 +197,7 @@ TinyMCE 5 wurde auf TinyMCE 7.3.0 migriert, um eine unterstützte Version für A
 
 _AC-12825 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/edcd0dcc)_
 
-#### [2.4.8-beta1] TinyMCE 5 Migration zu TinyMCE 7 - Magento2-infra - verbotene Wörter
+#### [2.4.8-beta1] TinyMCE 5 Migration zu TinyMCE 7 - Magento2-infra - Banned Words
 
 TinyMCE 5 wurde auf TinyMCE 7.3.0 migriert, um eine unterstützte Version für Adobe Commerce zu werden. Zuvor verwendete das System 5.10.2, das veraltet war und Sicherheitslücken meldete
 
@@ -221,7 +221,7 @@ Das System verarbeitet jetzt die Transaktionen des übergeordneten und des unter
 
 _AC-10042 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1bafc571)_
 
-#### [GraphQL] Typproblem in 2.4.7
+#### [GraphQL]-Typproblem in 2.4.7
 
 Das System verarbeitet jetzt Ganzzahlwerte in der GetCustomSelectedOptionAttributes-Funktion beim Ausführen einer GraphQL-Abfrage korrekt, sodass typbezogene Fehler vermieden werden. Zuvor führte das Starten einer GraphQL-Abfrage, die GetCustomSelectedOptionAttributes mit einem ganzzahligen Argument verwendet hat, zu einem Typfehler.
 
@@ -239,7 +239,7 @@ _AC-3223 - [GitHub-Problem](https://github.com/magento/magento2/issues/35577) - 
 
 _ACP2E-2755 - [GitHub-Code-Beitrag](https://github.com/magento/security-package/commit/412fa642)_
 
-#### [REST API]: „Standardwert in Store-Ansicht verwenden“ bleibt nach dem Hinzufügen von Konfigurationen für ein konfigurierbares Produkt nicht aktiviert
+#### [REST-API]: „Standardwert in Store-Ansicht verwenden“ bleibt nach dem Hinzufügen von Konfigurationen für ein konfigurierbares Produkt nicht aktiviert
 
 Das Problem wurde behoben, indem sichergestellt wurde, dass die Datenbankeinträge für die anpassbaren Optionen eines nicht standardmäßigen Speichers korrekt sind. Das Kontrollkästchen für den benutzerdefinierten Store im Abschnitt „Admin > Katalog > Produktbearbeitung > Anpassbare Optionen“ war zuvor aufgrund ungenauer Datenbankeinträge deaktiviert, auch wenn der Optionstitel für den benutzerdefinierten Store genauso geblieben ist wie der Standardstore.
 
@@ -257,7 +257,7 @@ Der API-Endpunkt funktioniert jetzt wie beabsichtigt, nachdem das Problem mit de
 
 _ACP2E-3079 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/9af794a4)_
 
-#### [Cloud] Erstellen der doppelten Website-Preisgruppe in der Preisstufen-API.
+#### [Cloud] Erstellung der doppelten Website-Preisgruppen-Kundengruppe in der Stufen-Preis-API.
 
 Die Preis-Rest-API der Stufe erlaubt es jetzt nicht mehr, die Kundengruppe „Duplizierte Website-Preisgruppe“ zu erstellen.
 Zuvor war es möglich, die Kundengruppe „Duplizierte Website-Preisgruppe“ in der Stufen-Preis-API zu erstellen, die die Validierung in Admin während der Produktspeicherung nicht bestehen konnte.
@@ -276,7 +276,7 @@ Asynchrone und Synchronisierungsvorgänge sind zuvor aufgrund von Fehlern bei de
 
 _ACP2E-3236 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/66dea0de)_
 
-#### [CLOUD] Die Basispreise können nicht mit der REST-API aktualisiert werden (der Wert von „value_id“ in „catalog_product_entity_decimal“ wird nicht korrekt inkrementiert).
+#### [CLOUD] kann die Basispreise mithilfe der REST-API nicht aktualisieren (der Wert von „value_id“ in „catalog_product_entity_decimal“ wird nicht korrekt inkrementiert).
 
 Vor dieser Fehlerbehebung wurde beim Aufruf der REST-API /rest/default/V1/products/base-prices die Inkrement-ID fälschlicherweise erhöht, sodass eine Lücke zwischen den Werten entstand. Nach der Fehlerbehebung wird die Inkrement-ID wie erwartet inkrementell erhöht. Außerdem wurde der Wertebereich des Feldes vergrößert.
 
@@ -340,9 +340,9 @@ Das System richtet nun die Schaltflächen für die Seitenaktionen korrekt auf de
 
 _AC-11919 - [GitHub-Problem](https://github.com/magento/magento2/issues/38701) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/44cef3a9)_
 
-#### `dev:di:info` in Magento 2.4.7
+#### `dev:di:info` Fehler in Magento 2.4.7
 
-Das System zeigt jetzt beim Ausführen des `dev:di:info`-Befehls die Konstruktorparameter korrekt an, sodass keine Fehler auftreten. Zuvor führte die Ausführung dieses Befehls zu einem Fehler aufgrund eines Typkonflikts im -Argument.
+Das System zeigt jetzt die Konstruktorparameter beim Ausführen des Befehls `dev:di:info` korrekt an, um Fehler zu verhindern. Zuvor führte die Ausführung dieses Befehls zu einem Fehler aufgrund eines Typkonflikts im -Argument.
 
 _AC-11999 - [GitHub-Problem](https://github.com/magento/magento2/issues/38740) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0c53bbf7)_
 
@@ -409,13 +409,13 @@ _AC-2341 - [GitHub-Problem](https://github.com/magento/magento2/issues/34950)_
 
 ### Admin-Benutzeroberfläche
 
-#### [Problem] Hinzufügen einer Berechtigungsprüfung für die Datenschaltfläche „Daten neu laden“
+#### [Problem] Berechtigungsprüfung für die Schaltfläche „Daten neu laden“ hinzufügen
 
 Das System umfasst jetzt eine Berechtigungsprüfung für die Schaltfläche „Daten neu laden“, um sicherzustellen, dass sie nur Benutzern mit den entsprechenden Berechtigungen angezeigt und zugänglich sind. Zuvor war die Schaltfläche „Daten neu laden“ für alle Benutzer sichtbar und klickbar, was zu einer „nicht zulässigen“ Seite führte, wenn Benutzer ohne die erforderlichen Berechtigungen darauf klickten.
 
 _AC-10705 - [GitHub-Problem](https://github.com/magento/magento2/issues/38283) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38279)_
 
-#### [Problem] Inkonsistente Beschriftungen für Attribute in Marketing-Regeln
+#### [Problem] Inkonsistente Kennzeichnungen für Attribute in Marketing-Regeln
 
 Das System füllt nun die Beschriftungen für Kategorie- und Attributoptionen in der Warenkorb-Preisregel korrekt aus
 
@@ -427,7 +427,7 @@ Das System validiert jetzt die Daten korrekt und blendet die Schaltfläche „Im
 
 _AC-11588 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0574ac23)_
 
-#### [Bug] Magento 2.4.7 lässt keine Produktfotos mit der Dateierweiterung „Großbuchstaben“ zu.
+#### [Fehler] Magento 2.4.7 lässt keine Produktfotos mit der Dateierweiterung „Großbuchstaben“ zu.
 
 Das System akzeptiert jetzt Produkt-Image-Uploads mit Großbuchstaben-Dateierweiterungen, was einen reibungslosen Produkterstellungsprozess gewährleistet. Zuvor wurden Bild-Uploads mit Großbuchstaben-Dateierweiterungen abgelehnt, was Benutzer zwang, die Dateierweiterung in Kleinbuchstaben zu ändern.
 
@@ -439,13 +439,13 @@ Jetzt wurde das System für alle ähnlichen Dropdown-Listen für alle Raster kor
 
 _AC-12319 - [GitHub-Problem](https://github.com/magento/magento2/issues/38891) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39371)_
 
-#### [Problem] Warnung beheben: Nicht definierter Array-Schlüssel „filter“
+#### [Problem] Fehlerbehebung Warnung: Nicht definierter Array-Schlüssel „filter“
 
 Das System verarbeitet jetzt Szenarien, in denen ein neuer Benutzer noch nicht mit Lesezeichen interagiert hat, sodass keine Warnung bezüglich eines nicht definierten Array-Schlüssels „Filter“ protokolliert wird. Zuvor wurde diese Warnung protokolliert, wenn ein neuer Benutzer nicht mit Lesezeichen interagiert hatte.
 
 _AC-13131 - [GitHub-Problem](https://github.com/magento/magento2/issues/39013) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38996)_
 
-#### CSV-Datei des Produktimports mit Sonderzeichen schlägt aufgrund von Code-Änderungen in der Datei Validate.php fehl
+#### Die CSV-Datei des Produktimports mit Sonderzeichen schlägt aufgrund von Code-Änderungen in der Datei Validate.php fehl
 
 Das System validiert und importiert jetzt Produkt-CSV-Dateien, die Sonderzeichen enthalten, korrekt, was eine erfolgreiche Datenübertragung ermöglicht. Zuvor führte der Versuch, eine Produkt-CSV-Datei mit Sonderzeichen zu importieren, zu einem Fehler, der den Importvorgang verhinderte.
 
@@ -459,11 +459,11 @@ _AC-13850 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/c69
 
 #### [Problem] Standardindexermodus auf „schedule“ festlegen
 
-Alle neuen Indexer befinden sich standardmäßig im **[!UICONTROL Update by Schedule]**.  Zuvor war der Standardmodus **[!UICONTROL Update on Save]**. Bestehende Indexer sind davon nicht betroffen. [GitHub-36419](https://github.com/magento/magento2/issues/36419)
+Alle neuen Indexer befinden sich standardmäßig im Modus **[!UICONTROL Update by Schedule]**.  Zuvor war der Standardmodus **[!UICONTROL Update on Save]**. Bestehende Indexer sind davon nicht betroffen. [GitHub-36419](https://github.com/magento/magento2/issues/36419)
 
 _AC-6975 - [GitHub-Problem](https://github.com/magento/magento2/issues/36419) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0b410856)_
 
-#### [Problem] Löschen von Indexeränderungsprotokolltabellen bei der Abmeldung von der mview
+#### [Problem] Löschen von Indexer-Änderungsprotokolltabellen bei mview-Abmeldung
 
 Das System entfernt jetzt automatisch nicht verwendete Änderungsprotokolltabellen, wenn ein Index von „Aktualisierung im Zeitplan“ zu „Aktualisierung beim Speichern“ wechselt. Der Index wird als ungültig markiert, um sicherzustellen, dass keine Einträge übersehen werden. Zuvor würde ein Wechsel eines Index zu „Aktualisierung beim Speichern“ nicht verwendete Änderungsprotokolltabellen im System belassen und alle geänderten Indizes als „gültig“ markieren.
 
@@ -483,7 +483,7 @@ _AC-8109 - [GitHub-Problem](https://github.com/magento/magento2/issues/36947) - 
 
 #### i18n:collect-phrases beeinträchtigt die Integrität der Übersetzungen
 
-Der Befehl `bin/magento i18n:collect-phrases -o` erfasst und fügt nun neue Ausdrücke aus JavaScript- und PHTML-Dateien hinzu, um sicherzustellen, dass die Übersetzungen korrekt in der Übersetzungsdatei wiedergegeben werden. Zuvor konnte das System nicht mehrzeilige Übersetzungsausdrücke aus JavaScript-Dateien und Ausdrücke aus .phtml-Dateien in die Übersetzungsdatei einbeziehen, was zu unvollständigen oder falschen Übersetzungen führte.
+Der Befehl `bin/magento i18n:collect-phrases -o` erfasst und fügt nun neue Sätze aus JavaScript- und PHTML-Dateien korrekt ein, um sicherzustellen, dass Übersetzungen korrekt in der Übersetzungsdatei widergespiegelt werden. Zuvor konnte das System nicht mehrzeilige Übersetzungsausdrücke aus JavaScript-Dateien und Ausdrücke aus .phtml-Dateien in die Übersetzungsdatei einbeziehen, was zu unvollständigen oder falschen Übersetzungen führte.
 
 _AC-9843 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0c53bbf7)_
 
@@ -503,7 +503,7 @@ _ACP2E-2847 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3
 
 Regenerieren Sie Bildvorschauen für Bilder, die gelöscht und mit demselben Namen über die Mediensammlung in Page Builder-Inhalten erneut hochgeladen wurden.
 
-_ACP2E-2957 - [GitHub-Code-](https://github.com/magento/magento2-page-builder/commit/60140cd2) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/001e5188)_
+_ACP2E-2957 - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/60140cd2) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/001e5188)_
 
 #### Durch das Speichern des Produkts durch einen Administrator mit einem anderen Rollenbereich werden vorhandene zugehörige Produktinformationen im Produkt überschrieben/gelöscht
 
@@ -567,11 +567,11 @@ _ACP2E-3373 - [GitHub-Problem](https://github.com/magento/magento2/issues/37663)
 
 #### Fehlerhafte Validierung für „Maximal zulässige Menge im Warenkorb“
 
-Zuvor gab es bei leerem `Maximum Qty Allowed in Shopping Cart` keine Ausnahme, obwohl hier kein leerer Wert akzeptiert wird. Wenn diese Fehlerbehebung angewendet wird, werden beim Einfügen einer leeren Zeichenfolge Ausnahmen ausgelöst, sodass das Produkt nicht gespeichert werden kann.
+Zuvor hat `Maximum Qty Allowed in Shopping Cart`, wenn wir es leer ließen, keine Ausnahme ausgelöst, obwohl hier kein leerer Wert akzeptiert wird. Wenn diese Fehlerbehebung angewendet wird, werden beim Einfügen einer leeren Zeichenfolge Ausnahmen ausgelöst, sodass das Produkt nicht gespeichert werden kann.
 
 _ACP2E-3392 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d50f6b5d)_
 
-#### [Problem mit der PageBuilder]Vorschau-Benutzeroberfläche: Die Schaltflächen in der Spalte „Page Builder“ werden nicht korrekt ausgerichtet
+#### [Problem mit der PageBuilder-Vorschau-Benutzeroberfläche] Die Schaltflächen in der Page Builder-Spalte werden nicht korrekt ausgerichtet
 
 Die Schaltflächen in den Page Builder-Spalten sind jetzt korrekt ausgerichtet. Zuvor waren sie in den Page Builder-Spalten falsch ausgerichtet.
 
@@ -611,13 +611,13 @@ _ACP2E-3509 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/4
 
 Wenn die Warenkorb-Preisregel mit dem Coupon einen Rabatt für die Versandmethode aufweist, kann sie zuvor nicht über die Admin-Benutzeroberfläche angewendet werden. Nachdem diese Fehlerbehebung angewendet wurde, wird der Rabatt auf den Warenkorbpreis mit einem Coupon für eine bestimmte Versandmethode erfolgreich von der Admin-Benutzeroberfläche aus angewendet.
 
-_ACP2E-3536 - [GitHub-Code-](https://github.com/magento/magento2/commit/a52ff98f) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/11ce816b)_
+_ACP2E-3536 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/a52ff98f) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/11ce816b)_
 
-#### [FRESH] HEX-Code wird in SWATCH nicht korrekt aktualisiert
+#### [FRISCHER] HEX-Code wird in FARB-/BILDMUSTER nicht korrekt aktualisiert
 
 HEX-Code, der vom Benutzer manuell in die Farbauswahl des visuellen Farb-/Bildmusters eingegeben wird, wird vom System nicht mehr geändert. Zuvor wurden bei bestimmten HEX-Codes aufgrund von Konversionsfehlern zwischen Farbmodellen leichte Anpassungen vorgenommen.
 
-_ACP2E-3559 - [GitHub-Code-](https://github.com/magento/magento2/commit/344fce23) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/1ef984c0)_
+_ACP2E-3559 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/344fce23) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/1ef984c0)_
 
 ### Admin-Benutzeroberfläche, B2B
 
@@ -653,7 +653,7 @@ _ACP2E-2519 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/4
 
 ### Admin-Benutzeroberfläche, Staging und Vorschau
 
-#### [Cloud] Wenn Sie eine Vorlage mit fehlenden Bildern entfernen, wird Pub/Media gelöscht
+#### [Cloud] Wenn Sie eine Vorlage mit fehlenden Bildern entfernen, werden Pub/Media gelöscht
 
 Zuvor wurde der Ordner „pub/media“ gelöscht, wenn der Name des Vorschaubilds für eine PageBuilder-Vorlage fehlte. Nach der Korrektur wird nur die Vorlage gelöscht und das Vorschaubild gefunden, falls vorhanden.
 
@@ -679,9 +679,9 @@ Der Benutzer kann ein beliebiges Datum aus dem Bericht Bestellte Produkte auswä
 
 _ACP2E-3080 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/6f4805f8)_
 
-#### Falsche cURL-Kopfzeilen, sodass `newrelic:create:deploy-marker` nicht funktioniert
+#### Falsche cURL-Kopfzeilen, wodurch `newrelic:create:deploy-marker` nicht funktioniert
 
-Das System formatiert jetzt die cURL-Kopfzeilen korrekt, sodass der `newrelic:create:deploy-marker`-Befehl erfolgreich eine Bereitstellungsmarkierung in New Relic erstellen kann. Zuvor verhinderten falsche cURL-Kopfzeilen die Erstellung einer Bereitstellungsmarkierung in New Relic.
+Das System formatiert jetzt die cURL-Kopfzeilen korrekt, sodass der Befehl `newrelic:create:deploy-marker` eine Bereitstellungsmarkierung in New Relic erfolgreich erstellen kann. Zuvor verhinderten falsche cURL-Kopfzeilen die Erstellung einer Bereitstellungsmarkierung in New Relic.
 
 _ACP2E-3096 - [GitHub-Problem](https://github.com/magento/magento2/issues/37641) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/6a185204)_
 
@@ -779,15 +779,15 @@ _AC-10826 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3ea
 
 Das System verarbeitet jetzt Ausnahmen ordnungsgemäß, wenn ein Produkt von der Seite Produkt vergleichen zum Warenkorb hinzugefügt wird und eine Meldung des Nachrichten-Managers im Controller angezeigt wird. Zuvor führte eine Ausnahme dazu, dass eine JSON-codierte Seite zurückgegeben wurde, anstatt ordnungsgemäß erfasst und verarbeitet zu werden.
 
-_AC-10660 - [GitHub-Problem](https://github.com/magento/magento2/issues/38200) - [GitHub-Code-](https://github.com/magento/magento2/pull/38257) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0c53bbf7)_
+_AC-10660 - [GitHub-Problem](https://github.com/magento/magento2/issues/38200) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38257) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0c53bbf7)_
 
 #### GTag sendet keine Transaktionspreise und -summen.
 
 Das System sendet jetzt die Transaktionspreise und -summen korrekt an das Google-Tag, wenn das GT-Tag aktiviert ist, was eine genaue Verfolgung der E-Commerce-Daten gewährleistet. Zuvor wurde die Währung fälschlicherweise als Teil der „All“-Bestellungen gesendet, anstatt mit der einzelnen Bestellung verknüpft zu werden.
 
-_AC-10698 - [GitHub-Problem](https://github.com/magento/magento2/issues/37348) - [GitHub-Code-](https://github.com/magento/magento2/pull/37504) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37349)_
+_AC-10698 - [GitHub-Problem](https://github.com/magento/magento2/issues/37348) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37504) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37349)_
 
-#### [Problem] [Checkout] Abhängigkeitsanweisungen in der E-Mail-Vorlage für fehlgeschlagene Zahlungen aktualisiert
+#### [Problem] [Checkout] Abhängige Anweisungen in fehlgeschlagener Zahlungs-E-Mail-Vorlage aktualisiert
 
 Das System lässt nun bei virtuellen Produkten die Lieferadresse und Versandmethode in der Vorlage für fehlgeschlagene Zahlungen korrekt aus, sodass die E-Mail nur relevante Informationen enthält. Zuvor enthielt die fehlgeschlagene Zahlungs-E-Mail für virtuelle Produkte fälschlicherweise die Versandadresse und die Versandmethode.
 
@@ -835,7 +835,7 @@ Das System entfernt jetzt die Warenkorb-Preisregel für angemeldete Benutzer kor
 
 _AC-12541 - [GitHub-Problem](https://github.com/magento/magento2/issues/38944) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/7d5e3906)_
 
-#### [Problem] [FUNKTION] Leistungsoptimierung großer Warenkörbe durch…
+#### [Problem] [FUNKTION] Leistungsoptimierung großer Warenkörbe durch Verhindern von…
 
 Das System optimiert jetzt die Leistung für große Warenkörbe, indem doppelte getActions-Aufrufe verhindert werden, was die Geschwindigkeit und Effizienz von Warenkorbvorgängen erhöht. Zuvor wurde bei einem Warenkorb mit mehreren Artikeln die getActions-Funktion mehrmals aufgerufen, was die Systemleistung verlangsamte.
 
@@ -871,13 +871,13 @@ Der „Warenkorb“ auf der linken Seite wird aktualisiert, wenn Sie die Artikel
 
 _ACP2E-2620 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/39d54c2d)_
 
-#### [Cloud] Verkaufsregel nicht auf die erste Bestellung von Multi-Shipping angewendet
+#### [Verkaufsregel in Cloud] nicht auf die erste Bestellung von Multi-Shipping angewendet
 
 Nach der Fehlerbehebung wird der Rabatt für jede Bestellung desselben Multi-Shipping-Angebots korrekt angezeigt.
 
 _ACP2E-2646 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/f89a447e)_
 
-#### [Cloud] Produktionsanfragen zum Hinzufügen desselben Produkts zum Warenkorb führen zu zwei separaten Elementen in der Warenkorb-REST-API
+#### [Parallele Cloud]-Produktionsanfragen zum Hinzufügen desselben Produkts zum Warenkorb führen zu zwei separaten Elementen in der Warenkorb-REST-API
 
 Das System verarbeitet jetzt korrekt mehrere parallele Anfragen, um dasselbe Produkt zum Warenkorb in einem einzigen Zeileneintrag hinzuzufügen, wodurch die Erstellung separater Zeileneinträge für dieselbe SKU verhindert wird. Zuvor führte das parallele Anfordern desselben Produkts über die REST-API zum Warenkorb, zu mehreren Zeileneinträgen für dieselbe SKU.
 
@@ -895,7 +895,7 @@ Die standardmäßige Versandadresse wird jetzt im Kontext der aktivierten Adress
 
 _ACP2E-2798 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/7e0e5582)_
 
-#### [CLOUD] GraphQL addProductsToCart API-Problem mit benutzerdefinierter Option
+#### [Problem mit der CLOUD]-GraphQL-addProductsToCart-API mit benutzerdefinierter Option
 
 GraphQL fügt dasselbe Produkt mit verschiedenen benutzerdefinierten Optionen korrekt in den Warenkorb
 
@@ -905,7 +905,7 @@ _ACP2E-2897 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/c
 
 Das System speichert jetzt eine neue Kundenadresse nur einmal, wenn die Bestellung nicht erstellt werden konnte, wodurch die Erstellung mehrerer identischer Adressen im Falle von Fehlern bei der Bestellplatzierung verhindert wird. Zuvor speicherte das System jedes Mal eine neue Adresse, wenn ein Bestellplatzierungsversuch unternommen wurde, unabhängig davon, ob der Auftrag erfolgreich erstellt wurde oder nicht.
 
-_ACP2E-2923 - [GitHub-Code-](https://github.com/magento/magento2/commit/001e5188) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/2ebcef39)_
+_ACP2E-2923 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/001e5188) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/2ebcef39)_
 
 #### Die Neuanordnung einer Kundenbestellung über ein Gastbestellungsformular führt zu einem leeren Warenkorb
 
@@ -961,7 +961,7 @@ Die Artikel im Warenkorb des Kunden verschwinden nicht mehr, weil ein Produkt ge
 
 _ACP2E-3488 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1984c61c)_
 
-#### [CLOUD] Funktion „Schaltfläche neu anordnen“
+#### [CLOUD]-Funktion zur Neuanordnung von Schaltflächen
 
 Wenn Sie eine Bestellung im Administratorbereich neu bestellen, werden jetzt Produkte mit Lager zum Angebot hinzugefügt, auch wenn es einige Produkte in der ursprünglichen Bestellung gibt, die nicht mehr vorrätig sind. Vor der Fehlerbehebung wurden keine Produkte zum neuen Angebot hinzugefügt, wenn Produkte ohne Lager in der ursprünglichen Bestellung waren.
 
@@ -975,9 +975,9 @@ _ACP2E-3622 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3
 
 ### Warenkorb &amp; Checkout, Checkout/ Eine Seite Checkout
 
-#### [Zufällige Fehler] Das Feld „E-Mail“ wird nicht gerendert oder benötigt viel Zeit, um auf der Kaufbestätigungs-, Versand- oder Zahlungsseite anzuzeigen.
+#### [Das Feld für zufällige Fehler]-E-Mails wird nicht gerendert oder benötigt viel Zeit, um auf der Kaufbestätigungs-, Versand- oder Zahlungsseite anzuzeigen.
 
-Commerce rendert jetzt das **[!UICONTROL Email]** auf den Seiten Checkout-Versand und Zahlung wie erwartet. Zuvor war dieses Feld entweder nicht vorhanden oder wurde langsam gerendert.
+Commerce rendert jetzt das Feld **[!UICONTROL Email]** auf den Seiten für den Checkout-Versand und die Zahlung wie erwartet. Zuvor war dieses Feld entweder nicht vorhanden oder wurde langsam gerendert.
 
 _AC-9386 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/e1babcfd)_
 
@@ -995,7 +995,7 @@ _ACP2E-3097 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b
 
 Die Funktion Instant Purchase wählte fälschlicherweise die teurere In-Store-Lieferoption für konfigurierbare Produkte anstelle der günstigsten Pauschalmethode aus. Durch diese Fehlerbehebung wird sichergestellt, dass die richtige Versandmethode auf der Grundlage des tatsächlichen Preises ausgewählt wird.“
 
-_AC-12119 - [GitHub-Problem](https://github.com/magento/magento2/issues/38811) - [GitHub-Code-](https://github.com/magento/magento2/pull/38819) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/29fe9097)_
+_AC-12119 - [GitHub-Problem](https://github.com/magento/magento2/issues/38811) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38819) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/29fe9097)_
 
 ### Katalog
 
@@ -1013,13 +1013,13 @@ _AC-10953 - [GitHub-Problem](https://github.com/magento/magento2/issues/38390) -
 
 #### Kategoriebeschreibung WYSIWYG ist in nicht standardmäßiger Storeview leer
 
-Das System speichert jetzt die Kategoriebeschreibung korrekt im WYSIWYG-Editor und zeigt sie an, wenn eine Kategorie auf der Store-Ansichtsebene bearbeitet wird. Zuvor war der WYSIWYG-Editor nach dem Speichern einer Kategoriebeschreibung auf Store-Ansichtsebene leer.
+Das System speichert nun die Kategoriebeschreibung im WYSIWYG-Editor korrekt und zeigt sie an, wenn eine Kategorie auf der Store-Ansichtsebene bearbeitet wird. Zuvor war der WYSIWYG-Editor nach dem Speichern einer Kategoriebeschreibung auf Store-Ansichtsebene leer.
 
 _AC-11804 - [GitHub-Problem](https://github.com/magento/magento2/issues/38622) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38623)_
 
 #### Es ist nicht möglich, konfigurierbare Produkte neu anzuordnen, wenn ein Kontrollkästchen für eine benutzerdefinierte Option aktiviert ist
 
-Das System verarbeitet jetzt die Neuanordnung von konfigurierbaren Produkten mit einer einzigen ausgewählten benutzerdefinierten Checkbox-Option korrekt, was eine erfolgreiche Warenkorberstellung ermöglicht. Zuvor führte der Versuch, solche Produkte neu zu bestellen, zu einem Fehler und verhinderte, dass Artikel zum Warenkorb hinzugefügt wurden.
+Das System verarbeitet jetzt die Neuanordnung von konfigurierbaren Produkten mit einer einzigen ausgewählten benutzerdefinierten Checkbox-Option korrekt, was eine erfolgreiche Korberstellung ermöglicht. Zuvor führte der Versuch, solche Produkte neu zu bestellen, zu einem Fehler und verhinderte, dass Artikel zum Warenkorb hinzugefügt wurden.
 
 _AC-11970 - [GitHub-Problem](https://github.com/magento/magento2/issues/38736) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1d144bce)_
 
@@ -1041,7 +1041,7 @@ Das System zeigt jetzt alle Werte in der Dropdown-Liste korrekt an, wenn ein neu
 
 _AC-13068 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/47b448e2)_
 
-#### [Problem] Aktuelle Sore-ID für Laufzeitcache der Kategorie verwenden
+#### [Problem] Aktuelle Sore-ID für Kategorie-Laufzeitcache verwenden
 
 Das System verwendet jetzt die aktuelle Speicher-ID für den Laufzeitcache der Kategorie korrekt, um zu verhindern, dass Daten überschrieben werden, wenn die Emulation verwendet wird oder benutzerdefinierter Code die Kategorie in verschiedenen Stores speichert. Zuvor stammte das in der Laufzeit gespeicherte Objekt möglicherweise aus dem falschen Speicher, was zu einer Datenüberschreibungen führte.
 
@@ -1049,17 +1049,17 @@ _AC-13296 - [GitHub-Problem](https://github.com/magento/magento2/issues/39310) -
 
 #### bin/magento sampleData:deploy —no-update löst eine Ausnahme aus
 
-Das System akzeptiert jetzt bei Verwendung der Option —no-update im Beispieldaten:deploy-Befehl einen booleschen Wert korrekt, wodurch Fehler bei der Bereitstellung von Beispieldaten vermieden werden. Zuvor wurde bei der Verwendung dieses Befehls ein Fehler ausgelöst, da das System fälschlicherweise einen ganzzahligen Wert erwartet hatte.
+Das System akzeptiert jetzt bei Verwendung der Option —no-update im Befehl sampledata:deploy korrekt einen booleschen Wert, wodurch Fehler bei der Bereitstellung von Beispieldaten vermieden werden. Zuvor wurde bei der Verwendung dieses Befehls ein Fehler ausgelöst, da das System fälschlicherweise einen ganzzahligen Wert erwartet hatte.
 
 _AC-13324 - [GitHub-Problem](https://github.com/magento/magento2/issues/39344) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39345)_
 
-#### [Problem] Behebung der Verwendung des EAV-Cache-Typs
+#### [Problem] Nutzung des EAV-Cache-Typs korrigieren
 
 Das System verwendet jetzt den EAV-Cache-Typ an allen relevanten Stellen korrekt, um ein konsistentes und effizientes Daten-Caching sicherzustellen. Zuvor wurde der EAV-Cache-Typ nicht konsistent verwendet, was zu potenziellen Ineffizienzen und Inkonsistenzen bei der Datenzwischenspeicherung führte.
 
 _AC-13355 - [GitHub-Problem](https://github.com/magento/magento2/issues/32322) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/31264)_
 
-#### Die erweiterte Katalogsuche mit leeren Daten wird in die Verzweigung für Suchergebnisse [.2.4.dev verschoben]
+#### Die erweiterte Katalogsuche mit leeren Daten wird zur Suchergebnisseite[2.4.dev Verzweigung] geleitet.
 
 Das System speichert Benutzer jetzt korrekt auf der Seite Erweiterte Suche und zeigt eine Fehlermeldung an, wenn sie versuchen, eine Suche durchzuführen, ohne Daten einzugeben. Zuvor wurden Benutzer bei einer leeren Suche zur Seite für die erweiterte Katalogsuche weitergeleitet, wobei eine Meldung angezeigt wurde, die sie aufforderte, ihre Suche zu ändern.
 
@@ -1077,7 +1077,7 @@ Das System enthält jetzt einen eindeutigen Schlüssel in den Spalten „option_
 
 _AC-6738 - [GitHub-Problem](https://github.com/magento/magento2/issues/24718) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/28796)_
 
-#### [Problem] Verwenden Sie die Sichtbarkeitsklasse für den Produkt-Indexer der Kategorie anstelle hartcodierter Werte.
+#### [Problem] Verwenden Sie die Sichtbarkeitsklasse für den Produkt-Indexer der Kategorie anstelle hartcodierter Werte
 
 Das System verwendet jetzt die Sichtbarkeitsklasse für den Produkt-Indexer der Kategorie anstelle hartcodierter Werte, was die Modularität verbessert. Zuvor wurden im Produkt-Indexer der Kategorie hartcodierte Werte verwendet, was die Flexibilität und Anpassungsfähigkeit einschränkte.
 
@@ -1113,7 +1113,7 @@ Leistungsverbesserung durch Einsparung von Produkten im Paket
 
 _ACP2E-2630 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b2286ecf)_
 
-#### [On-Premise] Der Neuindizierungsprozess ist beim Erstellen von Katalogpreisregeln ineffizient
+#### [On-Premise]-Neuindizierungsprozess ist beim Erstellen von Katalogpreisregeln ineffizient
 
 Durch das Speichern der Katalogpreisregel werden Indexer nicht ungültig, sondern nur die betroffenen Produkte neu indiziert
 
@@ -1139,7 +1139,7 @@ _ACP2E-2785 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/c
 
 #### [Cloud] Falscher Bundle-Produktpreis bei Verwendung mit Stufenpreisen
 
-Zuvor wurden bei der Berechnung bestimmter prozentualer Rabatte, gerundet auf 2 Dezimalpunkte, unterschiedliche Endpreise für die Warenkorb- und Produktlistenseite/Produktdetailseite ermittelt. Nachdem diese Fehlerbehebung angewendet wurde, ist der Endpreis für das Bundle-Produkt derselbe wie auf der Produktdetailseite, der Produktlistenseite und der Mini-Warenkorbseite.
+Zuvor wurden bei der Berechnung bestimmter prozentualer Rabatte, auf 2 Dezimalpunkte aufgerundet, unterschiedliche Endpreise für die Warenkorb- und Produktlistenseite/Produktdetailseite ermittelt. Nachdem diese Fehlerbehebung angewendet wurde, ist der Endpreis für das Bundle-Produkt derselbe wie auf der Produktdetailseite, der Produktlistenseite und der Mini-Warenkorbseite.
 
 _ACP2E-2799 - [GitHub-Problem](https://github.com/magento/magento2/issues/38091) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b2286ecf)_
 
@@ -1185,7 +1185,7 @@ Bundle-Produkte, die im aktuellen Store-Kontext nicht verfügbar sind, werden ni
 
 _ACP2E-2874 - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/bc37ec76)_
 
-#### [Cloud] Problem mit Zitaten in der Architektur mit mehreren Websites
+#### [Cloud] Zitatfrage in der Architektur mit mehreren Websites
 
 Zuvor konnten in einer Multi-Website-Architektur mit unterschiedlichen Währungen und Kundengruppen keine Rabatte korrekt auf den Store angewendet werden. Nachdem diese Fehlerbehebung implementiert wurde, wird die Multi-Website-Architektur mit unterschiedlichen Preisnachlässen für Kundengruppen erfolgreich auf verschiedene Stores angewendet.
 
@@ -1197,7 +1197,7 @@ In der Browser-Konsole tritt beim Löschen der Option aus dem Produktpaket kein 
 
 _ACP2E-2909 - [GitHub-Problem](https://github.com/magento/magento2/issues/38505) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/93d50f8d)_
 
-#### [Cloud] Bundle Falsche Produktpreise in Bestellbestätigung
+#### [Falsche Preise für das ]-Cloud-Bundle-Produkt in Bestellbestätigung
 
 Der korrekte Betrag wird für Bundle-Optionen in der Reihenfolge auf der Storefront angezeigt, wenn eine andere Währung als die Basiswährung verwendet wurde.
 
@@ -1209,7 +1209,7 @@ Produktbilder und Videos werden im globalen Umfang konfiguriert. Da ein Produktv
 
 _ACP2E-2956 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/a4fbf702)_
 
-#### [Cloud] URL-Aktualisierung nur für store_id=0
+#### [Cloud]-URL-Aktualisierung nur für store_id=0
 
 Der „URL-Pfad“ wird jetzt mit der richtigen Store-ID gespeichert. Zuvor war die Store-ID falsch, was dazu führte, dass beim Verschieben von Kategorien falsche URL-Pfade in der Datenbank verbleiben.
 
@@ -1221,7 +1221,7 @@ Falsche Produktverknüpfungsdaten in REST-API-Aufrufen verursachen keine kritisc
 
 _ACP2E-3009 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/a4fbf702)_
 
-#### [Cloud] Problem Nur für Mobilgeräte kann das PDP-Bild nicht gequetscht werden
+#### [Problem mit Cloud] Mobile kann nur das PDP-Bild nicht zusammendrücken
 
 Das System unterstützt jetzt die Pinch-to-Zoom-Funktion auf Produktdetailseitenbildern in der mobilen Ansicht auf Chrome, wodurch das mobile Benutzererlebnis verbessert wird. Zuvor wurde das Bild in der mobilen Ansicht auf Chrome beim Doppeltippen nicht wie erwartet vergrößert.
 
@@ -1245,7 +1245,7 @@ Das System löscht jetzt die Bundle-Optionen korrekt, ohne einen Fehler auszulö
 
 _ACP2E-3076 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/6a185204)_
 
-#### [Cloud] Bilddatei ist im New Relic-Fehlerprotokoll nicht vorhanden
+#### [Bilddatei von Cloud] existiert nicht im New Relic-Fehlerprotokoll
 
 Das System synchronisiert jetzt benutzerdefinierte Platzhalterbilder mit dem lokalen Speicher, um sicherzustellen, dass sie bei der Verwendung von Remote-Speicher wie AWS S3 korrekt gerendert werden. Zuvor konnten benutzerdefinierte Platzhalterbilder bei der Verwendung des Remote-Speichers nicht gerendert werden, was zu einer fehlerhaften Bildanzeige und zu Fehlerprotokollen führte.
 
@@ -1257,21 +1257,21 @@ Der RSS-Feed für neue Produkte wird jetzt aktualisiert, wenn ein Produkt als ne
 
 _ACP2E-3103 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d01ee51e)_
 
-#### [Cloud] Die GQL-Antwort der Produktmediensammlung ist nicht nach Bildposition sortiert
+#### Die GQL-Antwort der [Cloud]-Produktmediensammlung ist nicht nach Bildposition sortiert
 
 Das System sortiert jetzt die Elemente in der Mediensammlung korrekt nach der Position in der GraphQL-Antwort, um eine genaue Anzeigereihenfolge zu gewährleisten. Zuvor wurden Elemente in der Mediensammlung nicht nach Position sortiert, was zu einer falschen Anzeigereihenfolge führte.
 
 _ACP2E-3126 - [GitHub-Problem](https://github.com/magento/magento2/issues/37671) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b21e5d91)_
 
-#### [Cloud] Unterkategorieelemente werden nicht in den Widgets angezeigt, die im Admin-Backend bearbeitet werden
+#### [Elemente der Unterkategorie Cloud] werden nicht in den Widgets angezeigt, die im Admin-Backend bearbeitet werden
 
 Die Kategoriestruktur auf der neuen Widget-Seite sollte keine Probleme mehr beim Laden von Kategorien der Stufe 5+ aufweisen. Zuvor fehlten beim Laden des Baums über die Kategorie der Ebene 5 hinaus einige Kategorien.
 
 _ACP2E-3136 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/148c3ead)_
 
-#### [cloud] Problem beim Zoomen und Verschieben mit zwei Fingern auf dem echten Mobilgerät
+#### [Cloud] Zoom und Verschieben von Problemen mit zwei Fingern auf dem echten Mobilgerät
 
-Das System stellt nun auf mobilen Geräten eine konsistente Bildzoom-Funktionalität sicher und sorgt so für ein reibungsloses und vorhersehbares Benutzererlebnis. Zuvor war die Bildzoom-Funktion inkonsistent und zoomte bei der Ansicht auf einem Mobilgerät nach einem bestimmten Punkt plötzlich heraus.
+Das System stellt nun auf mobilen Geräten eine konsistente Bildzoom-Funktionalität sicher und sorgt so für ein reibungsloses und vorhersehbares Benutzererlebnis. Zuvor war die Bildzoomfunktion inkonsistent und zoomte bei der Ansicht auf einem Mobilgerät nach einem bestimmten Punkt plötzlich heraus.
 
 _ACP2E-3198 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1366ae5e)_
 
@@ -1281,17 +1281,17 @@ Jetzt sind keine Elemente in der Wunschliste sichtbar, wenn ein Produkt nicht im
 
 _ACP2E-3282 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/5184c067)_
 
-#### Auswahl für alle verwandten Produkte/Aufheben der Auswahl für alle Probleme
+#### Select - Alle Probleme mit verwandten Produkten/Auswahl aufheben
 
-Zuvor funktionierten die Schaltflächen „Alle auswählen“/„Alle deaktivieren“ für zugehörige Produkte nicht richtig, wenn ein Produkt manuell ausgewählt wurde. Nach der Fehlerbehebung funktionieren diese Schaltflächen nun auch nach der manuellen Auswahl konsistent und stellen sicher, dass alle Produkte richtig ausgewählt oder deaktiviert sind.
+Zuvor funktionierten die Schaltflächen &quot;Select All“/„Unselect All“ für zugehörige Produkte nicht richtig, wenn ein Produkt manuell ausgewählt wurde. Nach der Fehlerbehebung funktionieren diese Schaltflächen nun auch nach der manuellen Auswahl konsistent und stellen sicher, dass alle Produkte richtig ausgewählt oder deaktiviert sind.
 
 _ACP2E-3286 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/fd5cf3af)_
 
-#### [Cloud] Übersetzen von Warnhinweis-E-Mails in die falsche Sprache
+#### [Cloud] Übersetzen von Stock-Warnhinweis-E-Mails in die falsche Sprache
 
 Wenn Stock-/Preis-Warnhinweise für eine Website mit mehreren Store-Ansichten in verschiedenen Sprachen gesendet werden, wird die Sprache für die Store-Ansicht, in der der Warnhinweis erstellt wurde, in der E-Mail verwendet.
 
-_ACP2E-3336 - [GitHub-Code-](https://github.com/magento/magento2/commit/a4cf5e62) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/9f3e63d1)_
+_ACP2E-3336 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/a4cf5e62) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/9f3e63d1)_
 
 #### Die Namen von deaktivierten Kategorien sind in der Kategoriestruktur nicht mehr ausgegraut
 
@@ -1355,7 +1355,7 @@ _ACP2E-3641 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/9
 
 ### Katalog, Inhalt
 
-#### [Cloud]-Cache wird nicht ungültig gemacht.
+#### Der Cache von [Cloud] wird nicht ungültig gemacht.
 
 Beim Speichern einer CMS-Seite mit einem aktualisierten Design-Layout wurde diese zuvor nicht ordnungsgemäß am Frontend dargestellt. Nachdem diese Fehlerbehebung angewendet wurde, wird das entsprechende Design-Layout am Frontend angezeigt, wenn wir das Design-Layout ändern und die CMS-Seite speichern.
 
@@ -1381,7 +1381,7 @@ Das System stellt jetzt sicher, dass die Sammlungen für Sendungen und Gutschrif
 
 _AC-9111 - [GitHub-Problem](https://github.com/magento/magento2/issues/37561) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37562)_
 
-#### [Cloud]Follow-up: Beim Datenvergleich bei der Überprüfung, ob die Daten Änderungen aufweisen, stimmen die Werte nicht überein
+#### [Cloud]Follow-up: Bei der Überprüfung, ob die Daten Änderungen aufweisen, stimmt der Datenvergleich nicht überein.
 
 Zuvor wurde das Speicherobjekt jedes Mal ohne Datenänderungen aufgerufen (für ein numerisches Datenfeld wie int/float/double). Das Flag „_hasDataChanges“ wird als „true“ Trigger und die Speicherfunktion wird aufgerufen. Außerdem werden die von der Zeichenfolge gekapselten Gleitkommazahlen nicht geprüft. Nach dieser Korrektur ruft die Speicherfunktion nur noch auf, wenn die Daten geändert werden. Der Datenwert für int/float/double-check mit dem Wert, der an die Funktion übergeben wird, und führt eine strikte Typübereinstimmung durch
 
@@ -1395,7 +1395,7 @@ Beim Filtern nach category_uid werden nur die direkt untergeordneten Kategorien 
 
 _ACP2E-3090 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/93d50f8d)_
 
-#### [Cloud] GraphQL-Produktsortierung funktioniert nicht
+#### [Die Sortierung von Cloud]-GraphQL-Produkten funktioniert nicht
 
 Die GraphQL-Produktsortierung nach mehreren Feldern, wenn die Felder in Variablen übergeben werden, funktioniert jetzt erwartungsgemäß.
 
@@ -1409,7 +1409,7 @@ _ACP2E-3312 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1
 
 ### Katalog, Preise, Staging und Vorschau
 
-#### [Cloud] API-Endpunkt für Sonderpreise gibt einen Fehler zurück, wenn eine große Anzahl von Produkten gleichzeitig aktualisiert wird
+#### Der API-Endpunkt [Cloud] für Sonderpreise gibt einen Fehler zurück, wenn eine große Anzahl von Produkten gleichzeitig aktualisiert wird
 
 Jetzt erstellt die Special Price Bulk Update API für jeden Datumsbereich eine einzelne Kampagne anstelle mehrerer geplanter Aktualisierungen für jedes Produkt und jeden Datumsbereich. Außerdem unterstützt es gleichzeitige API-Anfragen für eine schnellere Verarbeitung einer großen Anzahl von SKUs.
 
@@ -1439,7 +1439,7 @@ Zuvor funktionierte das benutzerdefinierte Attribut „Ja/Nein“ mit dem _* „
 
 _ACP2E-2757 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ba25af8a)_
 
-#### [Cloud] Elastischer Suchfehler auf bestimmten Kategorieseiten
+#### [Fehler bei der elastischen Suche in Cloud] bei bestimmten Kategorieseiten
 
 Zuvor wurde mit dem erwähnten Konfigurations-Ticket, wenn wir den Preis 0 für mehrere Produkte setzen, eine Ausnahme auf der Frontend-Kategorieseite ausgelöst. Nachdem diese Fehlerbehebung angewendet wurde, wenn mehrere Produktpreise 0 sind und wir die Kategorieseite im Frontend laden, wird keine Ausnahme ausgelöst und die Kategorieseite wird erfolgreich geladen.
 
@@ -1451,7 +1451,7 @@ Nach der Fehlerbehebung kann eine Instanz der Klasse Magento\CatalogSearch\Model
 
 _ACP2E-3345 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1366ae5e)_
 
-#### [CLOUD] Problem mit Produkten ist nach dem Speichern in Magento Admin nicht im Frontend sichtbar
+#### [CLOUD]-Problem mit Produkten ist nach dem Speichern in Magento Admin nicht in Frontend sichtbar
 
 Nach der Fehlerbehebung werden konfigurierbare Produkte, die untergeordnete Produkte mit langen Namen haben, in der Storefront nicht übersehen.
 
@@ -1459,7 +1459,7 @@ _ACP2E-3521 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1
 
 ### Cloud
 
-#### [Cloud] PHPSESSID ändert jede POST-Anfrage
+#### [Cloud]-PHPSESSID ändert jede POST-Anfrage
 
 PHPSESSID wird bei POST-Anfragen im Frontend-Bereich für einen angemeldeten Kunden nicht mehr neu generiert, wenn der L2-Redis-Cache aktiviert ist und der Kunde vom Backend aktualisiert wurde
 
@@ -1479,7 +1479,7 @@ Das System zeigt jetzt den Preis nicht vorrätiger einfacher Produkte im Widget 
 
 _AC-10539 - [GitHub-Problem](https://github.com/magento/magento2/issues/38167) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38159)_
 
-#### [Problem] Korrigieren Sie Tippfehler und Grammatik in der Datei acl.xsd
+#### [Problem] Korrigieren von Tippfehler und Grammatik in der Datei acl.xsd
 
 Das System korrigiert jetzt einen Tippfehler und Grammatikfehler in der Datei acl.xsd, wodurch die Klarheit und Genauigkeit der Dokumentation verbessert wird. Zuvor enthielt die Datei acl.xsd einen Tippfehler und eine falsche Grammatik, was möglicherweise zu Verwirrung führen konnte.
 
@@ -1509,7 +1509,7 @@ Das System enthält jetzt eine separate Spalte, in der die Meldung „Standardwe
 
 _AC-13054 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/47b448e2)_
 
-#### [Problem] Stellt die Abwärtskompatibilität mit TinyMCE-Plug-ins wieder her (nach dem…
+#### [Problem] Stellt die Abwärtskompatibilität mit TinyMCE-Plug-ins wieder her (danach…
 
 Das System stellt jetzt die Abwärtskompatibilität mit TinyMCE-Plug-ins wieder her, sodass Funktionen, die innerhalb des Plug-ins definiert sind, aufgerufen werden können, wenn das Widget von einem anderen Ort verwendet wird. Zuvor gab es aufgrund einer Änderung in der TinyMCE-Version die Plug-ins die Widgets nicht als -Objekt zurück, was zu einem Fehler beim Versuch führte, bestimmte Funktionen auf der Widget-Instanz aufzurufen.
 
@@ -1521,13 +1521,13 @@ Das System zeigt nun die Ordnerstruktur korrekt an und ermöglicht das Hochladen
 
 _AC-9638 - [GitHub-Problem](https://github.com/magento/magento2/issues/38026) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38025)_
 
-#### [On-Premise] Problem mit dynamischen Blöcken
+#### Problem mit dem dynamischen Block [On-Premise]
 
 Widgets werden jetzt innerhalb dynamischer Blöcke ordnungsgemäß gerendert.
 
 _ACP2E-2392 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/a12063bd)_
 
-#### [Cloud] Frontend wird aufgrund eines Problems in der Newsletter-Vorlage nicht geladen
+#### [Cloud]-Frontend wird aufgrund eines Problems in der Newsletter-Vorlage nicht geladen
 
 Das Hinzufügen von Blöcken über den CMS-Seiteninhaltsabschnitt führt nicht mehr zu einer Ausnahme
 
@@ -1561,15 +1561,15 @@ _ACP2E-2970 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3
 
 Das System speichert jetzt mit Page Builder korrekt die im Administratorbereich vorgenommenen Änderungen, ohne den Fehler „Page Builder wurde 5 Sekunden lang gerendert, ohne Sperren freizugeben“ auszulösen. In der Browser-Konsole. Zuvor trat dieser Fehler beim Versuch auf, Änderungen zu speichern, wodurch die erfolgreiche Aktualisierung des Inhalts verhindert wurde.
 
-_ACP2E-3064 - [GitHub-Code-](https://github.com/magento/magento2/commit/35b1b1da) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4d5db10a)_
+_ACP2E-3064 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/35b1b1da) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4d5db10a)_
 
-#### [CLOUD] Keine Schaltflächen von Checkout oder Warenkorb bearbeiten im Warenkorbabschnitt
+#### [CLOUD] Keine Schaltflächen für „Checkout“ oder „Warenkorb bearbeiten“ im Warenkorbabschnitt
 
 Das Bundle-Produkt wird jetzt fehlerfrei über Widgets zum Warenkorb hinzugefügt.
 
-_ACP2E-3092 - [GitHub-Code-](https://github.com/magento/magento2/commit/b21e5d91) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4ebe3f1d)_
+_ACP2E-3092 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b21e5d91) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4ebe3f1d)_
 
-#### [CLOUD] Schaltfläche Bild hochladen funktioniert nicht
+#### Die Schaltfläche zum Hochladen des Bildes in [CLOUD] funktioniert nicht
 
 Bevor die Schaltfläche Bild hochladen für Banner und Regler von PageBuilder nicht erwartungsgemäß funktionierte, wird durch Drücken von nun der lokale Datei-Manager geöffnet, um das gewünschte Bild zum Hochladen auszuwählen.
 
@@ -1609,21 +1609,21 @@ _ACP2E-3428 - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-bui
 
 Die Auswahl der Schriftgröße und Schriftfamilie ist jetzt im WYSIWYG-Editor verfügbar. Vor dieser Fehlerbehebung waren diese bei TinyMCE 7 nicht in der Editor-Oberfläche verfügbar.
 
-_ACP2E-3430 - [GitHub-Code-](https://github.com/magento/magento2/commit/d50f6b5d) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/2c2f7a0e)_
+_ACP2E-3430 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d50f6b5d) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/2c2f7a0e)_
 
 #### TinyMCE 7 Editor Schriftgröße in der Admin in PT und nicht PX Bitte klären
 
 Vor der Korrektur konnten Sie die Schriftgröße in px in WYSIWYG-Bereichen nicht angeben. Jetzt können Sie die Schriftgröße in px statt pt einstellen.
 
-_ACP2E-3483 - [GitHub-Code-](https://github.com/magento/magento2/commit/3f12d152) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/20aa5d7a)_
+_ACP2E-3483 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3f12d152) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/20aa5d7a)_
 
 #### Der Produktinhaltstyp in Page Builder wird ohne korrekte Meldungen reduziert
 
 Vor der Korrektur wurde die HTML-Vorschau nicht richtig generiert, wenn es keine Produkte im Widget gab. Jetzt wird die leere Antwort ordnungsgemäß generiert und das Produkt-Widget wird in der Vorschau korrekt angezeigt.
 
-_ACP2E-3490 - [GitHub-Code-](https://github.com/magento/magento2/commit/3f12d152) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/20aa5d7a)_
+_ACP2E-3490 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3f12d152) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/20aa5d7a)_
 
-#### [Page Builder]Hinzufügen der Produktliste zum Blockieren führt zu Fehlern
+#### [Seiten-Builder]Das Hinzufügen einer Produktliste zur Blockierung führt zu Fehlern
 
 Das Hinzufügen der Bundle-Produktliste zum -Block über den Seiten-Builder führt jetzt nicht mehr zu Fehlern
 
@@ -1651,7 +1651,7 @@ _AC-9240 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/7d5e
 
 ### Framework
 
-#### [Question]Unused Type configuration in `app/code/Magento/Translation/etc/di.xml`
+#### [Frage]Konfiguration von nicht verwendetem Typ in `app/code/Magento/Translation/etc/di.xml`
 
 Das System entfernt jetzt nicht verwendete Abhängigkeiten in der Konfiguration, was die Code-Sauberkeit und -Effizienz insgesamt verbessert. Zuvor gab es in der Konfiguration nicht verwendete Abhängigkeiten, die zu keiner Funktion beitrugen.
 
@@ -1673,7 +1673,7 @@ _AC-10738 - [GitHub-Problem](https://github.com/magento/magento2/issues/38298) -
 
 Das System führt nun den Befehl zur Neuindizierung erfolgreich aus, ohne dass Fehler auftreten, unabhängig von der mit PHP kompilierten libxml-Version. Zuvor führte die Ausführung des Befehls re-index zu einem Fehler „Catalog Search index process error during indexation process“, wenn PHP mit bestimmten Versionen von libxml kompiliert wurde.
 
-_AC-10838 - [GitHub-Problem](https://github.com/magento/magento2/issues/38254) - [GitHub-Code-](https://github.com/magento/magento2/pull/38553) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0574ac23)_
+_AC-10838 - [GitHub-Problem](https://github.com/magento/magento2/issues/38254) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38553) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0574ac23)_
 
 #### Filter CREATED_AT, STATUS und GRAND_TOTAL zur Abfrage von Kundenaufträgen hinzugefügt und Fehler bei mehreren Filtern behoben
 
@@ -1687,9 +1687,9 @@ Das System optimiert jetzt Abfragen aus verwandten, Upsell- und Crosssell-Blöck
 
 _AC-10991 - [GitHub-Problem](https://github.com/magento/magento2/issues/36667) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38050)_
 
-#### Ausnahme: Warnung: Versuch, auf Array-Offset in zuzugreifen… -> Calendar.php seit Upgrade auf ICU 74.1 (PHP Intl)
+#### Ausnahme: Warnung: Versuch, auf Array Offset in zuzugreifen… -> Calendar.php seit Upgrade auf ICU 74.1 (PHP Intl)
 
-Commerce protokolliert die folgende Ausnahme nicht mehr in der Datei „Exception.log“, wenn ein Käufer oder Händler die Storefront oder den Administrator besucht: `main.CRITICAL: Exception: Warning: Trying to access array offset on value of type null in /vendor/magento/framework/View/Element/Html/Calendar.php on line 114 in /vendor/magento/framework/App/ErrorHandler.php:62`. [GitHub-38214](https://github.com/magento/magento2/issues/38214)
+Commerce protokolliert die folgende Ausnahme nicht mehr in der Datei „exception.log“, wenn ein Käufer oder Händler die Storefront oder den Administrator besucht: `main.CRITICAL: Exception: Warning: Trying to access array offset on value of type null in /vendor/magento/framework/View/Element/Html/Calendar.php on line 114 in /vendor/magento/framework/App/ErrorHandler.php:62`. [GitHub-38214](https://github.com/magento/magento2/issues/38214)
 
 _AC-11423 - [GitHub-Problem](https://github.com/magento/magento2/issues/38214) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38364)_
 
@@ -1705,9 +1705,9 @@ Die PHPDocs für die Methode \Magento\Framework\Data\Collection::getItemById wur
 
 _AC-11489 - [GitHub-Problem](https://github.com/magento/magento2/issues/38485) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38439)_
 
-#### [Problem] Nur gültige Voreinstellungen während der `setup:di:compile` zulassen
+#### [Problem] Nur gültige Voreinstellungen während `setup:di:compile` zulassen
 
-Das System gibt jetzt während des `setup:di:compile`-Befehls einen Fehler aus, wenn eine Voreinstellung für eine Klasse erstellt wird, die nicht vorhanden ist oder speziell ausgeschlossen wurde, sodass nur gültige Voreinstellungen zulässig sind. Zuvor schlugen diese Szenarien im Hintergrund fehl und machten möglicherweise alle Plug-ins, die mit den ursprünglichen Klassen verknüpft sind, unbrauchbar.
+Das System gibt jetzt während des Befehls `setup:di:compile` einen Fehler aus, wenn eine Voreinstellung für eine Klasse erstellt wird, die nicht vorhanden ist oder speziell ausgeschlossen wurde, sodass nur gültige Voreinstellungen zulässig sind. Zuvor schlugen diese Szenarien im Hintergrund fehl und machten möglicherweise alle Plug-ins, die mit den ursprünglichen Klassen verknüpft sind, unbrauchbar.
 
 _AC-11592 - [GitHub-Problem](https://github.com/magento/magento2/issues/38517) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/33161)_
 
@@ -1717,11 +1717,11 @@ Das System ermöglicht jetzt die Änderung von zuvor schreibgeschützten Eigensc
 
 _AC-11651 - [GitHub-Problem](https://github.com/magento/magento2/issues/38526) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/c8f87c25)_
 
-#### [Problem] AC-2039 AC-1667 Upgrade TinyMCE-Referenzen
+#### [Problem] AC-2039 AC-1667-Upgrade TinyMCE-Referenzen
 
-Die tinymce-neueste Version wurde in composer.json aktualisiert.
+Tinymce wurde auf die neueste Version in composer.json aktualisiert
 
-_AC-11681 - [GitHub-Problem](https://github.com/magento/magento2/issues/38533) - [GitHub-Code-](https://github.com/magento/magento2/pull/36543) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b34c0a75)_
+_AC-11681 - [GitHub-Problem](https://github.com/magento/magento2/issues/38533) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/36543) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b34c0a75)_
 
 #### ChangelogBatchWalker funktioniert nicht in mehreren Threads
 
@@ -1729,13 +1729,13 @@ Das System unterstützt jetzt Process Fork für die MView-Indizierung, wodurch F
 
 _AC-11696 - [GitHub-Problem](https://github.com/magento/magento2/issues/38246) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38248)_
 
-#### [Problem] Umbenennen einer falsch benannten Variablen
+#### [Problem] Variable mit falschem Namen umbenennen
 
 Das System benennt nun die Variable korrekt, die den Betrag an Geld enthält, der noch zurückerstattet werden kann, um Verwirrung beim Debugging zu vermeiden. Zuvor wurde diese Variable fälschlicherweise als totalRefund bezeichnet, was zu Missverständnissen für Entwickler führen konnte.
 
 _AC-11781 - [GitHub-Problem](https://github.com/magento/magento2/issues/38609) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/36205)_
 
-#### [Problem] Übergeben von benutzerdefinierten Attributen an den aktuellen Link über XML
+#### [Problem] Benutzerdefinierte Attribute über XML an aktuellen Link übergeben
 
 Das System ermöglicht jetzt die Übergabe benutzerdefinierter Attribute über XML an den aktuellen Link, um sicherzustellen, dass diese Attribute korrekt angezeigt werden, auch wenn der Link die aktuelle Seite ist. Zuvor wurden keine benutzerdefinierten Attribute für den aktuellen Seitenlink angezeigt, da die Methode getAttributesHtml() für den aktuellen Link nicht verwendet wurde.
 
@@ -1745,9 +1745,9 @@ _AC-11809 - [GitHub-Problem](https://github.com/magento/magento2/issues/38500) -
 
 Das System speichert Seiten jetzt korrekt zwischen, wenn der Parameter MAGE_RUN_CODE festgelegt ist, was eine optimale Leistung gewährleistet. Zuvor wurden Seiten unter diesen Bedingungen nicht zwischengespeichert, was zu potenziellen Leistungsproblemen führte.
 
-_AC-11819 - [GitHub-Problem](https://github.com/magento/magento2/issues/38626) - [GitHub-Code-](https://github.com/magento/magento2/pull/38646) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0c53bbf7)_
+_AC-11819 - [GitHub-Problem](https://github.com/magento/magento2/issues/38626) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38646) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0c53bbf7)_
 
-#### [Problem] Behebung von Inkonsistenzen bei der Ausnahmebehandlung zwischen Entwickler- und Produktionsmodus
+#### [Problem] Behebung von Inkonsistenzen bei der Ausnahmebehandlung zwischen dem Entwickler- und dem Produktionsmodus
 
 Das System verarbeitet jetzt Ausnahmen konsistent zwischen dem Entwickler- und dem Produktionsmodus, wodurch eine unerwartete Weiterleitung zur Anmeldeseite verhindert wird, wenn eine Ausnahme ausgelöst wird. Zuvor konnte eine Inkonsistenz bei der Ausnahmebehandlung zu einer Umleitung zur Anmeldeseite im Produktionsmodus führen, anstatt die Ausnahmemeldung anzuzeigen.
 
@@ -1765,19 +1765,19 @@ Die ProductRepository-Klasse erhält jetzt die Abwärtskompatibilität aufrecht,
 
 _AC-11874 - [GitHub-Problem](https://github.com/magento/magento2/issues/38669)_
 
-#### [Problem] Statische Inhaltsbereitstellung - Typfehler
+#### [Problem] Statische Inhaltsbereitstellung - Fehlertyp
 
 Das System verarbeitet jetzt leere LESS-Dateien während der Bereitstellung statischer Inhalte korrekt und zeigt die Fehlermeldung „LESS-Datei ist leer“ an. Zuvor wurde ein Fehler vom Typ „Falsch“ ausgelöst, wenn während der Bereitstellung eine leere LESS-Datei auftrat.
 
 _AC-11905 - [GitHub-Problem](https://github.com/magento/magento2/issues/38682) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38683)_
 
-#### [Problem] [Anzeigen] Zusätzliches Leerzeichen im Link- und Skript-Tag entfernt
+#### [Problem] [Anzeigen] hat zusätzliches Leerzeichen im Link- und Skript-Tag entfernt
 
 Das System stellt jetzt sicher, dass es keine zusätzlichen Leerzeichen in den Link- und Skript-Tags gibt, was einen saubereren und effizienteren Code bietet. Zuvor konnten zwischen Attributen in den Link- und Skript-Tags doppelte Leerzeichen gefunden werden.
 
 _AC-12002 - [GitHub-Problem](https://github.com/magento/magento2/issues/32920) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/32919)_
 
-#### [Problem] Vermeiden Sie eine Fehlkonfiguration in der Endlosschleife.
+#### [Problem] Vermeiden einer Fehlkonfiguration in der Endlosschleife
 
 Das System vermeidet jetzt eine Endlosschleife, indem es in virtuellen Typkonfigurationen die selbstreferenzielle Zuordnung verhindert. Dadurch wird sichergestellt, dass die Anwendung beim Versuch, einen selbstverweisenden Knoten zu dereferenzieren, nicht in einer Endlosschleife hängt. Wenn eine Konfiguration eines virtuellen Typs zuvor selbstverweisend war, würde dies dazu führen, dass sich die Anwendung unbegrenzt dreht.
 
@@ -1807,7 +1807,7 @@ Das System entfernt jetzt Verweise auf Dateien aus ExtJS, die zuvor entfernt wur
 
 _AC-12597 - [GitHub-Problem](https://github.com/magento/magento2/issues/38960) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38951)_
 
-#### [Problem] Kleinere Bereinigung: Fehlerhafte Verwendung von sprintf wurde behoben, es werden nur 2 Platzhalter verwendet…
+#### [Problem] Kleinere Bereinigung: Fehlerhafte Verwendung von sprintf wurde behoben. Es werden nur 2 Platzhalter verwendet…
 
 Das System verwendet nun die Sprintf-Funktion korrekt mit der entsprechenden Anzahl von Platzhaltern, was die Code-Sauberkeit und -Konsistenz verbessert. Zuvor wurde die Sprint-Funktion fälschlicherweise mit einem zusätzlichen Argument verwendet, was zwar keine größeren Probleme verursachte, aber nicht die richtige Verwendung war.
 
@@ -1819,43 +1819,43 @@ Das System enthält jetzt die FTP-Erweiterung als Abhängigkeit in der Datei com
 
 _AC-12857 - [GitHub-Problem](https://github.com/magento/magento2/issues/39083) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/47b448e2)_
 
-#### [Problem] Behebt den Verweis falscher Klassen in Magento-Modulen.
+#### [Problem]: Es wurden falsche Klassen behoben, auf die in Magento-Modulen verwiesen wird.
 
 Das System verweist jetzt korrekt auf Klassen in -Modulen, um einen reibungsloseren Betrieb zu gewährleisten und Abstürze aufgrund nicht vorhandener Klassen zu verhindern. Dazu gehören eine Fehlerbehebung im Indexer- und Creditmemo-Modul sowie die Implementierung der HttpGetActionInterface-Klasse in der PrintAction-Klasse. Zuvor führten falsche Klassenverweise zu Fehlern und potenziellen Systemabstürzen, und bestimmte Funktionen, wie der Dateiname für CreditMemo-PDF-Dateien und die Neuindizierung von Aktien, funktionierten nicht wie erwartet.
 
 _AC-12869 - [GitHub-Problem](https://github.com/magento/magento2/issues/39126) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37784)_
 
-#### Möglichkeit, Bereich für `dev:di:info` CLI-Befehl zu definieren
+#### Möglichkeit, Bereich für CLI-Befehl `dev:di:info` zu definieren
 
-Das System ermöglicht es Entwicklerinnen und Entwicklern jetzt, einen Bereich für den `dev:di:info` CLI-Befehl zu definieren, wodurch der Entwicklungs- und Debugging-Prozess verbessert wird. Zuvor konnte dieser Befehl nur Informationen für den Bereich GLOBAL anzeigen.
+Das System ermöglicht es Entwicklerinnen und Entwicklern jetzt, einen Bereich für den CLI-Befehl `dev:di:info` zu definieren, wodurch der Entwicklungs- und Debugging-Prozess verbessert wird. Zuvor konnte dieser Befehl nur Informationen für den Bereich GLOBAL anzeigen.
 
 _AC-12964 - [GitHub-Problem](https://github.com/magento/magento2/issues/38758) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38759)_
 
-#### [Problem] Fügen Sie die Eigenschaft isMultipleFiles zur Vorlage des Formularelements hinzu
+#### [Problem]: Fügen Sie die Eigenschaft isMultipleFiles zur Vorlage des Formularelements hinzu
 
 Diese Fehlerbehebung verhindert, dass die Schaltfläche „Nach Bild suchen oder Bild hierher ziehen“ ausgeblendet wird, wenn ein Bild in einem Bildelement mit mehreren Dateien hinzugefügt wird.
 
 _AC-13149 - [GitHub-Problem](https://github.com/magento/magento2/issues/39219) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/36325)_
 
-#### [Problem] Entfernen Sie alle Marketing-GET-Parameter, um den Cache zu minimieren
+#### [Problem] Alle Marketing-GET-Parameter entfernen, um den Cache zu minimieren
 
 Das System entfernt jetzt alle Marketing-GET-Parameter, um die Cache-Nutzung zu optimieren, und spiegelt die Logik wider, die bei der Verwendung von Varnish verwendet wird. Zuvor konnten diese Parameter zu einer Aufblähung des Cache und einer verringerten Leistung führen.
 
 _AC-13279 - [GitHub-Problem](https://github.com/magento/magento2/issues/39266) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39099)_
 
-#### [Problem] [PHPDOC] Fehlerbehebung für fehlerhafte phpdoc Magento\Directory\Model\AllowedCountries::getAllowedCountries()
+#### [Problem] [PHPDOC] Böses phpdoc beheben Magento\Directory\Model\AllowedCountries::getAllowedCountries()
 
 Das PHPDoc für die Methode AllowedCountries::getAllowedCountries() wurde korrigiert, um genaue Informationen bereitzustellen und so die Klarheit und Nützlichkeit der Dokumentation zu verbessern. Bisher enthielt das PHPDoc für diese Methode falsche Informationen, was zu Verwirrung oder Missbrauch der Methode führen konnte.
 
 _AC-13345 - [GitHub-Problem](https://github.com/magento/magento2/issues/39246) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39241)_
 
-#### [Problem] Entfernt Code für PHP-Versionen, die wir nicht mehr unterstützen.
+#### [Problem] Entfernt Code für PHP-Versionen, die nicht mehr unterstützt werden.
 
 Entfernen von Code für PHP-Versionen, die in Magento nicht mehr unterstützt werden
 
 _AC-13348 - [GitHub-Problem](https://github.com/magento/magento2/issues/39361) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39202)_
 
-#### [Problem] ImageMagick-Adapter mit PHP8 kompatibel machen (implizite Konvertierung von float zu int)
+#### [Problem] ImageMagick-Adapter mit PHP8 kompatibel machen (implizite Konvertierung von float in int)
 
 Das System stellt nun die Kompatibilität mit PHP8 sicher, indem es bei der Berechnung der Bildabmessungen die Gleitkommazahlen korrekt verarbeitet und Fehler durch implizite Konvertierung von float in int verhindert. Zuvor konnte die Berechnung der Bildabmessungen zu Gleitkommazahlen führen, die bei impliziter Rundung einen Fehler verursachen würden.
 
@@ -1885,21 +1885,21 @@ Das System verwendet nun den Begriff „Abonnenten“ in der JavaScript-Datei ko
 
 _AC-6754 - [GitHub-Problem](https://github.com/magento/magento2/issues/36163) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/36171)_
 
-#### [Problem] Unzulässiges `@author` entfernen
+#### [Problem] Verbotenes `@author`-Tag entfernen
 
-Das System hält sich jetzt an die Kodierungsstandards, indem es das verbotene `@author`-Tag aus bestimmten Modulen entfernt, um saubereren und standardisierten Code sicherzustellen. Zuvor war das `@author`-Tag in einigen Modulen vorhanden, was gegen die etablierten Codierungsstandards verstieß.
+Das System hält sich jetzt an die Kodierungsstandards, indem es das unzulässige `@author`-Tag aus bestimmten Modulen entfernt, um einen saubereren und standardisierteren Code sicherzustellen. Zuvor war das Tag `@author` in einigen Modulen vorhanden, was gegen die etablierten Codierungsstandards verstieß.
 
 _AC-8353 - [GitHub-Problem](https://github.com/magento/magento2/issues/37253) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37003)_
 
-#### [Problem] Entfernen eines verbotenen `@author`-Tags aus `Magento_Customer` (Teil 2)
+#### [Problem] Verbotenes `@author`-Tag aus `Magento_Customer` entfernen (Teil 2)
 
-Das System hält sich jetzt an den Kodierungsstandard, indem es das verbotene `@author`-Tag aus bestimmten Modulen entfernt, um saubereren und standardisierten Code sicherzustellen. Zuvor war das `@author`-Tag in einigen Modulen vorhanden, was gegen die etablierten Codierungsstandards verstieß.
+Das System hält sich jetzt an den Kodierungsstandard, indem es das unzulässige `@author`-Tag aus bestimmten Modulen entfernt, um einen saubereren und standardisierteren Code sicherzustellen. Zuvor war das Tag `@author` in einigen Modulen vorhanden, was gegen die etablierten Codierungsstandards verstieß.
 
 _AC-8356 - [GitHub-Problem](https://github.com/magento/magento2/issues/37250) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37000)_
 
-#### Durch Leerzeichen in der EditorConfig-Syntax wird die Regel für `[{composer,auth}.json]` unterbrochen.
+#### Durch Leerzeichen in der EditorConfig-Syntax wird die Regel für `[{composer,auth}.json]` unterbrochen
 
-Nach der Behebung eines Syntaxfehlers in editorconfig wendet das System jetzt einen Einzug mit vier Leerzeichen korrekt auf die Dateien composer und auth.json an. Aufgrund eines Leerzeichens in der EditorConfig-Syntax wurden diese Dateien zuvor falsch mit einem Einzug aus zwei Leerzeichen formatiert.
+Nach der Behebung eines Syntaxfehlers in editorconfig wendet das System jetzt einen Einzug mit vier Leerzeichen korrekt auf die Dateien „composer“ und &quot;auth.json&quot; an. Aufgrund eines Leerzeichens in der EditorConfig-Syntax wurden diese Dateien zuvor falsch mit einem Einzug aus zwei Leerzeichen formatiert.
 
 _AC-8659 - [GitHub-Problem](https://github.com/magento/magento2/issues/37394) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37395)_
 
@@ -1917,11 +1917,11 @@ _AC-8984 - [GitHub-Problem](https://github.com/magento/magento2/issues/29335) - 
 
 #### Beim Upgrade von Magento wird „general/region/state_required“ zurückgesetzt, wenn ein neues Land mit dem erforderlichen Bundesland bzw. der erforderlichen Region hinzugefügt wird.
 
-Das System fügt das geänderte Land jetzt nur noch dann zur Konfiguration „general/region/state_required“ hinzu, wenn ein neues Land mit den erforderlichen Status hinzugefügt wird. Dadurch wird jede Unterbrechung des benutzerdefinierten Codes vermieden, bei der davon ausgegangen wird, dass die Region deaktiviert ist. Zuvor würde das Hinzufügen eines neuen Landes mit erforderlichen Status die Konfiguration „general/region/state_required“ auf Standardländer mit einem erforderlichen Status zurücksetzen und möglicherweise den Shop zerstören.
+Das System fügt das geänderte Land jetzt nur noch dann zur Konfiguration „general/region/state_required“ hinzu, wenn ein neues Land mit den erforderlichen Status hinzugefügt wird. Dadurch wird eine Unterbrechung des benutzerdefinierten Codes vermieden, bei der davon ausgegangen wird, dass die Region deaktiviert ist. Zuvor würde das Hinzufügen eines neuen Landes mit erforderlichen Status die Konfiguration „general/region/state_required“ auf Standardländer mit einem erforderlichen Status zurücksetzen und möglicherweise den Shop zerstören.
 
 _AC-9630 - [GitHub-Problem](https://github.com/magento/magento2/issues/37796) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38076)_
 
-#### Unterschied in weniger Kompilierung zwischen PHP &amp; NodeJS Library (grunt) mit komplizierten `calc` Ausdrücken
+#### Unterschied in geringerer Kompilierung zwischen PHP- und NodeJS-Bibliothek (grunt) mit komplizierten `calc` Ausdrücken
 
 Behebung des Unterschieds in weniger Kompilierung zwischen PHP &amp; NodeJS Library (grunt) nach dem Update wikimedia/less.php:^5.x
 
@@ -1945,7 +1945,7 @@ Zuvor wurde das Speicherobjekt jedes Mal ohne Datenänderungen aufgerufen (für 
 
 _ACP2E-2855 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/57a32313)_
 
-#### [Cloud]-Import kann nicht mit Verzeichnis-Var verwendet werden
+#### Der Import von [Cloud] kann nicht mit Verzeichnis-Var verwendet werden.
 
 Produkt kann unabhängig vom Dateinamen erfolgreich importiert werden.
 
@@ -1955,7 +1955,7 @@ _ACP2E-2959 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3
 
 Das System behandelt Geräte mit einer Breite von 768 Pixel jetzt als Desktop, um sicherzustellen, dass das Menü und die Kopfzeile korrekt geladen werden. Zuvor wurden Geräte mit einer Breite von 768 Pixel als Mobilgeräte behandelt, wodurch das Menü und die Kopfzeile in einer Mobilansicht geladen wurden.
 
-_ACP2E-2966 - [GitHub-Code-](https://github.com/magento/magento2/commit/35b1b1da) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4d5db10a)_
+_ACP2E-2966 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/35b1b1da) - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4d5db10a)_
 
 #### Die Änderung der Spaltenlänge über db_schema.xml funktioniert nicht bei Fremdschlüsseln
 
@@ -1977,7 +1977,7 @@ _ACP2E-3375 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d
 
 #### [Cloud] Magento: Warteschlangennachricht wurde gelöscht
 
-Warteschlangennachrichten werden jetzt ordnungsgemäß gelöscht. Vor der Fehlerbehebung hätten, da das SQL-Warteschlangensystem verwendet wurde, neue Nachrichten gelöscht werden können, wenn die Bereinigungswarteschlangennachricht gleichzeitig ausgeführt wurde.
+Warteschlangennachrichten werden jetzt ordnungsgemäß gelöscht. Vor der Fehlerbehebung hätten neue Nachrichten gelöscht werden können, wenn die Meldung „Warteschlange bereinigen“ gleichzeitig ausgeführt worden wäre, da das SQL-Warteschlangensystem verwendet wurde.
 
 _ACP2E-3387 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d50f6b5d)_
 
@@ -1995,17 +1995,17 @@ _ACP2E-3681 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/9
 
 ### Framework, GraphQL
 
-#### [Problem] Einführung der Unterstützung benutzerdefinierter Skalartypen für das GraphQL-Schema
+#### [Problem] führte die Unterstützung benutzerdefinierter Skalartypen für das GraphQL-Schema ein
 
 Das System unterstützt jetzt benutzerdefinierte Skalartypen für GraphQL-Schemata, sodass Entwickelnde benutzerdefinierte Skalartypen und Implementierungen definieren können. Diese Funktion kann besonders nützlich sein, um Werte auszudrücken, die möglicherweise einer Validierung bedürfen, z. B. HTML, E-Mails, URLs, Daten usw., und für komplexere Fälle wie EAV-Attribute. Zuvor unterstützte das System nicht die Verarbeitung von benutzerdefinierten Skalartypen in GraphQL.
 
-_AC-7976 - [GitHub-Problem](https://github.com/magento/magento2/issues/36877) - [GitHub-Code-](https://github.com/magento/magento2/pull/34651) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0574ac23)_
+_AC-7976 - [GitHub-Problem](https://github.com/magento/magento2/issues/36877) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/34651) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0574ac23)_
 
 ### Framework, UI-Framework
 
 #### Möglichkeit, den Konfigurationswert zu überschreiben, selbst wenn er gesperrt ist
 
-Zuvor konnte die Design-Konfiguration nicht über den Befehl bin/magento config:set festgelegt werden und gesperrte Werte konnten durch Manipulation des Formulars, das sie anzeigte, geändert werden. Nach dem Fix können gesperrte Werte, die von cli mit —lock-env oder —lock-conf gesetzt wurden, nicht mehr aktualisiert werden.
+Zuvor konnte die Designkonfiguration nicht über den Befehl bin/magento config:set festgelegt werden. Gesperrte Werte konnten durch Bearbeitung des Formulars, in dem sie angezeigt wurden, geändert werden. Nach dem Fix können gesperrte Werte, die von cli mit —lock-env oder —lock-conf gesetzt wurden, nicht mehr aktualisiert werden.
 
 _ACP2E-3324 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/55615e61)_
 
@@ -2023,7 +2023,7 @@ Das System sortiert jetzt bei der Abfrage über GraphQL die Optionen physischer 
 
 _AC-8951 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1bafc571)_
 
-#### [GraphQL] Resolver-Cache wird beim Erstellen/Bearbeiten/Verschieben/Löschen einer Staging-Aktualisierung ungültig
+#### [GraphQL]-Resolver-Cache wird beim Erstellen/Bearbeiten/Verschieben/Löschen einer Staging-Aktualisierung ungültig
 
 Das System stellt jetzt sicher, dass der Resolver-Cache nicht beim Erstellen, Bearbeiten, Verschieben oder Löschen eines Staging-Updates ungültig gemacht wird, sondern nur, wenn das Staging-Update auf die Entität angewendet wird. Zuvor wurde der Resolver-Cache vorzeitig invalidiert, noch bevor die Staging-Aktualisierung angewendet wurde, was zu unnötigen Cache-Invalidierungen führte.
 
@@ -2041,7 +2041,7 @@ Das Problem wurde behoben, nachdem die Prüfung bei der Anforderung einer Produk
 
 _ACP2E-2653 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/12e071c3)_
 
-#### GraphQL-Produktanruf, der den Preisfilter enthält `{from:"0"}` kein Ergebnis zurückgibt
+#### GraphQL-Produktanruf, der den Preisfilter `{from:"0"}` enthält, gibt kein Ergebnis zurück
 
 Zuvor gab GraphQL-Produkte, die mit dem Filter nach Nullpreisen suchten, aufgrund einer ausgelösten Ausnahme überhaupt keine Ergebnisse zurück. Jetzt gibt die Suche die erwarteten Ergebnisse zurück.
 
@@ -2054,7 +2054,7 @@ Zuvor wurden Kundenrückgabeattribute für die jeweilige StoreView nicht in der 
 
 _ACP2E-2974 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ec7e32a9)_
 
-#### [Cloud] Beschädigter GraphQL-Aufruf für getPurchaseOrder mit Knotenangebot
+#### [Cloud] Beschädigter GraphQL-Aufruf für getPurchaseOrder mit Knotenanführungszeichen
 
 Der GraphQL-Aufruf für die Bestellung kann die Aufgabe ausführen, ohne dass interne Server-Fehler auftreten.
 
@@ -2067,13 +2067,13 @@ Wenn ein Produkt zuvor in „Alle Store-Ansichten“ deaktiviert und nur in best
 
 _ACP2E-3184 - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/3f300077)_
 
-#### [Cloud] GraphQL-Produkte mit Fehler, wenn dasselbe einfache Produkt mehreren konfigurierbaren Produkten zugewiesen wurde
+#### [Cloud]-GraphQL-Produkte mit Fehler, wenn dasselbe einfache Produkt mehreren konfigurierbaren Produkten zugewiesen wurde
 
 Zuvor gab GraphQL bei separaten konfigurierbaren Produkten mit demselben einfachen Produkt einen Fehler zurück. Nachdem diese Fehlerbehebung angewendet wurde, gibt GraphQL ohne Fehler Ergebnisse für verschiedene konfigurierbare Produkte mit demselben einfachen Produkt zurück.
 
 _ACP2E-3190 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/148c3ead)_
 
-#### [Cloud] Problem mit Benutzerauthentifizierung und Site-übergreifendem Token-Zugriff bei der Einrichtung mehrerer Websites
+#### [Cloud]-Problem bei der Benutzerauthentifizierung und dem Site-übergreifenden Token-Zugriff bei der Einrichtung mehrerer Sites
 
 GraphQL-Kundeninformationen und Warenkorbabfragen bei der Einrichtung mehrerer Websites überprüfen, ob der Kunde auf einer nicht standardmäßigen Website vorhanden ist.
 Zuvor funktionierte die Abfrage, ohne sicherzustellen, dass der Kunde bei der Einrichtung mehrerer Sites auf einer nicht standardmäßigen Website vorhanden ist.
@@ -2086,13 +2086,13 @@ Das Problem wurde behoben, indem der richtige Wert für das aktuelle Seitenargum
 
 _ACP2E-3253 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/8459b17d)_
 
-#### [GRAPHQL]-Modellwert sollte beim Abrufen von customerCart angegeben werden
+#### Beim Abrufen von customerCart sollte der Modellwert von [GRAPHQL] angegeben werden.
 
-Die GraphQL-Abfrage „customerCart“ kann jetzt einen leeren Warenkorb erstellen, selbst wenn das Angebot nicht in der Datenbank verfügbar ist. Zuvor schlug dieser Vorgang aufgrund von Problemen mit der Ländervalidierung beim Erstellen des leeren Warenkorbs fehl.
+Die GraphQL-Abfrage „customerCart“ kann jetzt einen leeren Warenkorb erstellen, selbst wenn das Angebot nicht in der Datenbank verfügbar ist. Zuvor ist dieser Vorgang aufgrund von Problemen mit der Ländervalidierung beim Erstellen des leeren Warenkorbs fehlgeschlagen.
 
 _ACP2E-3255 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/fd5cf3af)_
 
-#### [GraphQL] Wunschlistenelemente sind über GraphQL sichtbar, aber nicht in der Storefront
+#### [GraphQL]-Wunschlistenelemente sind über GraphQL sichtbar, aber nicht in der Storefront sichtbar
 
 Wunschzettel-Produkte, die nicht ordnungsgemäß aufgeführt werden, wenn sie über GraphQL angefragt werden. Jetzt werden Produkte auf der Wunschliste basierend auf dem bereitgestellten Store-Kontext gefiltert.
 
@@ -2104,7 +2104,7 @@ Das Problem wurde behoben, indem der richtige Speicher simuliert wurde, in dem d
 
 _ACP2E-3404 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/5184c067)_
 
-#### [Cloud]-Produkte GraphQL-Abfrage gibt verwandte Produkte zurück, die der aktuellen Website nicht zugewiesen sind
+#### [Cloud]-Produkte Die GraphQL-Abfrage gibt verwandte Produkte zurück, die der aktuellen Website nicht zugewiesen sind
 
 Zuvor wurden für GraphQL-Abfragen Produkte, die mit mehreren Stores verbunden sind, für die Produktabfrage nicht richtig angezeigt. Nachdem diese Fehlerbehebung angewendet wurde, werden für Produkte in der GraphQL-Abfrage Multistore-bezogene Produkte entsprechend angezeigt.
 
@@ -2116,13 +2116,13 @@ Das Senden von falschem Speicher-Code in einer GraphQL-Anfrage führt nicht mehr
 
 _ACP2E-3447 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d50f6b5d)_
 
-#### [Cloud] 500-Antwort auf leere GraphQL-Antwort auf 2.4.7
+#### [Cloud]-500-Antwort auf leere GraphQL-Antwort auf 2.4.7
 
 Nach der Behebung werden ungültige GraphQL-Anfragen nicht mehr in der Datei Exception.log protokolliert.
 
 _ACP2E-3467 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1984c61c)_
 
-#### [Cloud] Probleme mit der GraphQL-API
+#### [Cloud]-Probleme mit der GraphQL-API
 
 Vor der Fehlerbehebung mithilfe des GraphQL-Anwendungsservers hat die Kundenadressanfrage nicht die neuesten Daten zurückgegeben.
 
@@ -2134,7 +2134,7 @@ GraphQL bietet jetzt eine korrekte Antwort für deaktivierte verwandte Produkte,
 
 _ACP2E-3505 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d4de4726)_
 
-#### [CLOUD]: GraphQL-Fehler Interner Server-Fehler placeOrder-Mutation
+#### [CLOUD]: GraphQL-Fehler Interner Server-Fehler, PlaceOrder-Mutation
 
 Die „placeOrder“-Mutation mit Coupon-Code-Informationen in der Anfrage löst keine interne Fehlerausnahme mehr aus, die Bestellung wurde erfolgreich platziert. Zuvor schlug er mit „Interner Server-Fehler“ fehl.
 
@@ -2142,7 +2142,7 @@ _ACP2E-3647 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/9
 
 #### Der Rabatt_Prozentsatz wird nicht für Bundle-Produkte mit dynamischem Preis berechnet
 
-Korrektur hinzugefügt für „DISCOUNT_PERCENTAGE“ von „product.price_details“, bei der für Bundle-Produkte mit aktiviertem dynamischen Preis und angewendetem Rabattcoupon der richtige Wert angezeigt wird.
+Korrektur hinzugefügt für „DISCOUNT_PERCENTAGE OF PRODUCT.PRICE_DETAILS“, bei der der richtige Wert für Bundle-Produkte mit aktiviertem dynamischen Preis und angewendetem Rabattcoupon nicht angezeigt wird.
 
 _LYNX-426_
 
@@ -2242,7 +2242,7 @@ _LYNX-772_
 
 &#39;-
 
-_ACP2E-2607 - [GitHub-Code-](https://github.com/magento/magento2/commit/c971859e) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/db0620da)_
+_ACP2E-2607 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/c971859e) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/db0620da)_
 
 ### GraphQL, Inventar/MSI, Leistung
 
@@ -2250,11 +2250,11 @@ _ACP2E-2607 - [GitHub-Code-](https://github.com/magento/magento2/commit/c971859e
 
 Die Leistung beim Abrufen von Bundle-Produkten über GraphQL wurde verbessert.
 
-_ACP2E-1716 - [GitHub-Code-](https://github.com/magento/magento2/commit/ba25af8a) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/bdbf97ea)_
+_ACP2E-1716 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ba25af8a) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/bdbf97ea)_
 
 ### GraphQL, Leistung
 
-#### [GraphQL-Resolver] Kundenresolverdaten werden nicht im Import ungültig gemacht
+#### [Daten des GraphQL-Resolvers] des Kundenresolvers werden nicht für den Import ungültig gemacht
 
 Der Cache des GraphQL-Kundenauflösers wird jetzt erwartungsgemäß invalidiert, wenn ein Kunde durch Importe bearbeitet oder gelöscht wird. Zuvor wurde der Cache nicht ungültig gemacht, und Kundendaten konnten während des Imports bearbeitet oder gelöscht werden.
 
@@ -2316,7 +2316,7 @@ Ein Datumswert der Spalte „created_at“ wird basierend auf der Zeitzone des S
 
 _ACP2E-2990 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/3056e9cb)_
 
-#### [Cloud] Beim Überprüfen der Daten in Importdaten mithilfe von CSV wird ein Fehler angezeigt.
+#### [Cloud] Beim Überprüfen der Daten in Importdaten mithilfe von CSV wird ein Fehler angezeigt
 
 Beim Überprüfen der Daten während des CSV-Imports tritt kein Fehler auf. Zuvor war die angezeigte Fehlermeldung: „Wir können keinen Kunden finden, der diese E-Mail- und Website-Code in Zeile(n): 1 abgleicht“, wenn die Daten im Importabschnitt mithilfe von CSV von der Administratorin bzw. dem Administrator überprüft werden.
 
@@ -2334,7 +2334,7 @@ Der Import der Kundenadresse wird erwartungsgemäß fortgesetzt. Zuvor verlief d
 
 _ACP2E-3382 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ec7e32a9)_
 
-#### [Cloud] Falsche Menge in CSV-Datei gab keinen Fehler zurück
+#### [Cloud] Eine falsche Menge in der CSV-Datei hat keinen Fehler ausgegeben
 
 Beim Import von Lagerquellen wird nun ein Validierungsfehler für nicht numerische Werte in der Spalte Menge angezeigt. Zuvor führte der Import von Lagerbeständen mit nicht numerischem Wert in der Spalte „Menge“ dazu, dass die Menge auf 0 gesetzt wurde.
 
@@ -2352,7 +2352,7 @@ Vor dieser Fehlerbehebung schlug der Produktexport fehl, wenn Produktattribute T
 
 _ACP2E-3475 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1984c61c)_
 
-#### [Cloud] Importprozesse, die sich gegenseitig beeinflussen
+#### [Cloud]-Importvorgänge beeinflussen sich gegenseitig
 
 Es werden korrekte Meldungen angezeigt, wenn derselbe Admin-Benutzer zwei oder mehr Importvorgänge mit derselben Benutzersitzung durchführt.
 
@@ -2360,7 +2360,7 @@ _ACP2E-3527 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/d
 
 ### Import/Export, Leistung
 
-#### [Cloud] Die Produktimportzeit wurde erheblich verlängert
+#### [Produktimportzeit in Cloud] wurde erheblich verlängert
 
 Vor der Fehlerbehebung wies der Katalogproduktimport mit über 10.000 Einträgen eine erhebliche Zeitbeeinträchtigung auf. Nach der Fehlerbehebung wird der Import des Katalogprodukts zeitnah ausgeführt.
 
@@ -2400,7 +2400,7 @@ Früher, als Leerzeichen versehentlich in der SKU über die Datenbank hinzugefü
 
 _AC-13922 - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/c18eb5fa)_
 
-#### [Testen] Bundle-Produkte mit 0 Inventar, das auf der Storefront angezeigt wird
+#### [Produkt-Bundle testen], bei dem 0 Inventar auf der Storefront angezeigt wird
 
 Das Bundle-Produkt wird nicht auf den zusätzlichen Websites angezeigt, die zusätzliche Lager verwenden.
 
@@ -2410,7 +2410,7 @@ _ACP2E-1411_
 
 Das System zeigt jetzt Produktlisten korrekt ohne Leerzeichen an, wenn Produkte auf „Nicht vorrätig“ eingestellt sind, was eine konsistente und genaue Anzeige der verfügbaren Produkte gewährleistet. Zuvor führte das Festlegen eines Produkts auf „Nicht vorrätig“ dazu, dass ein leerer Bereich in der Produktliste angezeigt wurde, was das Layout störte und Kunden möglicherweise verwirrte.
 
-_ACP2E-2794 - [GitHub-Code-](https://github.com/magento/magento2/commit/ea79f7dd) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/b59e48ca)_
+_ACP2E-2794 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ea79f7dd) - [GitHub-Code-Beitrag](https://github.com/magento/inventory/commit/b59e48ca)_
 
 #### Bestellung kann nicht versendet werden, wenn MSI Pick Up Store aktiviert ist
 
@@ -2452,7 +2452,7 @@ Das System zeigt jetzt die Anzahl der nachbestellten Artikel in der Spalte Menge
 
 _AC-10828 - [GitHub-Problem](https://github.com/magento/magento2/issues/38252) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38320)_
 
-#### [Problem] Falsche Store-ID im Renderer für die Bestelladresse verwendet
+#### [Problem] Falsche Store-ID im Auftrags-Adressen-Renderer verwendet
 
 Das System verwendet nun bei der Darstellung der Bestelladresse die einer Bestellung zugeordnete Speicher-ID korrekt, um sicherzustellen, dass die Adressen entsprechend ihrer jeweiligen Speicher-ID korrekt formatiert sind. Zuvor verwendete das System fälschlicherweise die aktuelle Store-ID, was zu einer falschen Adressformatierung führen konnte, wenn mehrere E-Mails zu Bestellungen aus verschiedenen Stores gesendet werden mussten.
 
@@ -2468,7 +2468,7 @@ _AC-11690 - [GitHub-Problem](https://github.com/magento/magento2/issues/27504) -
 
 Das System zeigt nun die Versandkosten in gedruckten PDFs entsprechend den Einstellungen für die Steuerkonfiguration korrekt an, sodass die Konsistenz zwischen der Seite mit der Rechnung für Kundenaufträge und der gedruckten Rechnung gewährleistet ist. Zuvor war der im gedruckten PDF angezeigte Versandpreis ohne Steuer, unabhängig von den Steuerkonfigurationseinstellungen.
 
-_AC-11798 - [GitHub-Problem](https://github.com/magento/magento2/issues/38608) - [GitHub-Code-](https://github.com/magento/magento2/pull/38595) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1bafc571)_
+_AC-11798 - [GitHub-Problem](https://github.com/magento/magento2/issues/38608) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38595) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1bafc571)_
 
 #### Neu anordnen mit einem gelöschten übergeordneten konfigurierbaren Produkt
 
@@ -2476,7 +2476,7 @@ Beim Neuanordnen mit dem gelöschten Produkt zeigt das System jetzt nicht die Sc
 
 _AC-13839 - [GitHub-Problem](https://github.com/magento/magento2/issues/39568) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39601)_
 
-#### [Problem] Falsches \Magento\Sales\Model\Order\Email\Container\Template::$id-Eigenschaft beheben
+#### [Problem] Fehlerbehebung bei fehlerhafter \Magento\Sales\Model\Order\Email\Container\Template::$id-Eigenschaft
 
 Dies behebt die fehlerhafte phpdoc für \Magento\Sales\Model\Order\Email\Container\Template::$id, eigentlich ist $id type int, aber in Wirklichkeit ist string.
 
@@ -2494,13 +2494,13 @@ Das System enthält jetzt die Konfigurationsoption async_sending_attempts , mit 
 
 _ACP2E-2734 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b2286ecf)_
 
-#### [Cloud] Auftragsstatus wurde in „Abgeschlossen“ geändert, wenn eine teilweise Rückerstattung einer teilweise versendeten Bestellung erfolgt
+#### [Cloud]-Bestellstatus wurde in „Abgeschlossen“ geändert, wenn eine teilweise Rückerstattung einer teilweise versendeten Bestellung erfolgt ist
 
 Beim Ausstellen einer Gutschrift wird der Bestellstatus nicht mehr in „Abgeschlossen“ geändert, wenn es Artikel gibt, die noch nicht versandt wurden.
 
 _ACP2E-2756 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/7e0e5582)_
 
-#### [CLOUD] kann das Senden von E-Mails über die Admin-Benutzeroberfläche nicht deaktivieren, wie in den Entwicklungsdokumenten angezeigt wird
+#### [CLOUD] kann das Senden von E-Mails über die Admin-Benutzeroberfläche nicht deaktivieren, wie in den Entwicklungsdokumenten dargestellt
 
 Das System verhindert jetzt korrekt, dass Verkaufs-E-Mails gesendet werden, wenn die E-Mail-Kommunikation deaktiviert ist. Diese E-Mails werden nicht mehr gesendet, wenn die E-Mail-Kommunikation wieder aktiviert wird. Zuvor wurden Verkaufs-E-Mails, die initiiert wurden, während die E-Mail-Kommunikation deaktiviert war, weiterhin gesendet, sobald die E-Mail-Kommunikation wieder aktiviert wurde.
 
@@ -2512,7 +2512,7 @@ Das System behält nun den Bestellstatus als „Verarbeitung läuft“ und den R
 
 _ACP2E-3045 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/6a185204)_
 
-#### [Cloud] In Admin kann keine Bestellung in einem Geschäft erstellt werden, wenn nur die Standard-Rechnungsadresse nicht eingerichtet wurde.
+#### [Cloud] kann in Admin keine Bestellung in einem Geschäft erstellen, wenn nur die Standard-Rechnungsadresse nicht eingerichtet wurde
 
 Jetzt relevante Fehlermeldung „Ein Kunde mit derselben E-Mail-Adresse existiert bereits auf einer zugehörigen Website.“ wird angezeigt, wenn ein Kunde keine Standard-Rechnungsadresse hat und versucht, eine Bestellung in einem anderen Shop zu erstellen.
 
@@ -2770,13 +2770,13 @@ _LYNX-778_
 
 ### Andere Entwickler-Tools
 
-#### [Problem] Behebung eines HTML-Syntaxfehlers in visual.phtml
+#### [Problem] HTML-Syntaxfehler in visual.phtml beheben
 
 Das System schließt jetzt das Start-Tag in der Datei „visual.phtml“ korrekt, um eine ordnungsgemäße HTML-Syntax sicherzustellen. Zuvor wurde das Start-Tag nicht ordnungsgemäß geschlossen, was zu einem HTML-Syntaxfehler führte.
 
 _AC-10658 - [GitHub-Problem](https://github.com/magento/magento2/issues/38247) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37457)_
 
-#### [Problem] Im Wartungsbefehl bin/Magento wurde „aktiv“ in „aktiviert“ :status.
+#### [Problem] hat im Befehl „bin/magento maintenance:status&quot; „aktiv“ in „aktiviert“ geändert
 
 Das System bietet jetzt genauere Statusmeldungen für den Wartungsmodusbefehl, wobei der Status von „aktiv“ in „aktiviert“ und von „nicht aktiv“ in „deaktiviert“ geändert wird. Zuvor wurde die Statusmeldung für den Wartungsmodusbefehl als „aktiv“ oder „nicht aktiv“ angezeigt, was zu Verwirrung führen konnte.
 
@@ -2794,7 +2794,7 @@ Das System lädt CSS-Dateien nun korrekt asynchron auf Auscheckseiten, selbst we
 
 _AC-12731 - [GitHub-Problem](https://github.com/magento/magento2/issues/39020) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39040)_
 
-#### Bei Verwendung des virtuellen Typs zum Konfigurieren des Plug-ins kann die Interceptor-Methode im `setup:di:compile`-Befehl nicht korrekt generiert werden
+#### Bei Verwendung des virtuellen Typs zum Konfigurieren des Plug-ins kann die Abfangmethode im Befehl `setup:di:compile` nicht korrekt generiert werden
 
 Das System generiert jetzt korrekt Interceptor-Methoden, wenn ein virtueller Typ zum Konfigurieren eines Plug-ins verwendet wird, um konsistente Ergebnisse sicherzustellen, unabhängig davon, ob vorkompiliert oder zur Laufzeit kompiliert. Zuvor generiert das System beim Vorkompilieren falsche Ergebnisse im Vergleich zur Laufzeitkompilierung.
 
@@ -2846,7 +2846,7 @@ Der korrekte Betrag wird auf der PayPal-Seite angezeigt, wenn der Rabatt nach Za
 
 _ACP2E-3163 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/7377de59)_
 
-#### [Cloud] Benutzer mit einer bestimmten Rolle können sich nicht anmelden
+#### [Cloud]-Benutzer mit einer bestimmten Rolle können sich nicht anmelden
 
 Admin-Benutzer mit einer Rolle, die nur PayPal-Abschnittszugriff enthält, können sich jetzt fehlerfrei anmelden
 
@@ -2860,7 +2860,7 @@ Das System ermöglicht es Benutzenden jetzt, die Auswahl einer Standardoption f�
 
 _AC-11932 - [GitHub-Problem](https://github.com/magento/magento2/issues/38703) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/7d5e3906)_
 
-#### [Problem] Code-Bereinigung und Hinzufügen eines neuen kritischen Head-Blocks und Verschieben von kritischem CSS vor Assets
+#### [Problem] Code-Bereinigung und Hinzufügen eines neuen kritischen Kopfblocks und Verschieben von kritischem CSS vor Assets
 
 Das System umfasst jetzt einen neuen kritischen Hauptblock und verschiebt wichtiges CSS vor Assets, was eine bessere Anpassung und Leistungsoptimierung im Frontend ermöglicht. Zuvor wurde das kritische CSS nicht vor den Assets positioniert, was die Anpassungs- und Optimierungsmöglichkeiten einschränkte.
 
@@ -2899,7 +2899,7 @@ _ACP2E-2850 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/5
 
 #### Die Ausführung des Aufruf der Order Rest-API dauert sehr lange
 
-Das System führt nun den Aufruf der Auftrags-REST-API innerhalb eines angemessenen Zeitraums aus, was die Leistung beim Abrufen einer großen Anzahl von Aufträgen verbessert. Zuvor dauerte die Ausführung des Order Rest-API-Aufrufs lange, was zu Verzögerungen beim Abrufen einer großen Anzahl von Bestellungen führte.
+Das System führt nun den Aufruf der Order Rest-API innerhalb eines angemessenen Zeitraums aus, was die Leistung beim Abrufen einer großen Anzahl von Bestellungen verbessert. Zuvor dauerte die Ausführung des Order Rest-API-Aufrufs lange, was zu Verzögerungen beim Abrufen einer großen Anzahl von Bestellungen führte.
 
 _ACP2E-2910 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/001e5188)_
 
@@ -2931,7 +2931,7 @@ Das System erstellt nun korrekt einen Cache-Schlüssel in der GetById-Funktion d
 
 _AC-10947 - [GitHub-Problem](https://github.com/magento/magento2/issues/38384) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38433)_
 
-#### [Problem] [MFTF] AdminClickAddOptionForBundleItemsActionGroup hinzugefügt
+#### [Problem] [MFTF] hat AdminClickAddOptionForBundleItemsActionGroup hinzugefügt
 
 Das System enthält jetzt die AdminClickAddOptionForBundleItemsActionGroup, wodurch die Funktionalität des Admin-Bedienfelds erweitert wird. Zuvor war diese Aktionsgruppe nicht verfügbar.
 
@@ -2943,7 +2943,7 @@ Das System entfernt jetzt korrekt eine unbekannte referenzierte Variable in PHPD
 
 _AC-13173 - [GitHub-Problem](https://github.com/magento/magento2/issues/38961) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38940)_
 
-#### [Problem] Beschädigtes Layout von Bundles und herunterladbaren Produktseiten in Magento >= 2.4.7 wurde behoben
+#### [Problem] Beschädigtes Layout von Bundles und herunterladbaren Produktseiten in Magento wurde behoben >= 2.4.7
 
 Das Layout für Paket- und herunterladbare Produktseiten wurde korrigiert, um eine konsistente und korrekte Anzeige auf allen Geräten sicherzustellen. Zuvor traten auf diesen Seiten Layout-Probleme aufgrund einer Neuanordnung des Produktinfo-Medienblocks auf.
 
@@ -2955,7 +2955,7 @@ Das System erstellt nun einen korrekten Trigger der E-Mail-Benachrichtigung mit 
 
 _AC-5969 - [GitHub-Problem](https://github.com/magento/magento2/issues/35602) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0574ac23)_
 
-#### [Cloud] Funktion addFilterToMap funktioniert für bestimmte Spalten nicht
+#### Die Funktion [Cloud] addFilterToMap funktioniert für bestimmte Spalten nicht
 
 Jetzt kann das benutzerdefinierte Modul im Bestellraster verwendet werden. Bei der Verwendung eines benutzerdefinierten Moduls sind zuvor Fehler aufgetreten.
 
@@ -2975,9 +2975,9 @@ Das System aktualisiert jetzt sofort die Couponnutzung, wenn eine Bestellung ers
 
 _ACP2E-2627 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/c971859e)_
 
-#### [Cloud] Neuindizierung Katalogregel Produkt-Indexer gibt SQLSTATE[HY000] aus: Allgemeiner Fehler: Der MySQL-Server 2006 ist verschwunden.
+#### [Cloud]-Neuindizierungskatalogregel-Produktindexer gibt SQLSTATE aus[HY000]: Allgemeiner Fehler: Der MySQL-Server von 2006 ist verschwunden.
 
-Das System verarbeitet jetzt den benutzerdefinierten Wert „batchCount“ in der Datei „di.xml“ für &quot;Magento\CatalogRule\Model\Indexer\IndexBuilder&quot; korrekt, wodurch SQL-Fehler wie „Allgemeiner Fehler: 2006 MySQL Server ist verschwunden“ während der Neuindizierung des Catalog Rule Product Indexers aufgrund der falschen Batch-Größe bei großen Katalogen verhindert werden
+Das System verarbeitet jetzt den benutzerdefinierten „batchCount“-Wert in der Datei di.xml für &quot;Magento\CatalogRule\Model\Indexer\IndexBuilder&quot; korrekt, wodurch SQL-Fehler wie „Allgemeiner Fehler: 2006 MySQL Server ist verschwunden“ während der Neuindizierung des Produktindexers für Katalogregeln aufgrund der falschen Batch-Größe in großen Katalogen verhindert werden
 
 _ACP2E-2811 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/b2286ecf)_
 
@@ -3107,13 +3107,13 @@ _ACP2E-3362 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/5
 
 ### Sicherheit
 
-#### [Problem] Fehlendes PayLater-Popup für Schriftart-CSP
+#### [Problem] Fehlendes PayLater-Popup für Schriftarten-CSP
 
 Das System erlaubt jetzt das Laden der Schriftart &#39;https://www.paypalobjects.com/webstatic/mktg/2014design/font/PP-Sans/PayPalSansBig-Medium.woff&#39;, ohne gegen die Content Security Policy Direktive zu verstoßen, um die korrekte Anzeige des Paylater Popup sicherzustellen. Zuvor wurde das Laden der Schriftart aufgrund eines Verstoßes gegen die Content Security Policy-Direktive abgelehnt, was zu Anzeigeproblemen mit dem Paylater-Popup führte.
 
 _AC-11855 - [GitHub-Problem](https://github.com/magento/magento2/issues/38624) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/37401)_
 
-#### [Problem] Aktualisieren des js.js-DOM-Texts, neu interpretiert als HTML
+#### [Problem] Update js.js DOM-Text neu als HTML interpretiert
 
 Durch die Verwendung von innerText wird das Risiko einer HTML-Injektion vermieden, da diese Eigenschaften automatisch alle HTML-Sonderzeichen im bereitgestellten Text mit Escape-Zeichen versehen. Diese Fehlerbehebung hilft, Sicherheitslücken beim Cross-Site-Scripting (XSS) zu vermeiden, indem die Eingabe als reiner Text behandelt wird, anstatt als HTML interpretiert zu werden.
 
@@ -3133,7 +3133,7 @@ _ACP2E-3300 - [GitHub-Code-Beitrag](https://github.com/magento/security-package/
 
 ### Lieferung
 
-#### [Problem] Tippfehler in tracking.phtml behoben - JS-Funktionen in „currier“ in „carrier“ umbenannt
+#### [Problem] Tippfehler in tracking.phtml behoben - JS-Funktionen wurden in „Currier“ in „Carrier“ umbenannt
 
 Das System verwendet nun in den in der Bestellverfolgungsvorlage verwendeten JavaScript-Handler-Funktionen korrekt den Begriff „Carrier“ anstelle des falsch geschriebenen „Currier“, um eine ordnungsgemäße Funktionsbenennung und Code-Klarheit zu gewährleisten. Zuvor wurde der falsch geschriebene Begriff „Currier“ verwendet, was zu Verwirrung und Inkonsistenz in der Codebasis führen konnte.
 
@@ -3145,7 +3145,7 @@ Stellen Sie sicher, dass UPS-Tarife an der Kasse und im Warenkorb sichtbar sind.
 
 _AC-11938 - [GitHub-Problem](https://github.com/magento/magento2/issues/38618) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/493e01f5)_
 
-#### [Problem] Korrigieren der Schreibweise von Variablen für die Kundenadresse
+#### [Problem] Schreibweise der Variablen für die Kundenadresse korrigieren
 
 Das System schreibt nun Variablen für Kundenadressen korrekt und gewährleistet so eine genaue Anzeige im Kontobereich des Frontends. Zuvor konnte eine falsche Schreibweise dieser Variablen zu Fehlern bei der Überprüfung des lokalen Codes führen.
 
@@ -3175,7 +3175,7 @@ Zuvor waren für die FedEx-Integration keine zusätzlichen API-Schlüssel für d
 
 _ACP2E-3340 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ec7e32a9)_
 
-#### [Cloud] Ausgehandelte FedEx-Raten nicht auf REST zurückgegeben
+#### [Ausgehandelte FedEx-Tarife von Cloud] werden bei REST nicht zurückgegeben
 
 Vor der Fehlerbehebung wurden FedEx-kontospezifische Raten in der Antwort nicht gesendet, auch wenn sie laut FedEx-Dokumentation hätten gesendet werden müssen. Nach der Fehlerbehebung werden die kontospezifischen Tarife für die Antwort gesendet, indem die Anfrage von unserer Seite geändert wird.
 
@@ -3191,7 +3191,7 @@ _ACP2E-3453 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/0
 
 ### Targeting
 
-#### [Problem] Verwendung von CIDR-Bereichen in der Wartungs-Zulassungsliste zulassen
+#### [Problem] Verwendung von CIDR-Bereichen in Wartungs-Zulassungslisten zulassen
 
 Das System unterstützt jetzt die Verwendung von CIDR-Bereichen in der Zulassungsliste des Wartungsmodus, sodass ein Bereich von IP-Adressen den Wartungsmodus umgehen kann. Zuvor erlaubte der Wartungsmodus, dass die IP-Liste nur einzelne IP-Adressen den Wartungsmodus umgeht.
 
@@ -3199,7 +3199,7 @@ _AC-9432 - [GitHub-Problem](https://github.com/magento/magento2/issues/37943) - 
 
 ### Steuer
 
-#### [Problem] Feature/php8.1 Konstruktor Eigenschaftsförderung wee Graph ql
+#### [Problem] Feature/php8.1 Konstruktor-Eigenschaftsförderung wee Graph ql
 
 Ersetzen Sie fast alle Eigenschaften mit dem Konstruktor-Eigenschaftsförderungsmodul in der Graph-SQL:
 
@@ -3219,7 +3219,7 @@ Das System erkennt jetzt JSON-Spaltentypen im Datenbankschema während der Integ
 
 _AC-11654 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/ef81f5a2)_
 
-#### [Problem] Rechtschreibung für PHPDoc-Korrektur
+#### [Problem] Rechtschreibkorrektur für PHPDoc
 
 Das System erkennt nun veraltete Methoden in IDEs aufgrund einer Rechtschreibkorrektur im PHPDoc korrekt. Zuvor führte ein Rechtschreibfehler im PHPDoc dazu, dass IDEs bestimmte Methoden nicht als veraltet erkannten.
 
@@ -3237,7 +3237,7 @@ Keine Beschreibung verfügbar.
 
 _AC-13848 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/9e383b4d)_
 
-#### [Intern] Fehler bei der Anwendung der Vorrichtung wird während der Ausführung oder in Protokollen nicht angezeigt
+#### [Interner] Fehler bei der Anwendung der Vorrichtung wird während der Ausführung oder in Protokollen nicht angezeigt
 
 &#39;-
 
@@ -3269,13 +3269,13 @@ Das System validiert das Dateifeld in einem Benutzeroberflächen-Komponentenform
 
 _AC-12432 - [GitHub-Problem](https://github.com/magento/magento2/issues/38908) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/39004)_
 
-#### [Problem] Verbessertes Datumsformat in der js-Konsole: von 12 auf 24 Stunden wechseln…
+#### [Problem] Verbessertes Datumsformat in der JS-Konsole: von 12 auf 24 Stunden wechseln…
 
 Verbessertes Datumsformat in der JS-Konsole: Wechsel von 12 auf 24 Stunden
 
 _AC-12645 - [GitHub-Problem](https://github.com/magento/magento2/issues/38983) - [GitHub-Code-Beitrag](https://github.com/magento/magento2/pull/38972)_
 
-#### [Problem] SourceMap-Generierung für weniger Dateien im Entwicklermodus hinzufügen
+#### [Problem] Hinzufügen der SourceMap-Generierung für weniger Dateien im Entwicklermodus
 
 Das System generiert jetzt Quellzuordnungen für weniger Dateien, wenn sie sich im Entwicklermodus befinden, wodurch die Identifizierung der Quelle eines Stils erleichtert wird. Zuvor war es schwierig, die Quelle eines Stils zu identifizieren, wenn das System im Entwicklermodus ohne Server-seitige Kompilierung ausgeführt wurde.
 
@@ -3305,7 +3305,7 @@ Keine Beschreibung verfügbar.
 
 _AC-14004 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/1da9ba6f)_
 
-#### [Problem] Laden Sie den Backend-Blockkontext nicht in Frontend
+#### [Problem] Laden des Backend-Blockkontexts nicht in Frontend
 
 Das System stellt jetzt sicher, dass der Backend-Block-Kontext nicht in das Frontend geladen wird, wodurch die Erstellung unnötiger Backend-Sitzungen und potenzieller Sitzungssperren verhindert wird. Zuvor hat das System fälschlicherweise den Backend-Blockkontext im Frontend geladen, was zur Erstellung von Backend-Sitzungen und potenziellen Sitzungssperren geführt hat.
 
@@ -3323,13 +3323,13 @@ Benutzer können den Guthaben der Geschenkkarte auf dem Bildschirm zum Anzeigen 
 
 _ACP2E-2529 - [GitHub-Code-Beitrag](https://github.com/magento/magento2-page-builder/commit/4a2795ea)_
 
-#### [CLARIFICATION] Einhaltung der Funktionsanfrage-ADA
+#### [PRÄZISIERUNG] ADA-Konformität bei Funktionsanfragen
 
 Das System stellt jetzt die ADA-Konformität sicher, indem es nicht unterstützte CSS-Eigenschaften entfernt und sie durch unterstützte in der Datei „print.css“ ersetzt. Zuvor führte die Verwendung nicht unterstützter CSS-Eigenschaften zu Problemen mit der Browser-Kompatibilität.
 
 _ACP2E-2729 - [GitHub-Code-Beitrag](https://github.com/magento/magento2/commit/57a32313)_
 
-#### [Cloud] Confusion-Bibliothekscode in effect-drop.js von AC 2.4.4-p8
+#### [Cloud]-Verwirrungs-Bibliothekscode in effect-drop.js von AC 2.4.4-p8
 
 Das System implementiert nun die Bibliothek „effect-drop.js“ korrekt, um die ordnungsgemäße Funktion der jQuery-UI-Effekte sicherzustellen. Zuvor wurde die Bibliothek „effect-drop.js“ versehentlich mit der Bibliothek „effect-clip.js“ überschrieben, was zu Problemen mit jQuery-UI-Effekten führen konnte.
 
