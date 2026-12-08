@@ -28,11 +28,11 @@ ht-degree: 0%
 
 In diesem Abschnitt werden Variablennamen und Konfigurationspfade aufgelistet, die für Optionen in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** verfügbar sind.
 
-Der [`magento app:config:dump` Befehl &#x200B;](../cli/export-configuration.md) diese Werte in die freigegebene Konfigurationsdatei `app/etc/config.php`, die sich in der Versionsverwaltung befinden sollte. Informationen dazu, wie Sie Konfigurationseinstellungen optional überschreiben oder vertrauliche Einstellungen festlegen können, finden Sie unter [Verwenden von Umgebungsvariablen zum Überschreiben von Konfigurationseinstellungen](override-config-settings.md#environment-variables). In diesem _werden_ ([&#x200B; und systemspezifische Werte) &#x200B;](config-reference-sens.md).
+Der Befehl [`magento app:config:dump`](../cli/export-configuration.md) schreibt diese Werte in die freigegebene Konfigurationsdatei `app/etc/config.php`, die sich in der Quell-Code-Verwaltung befinden sollte. Informationen dazu, wie Sie Konfigurationseinstellungen optional überschreiben oder vertrauliche Einstellungen festlegen können, finden Sie unter [Verwenden von Umgebungsvariablen zum Überschreiben der Konfigurationseinstellungen](override-config-settings.md#environment-variables). In diesem Thema werden _nicht_ [sensible und systemspezifische Werte](config-reference-sens.md) aufgelistet.
 
 ## Newsletter-Pfade
 
-Diese Konfigurationswerte sind im Admin-Bereich unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Newsletter** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Newsletter** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -49,7 +49,7 @@ Diese Konfigurationswerte sind im Admin-Bereich unter **Stores** > Einstellungen
 
 ## Kundenkonfigurationspfade
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Kundenkonfiguration** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Kundenkonfiguration** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -91,7 +91,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 | Zweiter Vorname anzeigen (anfänglich) | `customer/address/middlename_show` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Suffix anzeigen | `customer/address/suffix_show` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Dropdown-Optionen für Suffixe | `customer/address/suffix_options` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| Geburtsdatum anzeigen | `customer/address/dob_show`<br>In Übereinstimmung mit den aktuellen Best Practices für Sicherheit und Datenschutz sollten Sie sich vor der Erfassung oder Verarbeitung solcher Daten über mögliche rechtliche und Sicherheitsrisiken im Zusammenhang mit der Speicherung des vollständigen Geburtsdatums (Monat, Tag, Jahr) der Kunden zusammen mit anderen persönlichen IDs wie vollständigem Namen im Klaren sein. | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Geburtsdatum anzeigen | `customer/address/dob_show`<br>Gemäß den aktuellen Best Practices für Sicherheit und Datenschutz sollten Sie sich vor der Erfassung oder Verarbeitung solcher Daten über mögliche rechtliche und Sicherheitsrisiken im Zusammenhang mit der Speicherung des vollständigen Geburtsdatums (Monat, Tag, Jahr) der Kundinnen und Kunden zusammen mit anderen persönlichen Kennungen (z. B. vollständiger Name) im Klaren sein. | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Steuer-/MwSt.-Nummer anzeigen | `customer/address/taxvat_show` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Geschlecht anzeigen | `customer/address/gender_show` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Funktion „Gutschrift speichern“ aktivieren | `customer/magento_customerbalance/is_enabled` | ![Nur Commerce](/help/assets/configuration/cloud-ee.png) |
@@ -119,7 +119,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ## Pfade der Wunschliste
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Wunschliste** verfügbar.
+Diese Konfigurationswerte sind im Admin-Bereich in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Wunschliste** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -136,7 +136,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ## Einladungspfade
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Einladungen** verfügbar.
+Diese Konfigurationswerte sind im Administrator in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Einladungen** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -153,7 +153,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ## Pfade für Belohnungspunkte
 
-Diese Konfigurationswerte sind im Admin-Bereich unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Belohnungspunkte** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Belohnungspunkte** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -187,7 +187,7 @@ Diese Konfigurationswerte sind im Admin-Bereich unter **Stores** > Einstellungen
 
 ## Promotions-Pfade
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Promotions** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Promotions** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -209,7 +209,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 
 ## Pfade zur Geschenkregistrierung
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Geschenkregistrierung** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Geschenkregistrierung** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -227,7 +227,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ## Persistente Warenkorbpfade
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Kunden** > **Persistenter Warenkorb** verfügbar.
+Diese Konfigurationswerte sind im Admin-Bereich in **Geschäften** > Einstellungen > **Konfiguration** > **Kunden** > **Beständiger Warenkorb** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
