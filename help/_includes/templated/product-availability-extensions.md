@@ -1,5 +1,5 @@
 ---
-source-git-commit: 69eaf8c74132fb947a1d2590ea6d0021f649868f
+source-git-commit: 19c83f6dd3fc05a15ca2df5616cf5fdb70f30266
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -23,7 +23,7 @@ ht-degree: 19%
   <tbody>
       <tr>
           <td>Adobe I/O Events für Adobe Commerce</td>
-          <td>1.24.0</td>
+          <td>1.25.0</td>
           <td>1.8+</td>
           <td>1.5+</td>
           <td>1.5+</td>
@@ -49,7 +49,7 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>Adobe Commerce-Webhooks</td>
-          <td>1.22.0</td>
+          <td>1.23.0</td>
           <td>1.5+</td>
           <td>1.2+</td>
           <td>1.2+</td>
