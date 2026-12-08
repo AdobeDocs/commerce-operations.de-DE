@@ -30,24 +30,24 @@ ht-degree: 0%
 ---
 # Referenz zu allgemeinen und erweiterten Konfigurationspfaden
 
-In diesem Thema werden allgemeine und erweiterte Konfigurationspfade sowie _nicht_ [&#x200B; und systemspezifische Werte](config-reference-sens.md) aufgeführt. Der [`magento app:config:dump` Befehl &#x200B;](../cli/export-configuration.md) diese Werte in die freigegebene Konfigurationsdatei `app/etc/config.php`, die sich in der Versionsverwaltung befinden sollte.
+In diesem Thema werden allgemeine und erweiterte Konfigurationspfade sowie _nicht_ [sensible und systemspezifische Werte](config-reference-sens.md) aufgeführt. Der Befehl [`magento app:config:dump`](../cli/export-configuration.md) schreibt diese Werte in die freigegebene Konfigurationsdatei `app/etc/config.php`, die sich in der Quell-Code-Verwaltung befinden sollte.
 
-Informationen dazu, wie Sie Konfigurationseinstellungen optional überschreiben oder vertrauliche Einstellungen festlegen können, finden Sie unter [Verwenden von Umgebungsvariablen zum Überschreiben von Konfigurationseinstellungen](override-config-settings.md#environment-variables).
+Informationen dazu, wie Sie Konfigurationseinstellungen optional überschreiben oder vertrauliche Einstellungen festlegen können, finden Sie unter [Verwenden von Umgebungsvariablen zum Überschreiben der Konfigurationseinstellungen](override-config-settings.md#environment-variables).
 
 ## Allgemeine Kategorie
 
-In diesem Abschnitt werden Variablennamen und Konfigurationspfade aufgelistet, die für Optionen in der Admin unter **Stores** > Einstellungen > **Configuration** > **General** verfügbar sind.
+In diesem Abschnitt werden Variablennamen und Konfigurationspfade aufgelistet, die für Optionen in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** verfügbar sind.
 
 ### Allgemeine Pfade
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > Allgemein > **Allgemein** verfügbar.
+Diese Konfigurationswerte sind im Admin-Bereich unter **Stores** > Einstellungen > **Konfiguration** > Allgemein > **Allgemein** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? | Sensibel? |
 |--------------|--------------|--------------|--------------|
-| Standardland | `general/country/default` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![sensitiv](/help/assets/configuration/cloud-sens.png) |
-| Länder zulassen | `general/country/allow` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![sensitiv](/help/assets/configuration/cloud-sens.png) |
-| Postleitzahl ist optional für | `general/country/optional_zip_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![sensitiv](/help/assets/configuration/cloud-sens.png) |
-| Länder der Europäischen Union | `general/country/eu_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![sensitiv](/help/assets/configuration/cloud-sens.png) |
+| Standardland | `general/country/default` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensibel](/help/assets/configuration/cloud-sens.png) |
+| Länder zulassen | `general/country/allow` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensibel](/help/assets/configuration/cloud-sens.png) |
+| Postleitzahl ist optional für | `general/country/optional_zip_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensibel](/help/assets/configuration/cloud-sens.png) |
+| Länder der Europäischen Union | `general/country/eu_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensibel](/help/assets/configuration/cloud-sens.png) |
 | Top-Ziele | `general/country/destinations` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Status ist erforderlich für | `general/region/state_required` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Status auswählen, wenn dies für das Land optional ist | `general/region/display_all` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
@@ -77,7 +77,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ### Webpfade
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Web** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Web** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -109,7 +109,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 
 ### Pfade für Währungseinrichtung
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Währungseinstellungen** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Währungseinstellungen** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -134,7 +134,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 
 ### Pfade der Kontakte
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Kontakte** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Kontakte** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -147,7 +147,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ### Berichtspfade
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Berichte** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Berichte** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -158,7 +158,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ### Content Management Paths
 
-Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Content-Management** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **Content-Management** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -172,7 +172,7 @@ Diese Konfigurationswerte sind in der Admin unter **Stores** > Einstellungen > *
 
 ### Berichtswege für New Relic
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Allgemein** > **New Relic-Berichte**.
+Diese Konfigurationswerte sind im Admin in **Stores** > Settings > **Configuration** > **General** > **New Relic Reporting** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -188,7 +188,7 @@ In diesem Abschnitt werden Variablennamen und Konfigurationspfade aufgelistet, d
 
 ### Administratorpfade
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Erweitert** > **Admin** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Erweitert** > **Admin** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -226,7 +226,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 
 ### Systempfade
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Erweitert** > **System** verfügbar.
+Diese Konfigurationswerte sind im Admin in **Stores** > Einstellungen > **Konfiguration** > **Erweitert** > **System** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -282,7 +282,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 | Konfiguration exportieren | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Tage im Protokoll gespeichert | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Medienspeicher | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| Mediendatenbank auswählen | `system/media_storage_configuration/media_database` (in Commerce 2.4.3 nicht mehr unterstützt) | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Select Media-Datenbank | `system/media_storage_configuration/media_database` (in Commerce 2.4.3 nicht mehr unterstützt) | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Umgebungsaktualisierungszeit | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Dateien speichern, Tage | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Zeitgesteuerte Bereinigung des Dateiverlaufs aktivieren | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
@@ -294,7 +294,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 
 ### Entwicklerpfade
 
-Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellungen > **Konfiguration** > **Erweitert** > **Entwickler** verfügbar.
+Diese Konfigurationswerte sind im Admin-Bereich in **Stores** > Einstellungen > **Konfiguration** > **Erweitert** > **Entwickler** verfügbar.
 
 | -Name | Konfigurationspfad | Nur Commerce? |
 |--------------|--------------|--------------|
@@ -317,7 +317,7 @@ Diese Konfigurationswerte sind in der Admin-Liste unter **Stores** > Einstellung
 | Minimieren von CSS-Dateien | `dev/css/minify_files` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Bildadapter | `dev/image/default_adapter` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Signieren von statischen Dateien | `dev/static/sign` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| Asynchrone Indizierung | `dev/grid/async_indexing` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| asynchrone Indizierung | `dev/grid/async_indexing` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Benutzerdefinierte Attribute zwischenspeichern | `dev/caching/cache_user_defined_attributes` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 
 {style="table-layout:auto"}

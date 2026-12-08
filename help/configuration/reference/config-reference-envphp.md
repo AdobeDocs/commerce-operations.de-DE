@@ -1,6 +1,6 @@
 ---
-title: env.php-Referenz
-description: Erfahren Sie mehr über die Konfigurationswerte und -abschnitte der Datei env.php in Adobe Commerce. Erkunden Sie Umgebungseinstellungen und Konfigurationsoptionen.
+title: Referenz zu env.php
+description: Erfahren Sie mehr über die Konfigurationswerte und -abschnitte von env.php in Adobe Commerce. Erkunden Sie Umgebungseinstellungen und Konfigurationsoptionen.
 exl-id: cf02da8f-e0de-4f0e-bab6-67ae02e9166f
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -18,9 +18,9 @@ workflow-type: tm+mt
 source-wordcount: '1071'
 ht-degree: 0%
 ---
-# env.php-Referenz
+# Referenz zu env.php
 
-Die `env.php`-Datei enthält die folgenden Abschnitte:
+Die Datei `env.php` enthält die folgenden Abschnitte:
 
 | Name | Beschreibung |
 |-------------------------------|-----------------------------------------------------------------|
@@ -36,16 +36,16 @@ Die `env.php`-Datei enthält die folgenden Abschnitte:
 | `downloadable_domains` | Liste der herunterladbaren Domains |
 | `install` | Das Installationsdatum |
 | `lock` | Provider-Einstellungen sperren |
-| `MAGE_MODE` | Der [Anwendungsmodus](../bootstrap/application-modes.md) |
-| `queue` | Einstellungen [Nachrichtenwarteschlangen](../queues/manage-message-queues.md) |
+| `MAGE_MODE` | Der Anwendungsmodus [1](../bootstrap/application-modes.md) |
+| `queue` | [Einstellungen für Nachrichtenwarteschlangen](../queues/manage-message-queues.md) |
 | `resource` | Zuordnung des Ressourcennamens zu einer Verbindung |
 | `session` | Sitzungsspeicherdaten |
 | `system` | Deaktiviert das Feld für die Bearbeitung im Admin-Bereich |
-| `x-frame-options` | Einstellung für [x-frame-options](../security/xframe-options.md) |
+| `x-frame-options` | Einstellungen für [x-frame-options](../security/xframe-options.md) |
 
 ## Backend
 
-Konfigurieren Sie **frontName** für die Commerce Admin-URL unter Verwendung des `backend` Knotens in env.php.
+Konfigurieren Sie **frontName** für die Commerce-Admin-URL unter Verwendung des Knotens `backend` in env.php.
 
 ```conf
 'backend' => [
@@ -55,7 +55,7 @@ Konfigurieren Sie **frontName** für die Commerce Admin-URL unter Verwendung des
 
 ## Cache
 
-Konfigurieren Sie die Redis-Seite und das Standard-Caching mithilfe `cache` Knotens in der `env.php`.
+Konfigurieren Sie die Redis-Seite und das Standard-Caching mithilfe des Knotens `cache` in der Datei `env.php`.
 
 ```conf
 'cache' => [
@@ -81,7 +81,7 @@ Konfigurieren Sie die Redis-Seite und das Standard-Caching mithilfe `cache` Knot
 ]
 ```
 
-Weitere Informationen finden Sie unter [Redis-Konfiguration](../cache/redis-pg-cache.md).
+Weitere Informationen finden Sie in der [Redis-Konfiguration](../cache/redis-pg-cache.md).
 
 ## cache_types
 
@@ -111,7 +111,7 @@ Weitere Informationen zu den verschiedenen [Cache-Typen](../cli/manage-cache.md)
 
 ## consumers_wait_for_messages
 
-Geben Sie an, ob Verbraucher weiterhin Nachrichten abfragen sollen, wenn die Anzahl der verarbeiteten Nachrichten kleiner als der `max_messages` ist. Der Standardwert ist `1`.
+Geben Sie an, ob Verbraucher weiterhin Nachrichten abfragen sollen, wenn die Anzahl der verarbeiteten Nachrichten kleiner als der Wert `max_messages` ist. Der Standardwert ist `1`.
 
 ```conf
 'queue' => [
@@ -121,17 +121,17 @@ Geben Sie an, ob Verbraucher weiterhin Nachrichten abfragen sollen, wenn die Anz
 
 Die folgenden Optionen sind verfügbar:
 
-- `1` - Verbraucher verarbeiten weiterhin Nachrichten aus der Nachrichtenwarteschlange, bis der in der `env.php` angegebene `max_messages` erreicht ist, bevor sie die TCP-Verbindung schließen und den Verbraucherprozess beenden. Wenn die Warteschlange geleert wird, bevor der `max_messages` erreicht wird, wartet der Verbraucher, bis weitere Nachrichten eingehen.
+- `1` - Verbraucher verarbeiten weiterhin Nachrichten aus der Nachrichtenwarteschlange, bis der in der Datei `env.php` angegebene Wert für `max_messages` erreicht ist, bevor sie die TCP-Verbindung schließen und den Verbraucherprozess beenden. Wenn die Warteschlange geleert wird, bevor der Wert `max_messages` erreicht wird, wartet der Benutzer, bis weitere Nachrichten eingehen.
 
   Wir empfehlen diese Einstellung für große Händler, da ein konstanter Nachrichtenfluss erwartet wird und Verzögerungen bei der Verarbeitung unerwünscht sind.
 
-- `0` - Verbraucher verarbeiten verfügbare Nachrichten in der Warteschlange, schließen die TCP-Verbindung und beenden sie. Verbraucher warten nicht auf den Eintritt zusätzlicher Nachrichten in die Warteschlange, selbst wenn die Anzahl der verarbeiteten Nachrichten kleiner ist als der in der `env.php` angegebene `max_messages`. Dadurch können Probleme mit Cron-Aufträgen vermieden werden, die durch lange Verzögerungen bei der Verarbeitung der Nachrichtenwarteschlange verursacht werden.
+- `0` - Privatkunden verarbeiten verfügbare Nachrichten in der Warteschlange, schließen die TCP-Verbindung und beenden sie. Verbraucher warten nicht auf den Eintritt zusätzlicher Nachrichten in die Warteschlange, selbst wenn die Anzahl der verarbeiteten Nachrichten kleiner als der in der Datei `env.php` angegebene Wert `max_messages` ist. Dadurch können Probleme mit Cron-Aufträgen vermieden werden, die durch lange Verzögerungen bei der Verarbeitung der Nachrichtenwarteschlange verursacht werden.
 
   Wir empfehlen diese Einstellung kleineren Händlern, die keinen konstanten Nachrichtenfluss erwarten und lieber Computing-Ressourcen sparen möchten, im Gegenzug für kleinere Verarbeitungsverzögerungen, wenn tagelang keine Nachrichten verfügbar sein könnten.
 
 ## Cron
 
-Aktivieren oder Deaktivieren von Cron-Aufträgen für das Commerce-Programm. Standardmäßig sind Cron-Aufträge aktiviert. Um sie zu deaktivieren, fügen Sie die `cron`-Konfiguration zur `env.php` hinzu und setzen den Wert auf `0`.
+Aktivieren oder Deaktivieren von Cron-Aufträgen für das Commerce-Programm. Standardmäßig sind Cron-Aufträge aktiviert. Um sie zu deaktivieren, fügen Sie die Konfiguration `cron` zur Datei `env.php` hinzu und setzen Sie den Wert auf `0`.
 
 ```conf
 'cron' => [
@@ -155,7 +155,7 @@ Commerce verwendet einen Verschlüsselungsschlüssel zum Schutz von Kennwörtern
 ]
 ```
 
-Weitere Informationen zu [Verschlüsselungsschlüssel](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/encryption-key) finden Sie im _Commerce-Benutzerhandbuch_.
+Weitere Informationen zum [Verschlüsselungsschlüssel](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/encryption-key) finden Sie im _Commerce-Benutzerhandbuch_.
 
 ## dB
 
@@ -181,7 +181,7 @@ In diesem Knoten sind alle Datenbankkonfigurationen verfügbar.
 
 ## default_connection
 
-Definiert die Standardverbindung für Nachrichtenwarteschlangen. Der Wert kann `db`, `amqp`, `stomp` oder ein benutzerdefiniertes Warteschlangensystem wie `redismq` sein. Wenn Sie einen anderen Wert als `db` angeben, muss zuerst die Message Queue-Software installiert und konfiguriert werden. Andernfalls werden die Nachrichten nicht korrekt verarbeitet.
+Definiert die Standardverbindung für Nachrichtenwarteschlangen. Der Wert kann `db`, `amqp`, `stomp` oder ein benutzerdefiniertes Warteschlangensystem wie `redismq` sein. Wenn Sie einen anderen Wert als `db` angeben, muss zuerst die Meldungswarteschlangen-Software installiert und konfiguriert werden. Andernfalls werden die Nachrichten nicht korrekt verarbeitet.
 
 ```conf
 'queue' => [
@@ -197,12 +197,12 @@ Für STOMP (ActiveMQ Artemis):
 ]
 ```
 
-Wenn `queue/default_connection` in der `env.php` angegeben ist, wird diese Verbindung für alle Meldungswarteschlangen im System verwendet, es sei denn, eine bestimmte Verbindung ist in einer `queue_topology.xml`-, `queue_publisher.xml`- oder `queue_consumer.xml` definiert.
-Wenn `queue/default_connection` beispielsweise in `env.php` `amqp` ist, aber in den XML-Dateien der Warteschlangenkonfiguration eines Moduls eine `db` angegeben ist, verwendet das Modul MySQL als Nachrichtenbroker.
+Wenn `queue/default_connection` in der Systemdatei `env.php` angegeben ist, wird diese Verbindung für alle Nachrichtenwarteschlangen im System verwendet, es sei denn, eine bestimmte Verbindung ist in einer Datei `queue_topology.xml`, `queue_publisher.xml` oder `queue_consumer.xml` definiert.
+Wenn beispielsweise `queue/default_connection` in `env.php` `amqp` ist, aber eine `db`-Verbindung in den XML-Dateien der Warteschlangenkonfiguration eines Moduls angegeben ist, verwendet das Modul MySQL als Nachrichtenbroker.
 
 ## Verzeichnisse
 
-Optionale Verzeichniszuordnungsoptionen, die festgelegt werden müssen, wenn der Webserver so konfiguriert ist, dass er die Commerce-App aus dem `/pub` bereitstellt ([&#x200B; Sicherheit](../../installation/tutorials/docroot.md).
+Optionale Verzeichniszuordnungsoptionen, die festgelegt werden müssen, wenn der Webserver so konfiguriert ist, dass er die Commerce-App vom Verzeichnis `/pub` aus bereitstellt, um [die Sicherheit zu verbessern](../../installation/tutorials/docroot.md).
 
 ```conf
 'directories' => [
@@ -220,7 +220,7 @@ Eine Liste der in diesem Knoten verfügbaren herunterladbaren Domains. Zusätzli
 ]
 ```
 
-Weitere Informationen zu &quot;[&#x200B; Domains](/help/tools/reference/commerce-on-premises.md#downloadabledomainsadd).
+Weitere Informationen zu [herunterladbaren Domains](/help/tools/reference/commerce-on-premises.md#downloadabledomainsadd).
 
 ## installieren
 
@@ -234,9 +234,9 @@ Das Installationsdatum der Commerce-Anwendung.
 
 ## Sperren
 
-Die Einstellungen des Sperranbieters werden mithilfe des `lock`-Knotens konfiguriert.
+Die Einstellungen des Sperranbieters werden mithilfe des Knotens `lock` konfiguriert.
 
-Weitere Informationen über [Sperranbieter-Konfiguration](../../installation/tutorials/lock-provider.md).
+Weitere Informationen zur Konfiguration von [Sperranbietern](../../installation/tutorials/lock-provider.md).
 
 ## MAGE_MODE
 
@@ -261,7 +261,7 @@ In diesem Knoten sind Konfigurationen für die Nachrichtenwarteschlange verfügb
 ]
 ```
 
-Weitere Informationen über [Nachrichtenwarteschlange](https://developer.adobe.com/commerce/php/development/components/message-queues/).
+Weitere Informationen zu [Nachrichtenwarteschlange](https://developer.adobe.com/commerce/php/development/components/message-queues/).
 
 ## Ressource
 
@@ -285,7 +285,7 @@ Sitzungskonfigurationen werden im Knoten `session` gespeichert.
 ],
 ```
 
-Weitere Informationen über [Sitzung](../storage/sessions.md).
+Weitere Informationen zur [Sitzung](../storage/sessions.md).
 
 ## X-Frame-Options
 
@@ -299,7 +299,7 @@ Weitere Informationen zu [x-frame-options](../security/xframe-options.md).
 
 ## System
 
-Mithilfe dieses Knotens sperrt Commerce die Konfigurationswerte in der `env.php` und deaktiviert dann das Feld in der Admin-Instanz.
+Mithilfe dieses Knotens sperrt Commerce die Konfigurationswerte in der Datei `env.php` und deaktiviert dann das Feld im Administrator-Bereich.
 
 ```conf
 'system' => [
@@ -320,9 +320,9 @@ Weitere Informationen finden Sie unter [env-php-config-set](../cli/set-configura
 
 Sie können jede Konfigurationsoption (Variable mit Wert) mit Umgebungsvariablen auf Betriebssystemebene festlegen oder überschreiben.
 
-Die `env.php` wird in einem Array mit verschachtelten Ebenen gespeichert. Um einen verschachtelten Array-Pfad in eine Zeichenfolge für OS-Umgebungsvariablen zu konvertieren, verketten Sie jeden Schlüssel im Pfad mit doppelten Unterstrichen `__`, großgeschrieben und mit dem Präfix `MAGENTO_DC_`.
+Die Konfiguration `env.php` wird in einem Array mit verschachtelten Ebenen gespeichert. Um einen verschachtelten Array-Pfad in eine Zeichenfolge für OS-Umgebungsvariablen zu konvertieren, verketten Sie jeden Schlüssel im Pfad mit doppelten Unterstrichen `__`, großgeschrieben und mit dem Präfix `MAGENTO_DC_`.
 
-Konvertieren wir beispielsweise den Sitzungsspeicher-Handler aus `env.php` Konfiguration in eine BS-Umgebungsvariable.
+Konvertieren wir beispielsweise den Sitzungsspeicher-Handler aus der Konfiguration `env.php` in eine BS-Umgebungsvariable.
 
 ```conf
 'session' => [
@@ -330,15 +330,15 @@ Konvertieren wir beispielsweise den Sitzungsspeicher-Handler aus `env.php` Konfi
 ],
 ```
 
-Verkettet mit `__` und Großbuchstaben wird `SESSION__SAVE`.
+Verkettet mit `__` und Großbuchstaben werden zu `SESSION__SAVE`.
 
-Anschließend stellen wir `MAGENTO_DC_` als Präfix voran, um den resultierenden Namen der Betriebssystemumgebungsvariablen `MAGENTO_DC_SESSION__SAVE`.
+Anschließend stellen wir ihr `MAGENTO_DC_` als Präfix voran, um den resultierenden Namen der Betriebssystem-Umgebungsvariablen `MAGENTO_DC_SESSION__SAVE` zu erhalten.
 
 ```shell
 export MAGENTO_DC_SESSION__SAVE=files
 ```
 
-Als weiteres Beispiel konvertieren wir einen Optionspfad für die Skalarkonfiguration `env.php`.
+Als weiteres Beispiel konvertieren wir einen Skalar-`env.php`-Konfigurationsoptionspfad.
 
 ```conf
 'x-frame-options' => 'SAMEORIGIN'
@@ -348,7 +348,7 @@ Als weiteres Beispiel konvertieren wir einen Optionspfad für die Skalarkonfigur
 >
 >Während der Variablenname in Großbuchstaben geschrieben werden sollte, wird bei dem Wert zwischen Groß- und Kleinschreibung unterschieden und er sollte wie dokumentiert beibehalten werden.
 
-Wir schreiben sie einfach in Großbuchstaben und setzen das Präfix `MAGENTO_DC_`, um den endgültigen `MAGENTO_DC_X-FRAME-OPTIONS` für den Betriebssystemumgebungsvariablen zu erhalten.
+Wir schreiben sie einfach in Großbuchstaben und stellen `MAGENTO_DC_` als Präfix voran, um den endgültigen Namen der Betriebssystem-Umgebungsvariablen `MAGENTO_DC_X-FRAME-OPTIONS` zu erhalten.
 
 ```shell
 export MAGENTO_DC_X-FRAME-OPTIONS=SAMEORIGIN
@@ -356,21 +356,21 @@ export MAGENTO_DC_X-FRAME-OPTIONS=SAMEORIGIN
 
 >[!INFO]
 >
->Beachten Sie, dass `env.php` Inhalt Vorrang vor den Umgebungsvariablen des Betriebssystems hat.
+>Beachten Sie, dass `env.php` Inhalte Vorrang vor den Umgebungsvariablen des Betriebssystems haben.
 
 ## Überschreiben der Dateikonfiguration mit Variablen
 
-Um die vorhandenen `env.php`-Konfigurationsoptionen mit einer BS-Umgebungsvariablen zu überschreiben, muss das Array-Element der Konfiguration JSON-kodiert sein und als Wert der `MAGENTO_DC__OVERRIDE` OS-Variablen festgelegt sein.
+Um die vorhandenen `env.php`-Konfigurationsoptionen mit einer BS-Umgebungsvariablen zu überschreiben, muss das Array-Element der Konfiguration JSON-kodiert sein und als Wert der Betriebssystemvariablen `MAGENTO_DC__OVERRIDE` festgelegt sein.
 
-Wenn `MAGENTO_DC__OVERRIDE` festgelegt ist, umgeht das Commerce-Framework die entsprechenden Werte in der `env.php` und liest die Konfiguration direkt aus der Umgebungsvariablen. Die Werte in der `env.php` bleiben unverändert, werden aber für die überschriebenen Konfigurationsabschnitte ignoriert.
+Wenn `MAGENTO_DC__OVERRIDE` festgelegt ist, umgeht das Commerce-Framework die entsprechenden Werte in der Datei `env.php` und liest die Konfiguration direkt aus der Umgebungsvariablen. Die Werte in der Datei `env.php` bleiben unverändert, werden aber für die überschriebenen Konfigurationsabschnitte ignoriert.
 
 >[!IMPORTANT]
 >
->Die `MAGENTO_DC__OVERRIDE`-Variable umgeht die angegebenen Konfigurationsabschnitte in der `env.php`-Datei vollständig. Dieses Verhalten unterscheidet sich von einzelnen `MAGENTO_DC_`, die eine niedrigere Priorität als Werte in der `env.php` haben.
+>Die Variable `MAGENTO_DC__OVERRIDE` umgeht die angegebenen Konfigurationsabschnitte in der Datei `env.php` vollständig. Dieses Verhalten unterscheidet sich von den einzelnen `MAGENTO_DC_` Variablen, die eine niedrigere Priorität als Werte in der Datei `env.php` haben.
 
 Wenn Sie mehrere Konfigurationsoptionen überschreiben müssen, stellen Sie sie alle in einem einzigen Array zusammen, bevor Sie JSON-Codierung verwenden.
 
-Überschreiben wir beispielsweise die folgenden `env.php`:
+Überschreiben wir beispielsweise die folgenden `env.php` Konfigurationen:
 
 ```conf
 'session' => [
@@ -382,7 +382,7 @@ Wenn Sie mehrere Konfigurationsoptionen überschreiben müssen, stellen Sie sie 
 Der JSON-codierte Text des obigen Arrays lautet wie folgt
 `{"session":{"save":"files"},"x-frame-options":"SAMEORIGIN"}`.
 
-Legen Sie ihn jetzt als Wert der `MAGENTO_DC__OVERRIDE`-Betriebssystemvariablen fest.
+Legen Sie ihn jetzt als Wert der Betriebssystemvariablen `MAGENTO_DC__OVERRIDE` fest.
 
 ```shell
 export MAGENTO_DC__OVERRIDE='{"session":{"save":"files"},"x-frame-options":"SAMEORIGIN"}'
