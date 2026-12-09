@@ -4,10 +4,10 @@ user-guide-description: Zugreifen auf alle Versionsinformationen für Adobe Comm
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # Versionsinformationen {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - Planung und Richtlinien {#planning}
   - [Lebenszyklusrichtlinie](lifecycle-policy.md)
   - [Erforderliche Maßnahmen und Fristen zur Sicherung von Commerce-Umgebungen](security-enforcement-policy.md)
-  - [Richtlinie für monatliche Sicherheit für isoliertes Patchen](monthly-isolated-security-patches.md)
+  - [Sicherheits-Patching-Richtlinie](security-patching-policy.md)
   - [Versionierungsrichtlinie](versioning-policy.md)
   - [Veröffentlichungszeitplan](schedule.md)
 - [Funktionen nach Version](features.md)

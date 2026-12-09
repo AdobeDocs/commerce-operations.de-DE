@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '443'
 ht-degree: 2%
 ---
 # Empfohlene Informationen zur Upgrade-Planung
@@ -31,7 +31,7 @@ Fahren Sie mit den Ressourcen auf dieser Seite fort, um mehr über Adobe Commerc
             <li><a href="https://blog.adobe.com/">Adobe Blog</a></li>
             <li><a href="https://blog.adobe.com/">Adobe Developers Blog</a></li>
             <li><a href="https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/overview">Adobe-Hilfezentrum</a></li>
-            <li><a href="https://helpx.adobe.com/de/security/security-bulletin.html">Adobe-Sicherheitsbulletin</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Adobe-Sicherheitsbulletin</a></li>
             <li><a href="https://developer.adobe.com/commerce/">Adobe Commerce auf Adobe Developer Site</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html?lang=de">Versionshinweise zu Adobe Commerce in der Cloud oder lokal</a></li>
             <li><a href="https://solutionpartners.adobe.com/solution-partners.html">Solutions Partner Portal</a></li>
@@ -40,7 +40,7 @@ Fahren Sie mit den Ressourcen auf dieser Seite fort, um mehr über Adobe Commerc
       <td><strong>Tools</strong>
         <p>Durchsuchen Sie Tools, die Ihnen das Auffinden und Verwenden der Adobe Commerce-Software erleichtern.</p>
           <ul>
-            <li><a href="https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/uct-phpstorm">Upgrade-Kompatibilitäts-Tool PhpStorm-Plug</a> (Video)</li>
+            <li><a href="https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/uct-phpstorm">Upgrade-Kompatibilitäts-Tool PhpStorm-Plug-in</a> (Video)</li>
             <li><a href="../upgrade-compatibility-tool/overview.md">Upgrade-Kompatibilitätstool</a></li>
             <li><a href="https://magentocommeng.slack.com/archives/C019Y143U9F">Slack-Kanal #UpgradeCompatibilityTool</a></li>
             <li><a href="../../tools/quality-patches-tool/usage.md">Quality Patches Tool</a></li>
@@ -70,7 +70,7 @@ Fahren Sie mit den Ressourcen auf dieser Seite fort, um mehr über Adobe Commerc
       </td>
     </tr>
     <tr>
-      <td><strong>Aktualisieren von Ressourcen</strong>
+      <td><strong>Ressourcen aktualisieren</strong>
         <p>Schützen Sie Ihre Storefront und arbeiten Sie effizient. Bereiten Sie sich auf Ihr Adobe Commerce-Upgrade vor, indem Sie die ausführliche technische Dokumentation zu Adobe lesen.</p>
           <ul>
             <li><a href="recommended-upgrade-paths.md">Empfohlene Aktualisierungspfade</a></li>

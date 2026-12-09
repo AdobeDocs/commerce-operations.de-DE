@@ -13,69 +13,69 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '653'
 ht-degree: 2%
 ---
 # [!DNL Site-Wide Analysis Tool]
 
 >[!IMPORTANT]
 >
->Ab dem 23. April 2024 wird die [!DNL Site-Wide Analysis Tool] für alle Adobe Commerce On-Premise-Kunden eingestellt.
+>Ab dem 23. April 2024 wird [!DNL Site-Wide Analysis Tool] für alle Adobe Commerce On-Premise-Kunden eingestellt.
 
-Dieses Handbuch bietet einen ganzheitlichen Überblick über die [!DNL Site-Wide Analysis Tool]. Es beschreibt die Verwendungen, schrittweise Installationsanweisungen und den Zugriff auf das Tool.
+Dieses Handbuch bietet einen ganzheitlichen Überblick über [!DNL Site-Wide Analysis Tool]. Es beschreibt die Verwendungen, schrittweise Installationsanweisungen und den Zugriff auf das Tool.
 
-## Was ist der [!DNL Site-Wide Analysis Tool]?
+## Was ist [!DNL Site-Wide Analysis Tool]?
 
-Das [!DNL Site-Wide Analysis Tool] ist ein proaktives Self-Service-Tool und ein zentrales Repository, das detaillierte Systemeinblicke und Empfehlungen bietet, um die Sicherheit und Bedienbarkeit Ihrer Adobe Commerce-Installation sicherzustellen. Sie bietet rund um die Uhr eine Echtzeit-Leistungsüberwachung, Berichte und Beratung, um potenzielle Probleme zu identifizieren und den Site-Status, die Sicherheit und Anwendungskonfigurationen besser einsehen zu können. Dies trägt dazu bei, die Auflösungszeit zu reduzieren und die Stabilität und Leistung der Site zu verbessern.
+[!DNL Site-Wide Analysis Tool] ist ein proaktives Self-Service-Tool und ein zentrales Repository, das detaillierte Systemeinblicke und Empfehlungen bietet, um die Sicherheit und Bedienbarkeit Ihrer Adobe Commerce-Installation sicherzustellen. Sie bietet rund um die Uhr eine Echtzeit-Leistungsüberwachung, Berichte und Beratung, um potenzielle Probleme zu identifizieren und den Site-Status, die Sicherheit und Anwendungskonfigurationen besser einsehen zu können. Dies trägt dazu bei, die Auflösungszeit zu reduzieren und die Stabilität und Leistung der Site zu verbessern.
 
 >[!NOTE]
 >
 >Nachdem eine Empfehlung angewendet wurde, kann es einige Tage dauern, bis sie im Dashboard des Site-Wide Analysis Tool aktualisiert oder der Bericht generiert wird.
 >
->Der [!DNL Site-Wide Analysis Tool] berichtet über Daten auf Systemebene. Berichte zu Produkten, Vertrieb, Marketing und anderen Commerce-Anwendungsdaten von Adobe Commerce finden Sie unter [Adobe Commerce-Berichte](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/reports-menu).
+>Die [!DNL Site-Wide Analysis Tool] Berichte zu Daten auf Systemebene. Berichte zu Produkten, Vertrieb, Marketing und anderen Commerce-Anwendungsdaten von Adobe Commerce finden Sie unter [Adobe Commerce-Berichte](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/reports-menu).
 
-![Dashboard des Site-Wide Analysis Tool](../../assets/tools/swat-dashboard.png){width="700" zoomable="yes"}
+Dashboard des ![Site-Wide Analysis Tool](../../assets/tools/swat-dashboard.png){width="700" zoomable="yes"}
 
-Weitere Informationen finden [&#x200B; in &#x200B;](https://www.youtube.com/watch?v=KW2R8ki_RG4) Einführungsvideo.
+Weitere Informationen erhalten Sie in diesem [Einführungsvideo](https://www.youtube.com/watch?v=KW2R8ki_RG4).
 
 ## Tool-Übersicht
 
 - **Dashboard**
   - Zeigt den Gesamtzustand Ihres Systems mit Benachrichtigungen zu erkannten Problemen und spezifischen Empfehlungen nach Priorität.<br>
     Sie enthält auch ein Verlaufsdiagramm, in dem die Veränderungen des Zustands Ihrer Website im Laufe der Zeit dargestellt werden.
-  - Zeigt die **[!UICONTROL Security Center Widget]**, die Links zu den folgenden Ressourcen bereitstellt:
-    - [Tech [!DNL Stack] Version Compliance mit [!DNL end of life (EOL)]](/help/installation/system-requirements.md)
-    - [Adobe-Sicherheitsbulletin](https://helpx.adobe.com/de/security/security-bulletin.html)
-    - [Empfehlungen der [!DNL Security Scan Tool]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan)
+  - Zeigt **[!UICONTROL Security Center Widget]**, das Links zu den folgenden Ressourcen bereitstellt:
+    - [Tech [!DNL Stack] Versionskonformität mit [!DNL end of life (EOL)]](/help/installation/system-requirements.md)
+    - [Adobe-Sicherheitsbulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
+    - [Empfehlungen vom  [!DNL Security Scan Tool]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan)
     - [[!DNL Site-Wide Analysis Tool] Best Practice-Sicherheitsempfehlungen](/help/tools/site-wide-analysis-tool/recommendations.md)
 
-- **Informationen**: Enthält Kontaktinformationen für den Kunden und eine Zusammenfassung aktueller Tickets sowie detaillierte Informationen zu jedem installierten Adobe Commerce-Produkt.
+- **Informationen** - Bietet Kontaktinformationen für Kunden und eine Zusammenfassung aktueller Tickets sowie detaillierte Informationen zu jedem installierten Adobe Commerce-Produkt.
 
-- **Recommendations** - Bietet einen [SWAT Health Index-Wert](swat-health-index.md) zum Nachverfolgen der Site-Konsistenz und listet Empfehlungen auf, die auf Best Practices basieren, um auf Ihrer Site erkannte Probleme zu beheben:
+- **Empfehlungen** - Bietet einen [SWAT-Konsistenzindex-Score](swat-health-index.md), um die Konsistenz der Site zu verfolgen, und listet Empfehlungen auf, die auf Best Practices basieren, um auf Ihrer Site erkannte Probleme zu beheben:
   - Für Änderungen, die eine Aktualisierung der Infrastruktur erfordern, senden Sie eine Support-Anfrage.
   - Nehmen Sie die Änderungen, für die ein Programm-Update erforderlich ist, selbst vor.
-  - Wenden Sie sich bei Änderungen, die ein manuelles Eingreifen erfordern, wie [Code-Bereitstellung](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/architecture/pro-develop-deploy-workflow#deployment-workflow), an Ihren Systemadministrator oder Ihre Entwickler.
+  - Bei Änderungen, die ein manuelles Eingreifen erfordern, wie z. B. eine [Code-Bereitstellung](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/architecture/pro-develop-deploy-workflow#deployment-workflow), bitten Sie Ihren Systemadministrator oder Ihre Entwickler um Hilfe.
 
-- **Ausnahmen** - Listet Fehler auf, die von der Anwendung ausgelöst wurden und durch abnormale Bedingungen ohne einen Fehler-Handler verursacht wurden.
+- **Ausnahmen** - Listet Fehler auf, die von der Anwendung ausgelöst wurden und durch abnormale Bedingungen ohne Fehler-Handler verursacht wurden.
 
 - **Erweiterungen** - Listet alle Erweiterungen von Drittanbietern und Bibliotheken von Drittanbietern auf.
 
-- **Patches** - In die [!DNL Quality Patches Tool] integriert, enthält sie eine Liste aller verfügbaren Patches, die für Ihre Adobe Commerce-Instanz spezifisch sind.
+- **Patches** - In [!DNL Quality Patches Tool] integriert, enthält es eine Liste aller verfügbaren Patches, die für Ihre Adobe Commerce-Instanz spezifisch sind.
 
 ## Integrationen mit anderen Adobe Commerce-Support-Tools
 
-Sehen Sie sich wichtige Erkenntnisse über Ihre Website an einem Ort an. [!DNL Site-Wide Analysis Tool] erhalten Sie direkten Zugriff auf und Informationen von den [!UICONTROL Security Center Widget], [!DNL Upgrade Compatibility Tool] und [!DNL Managed Alerts].
+Sehen Sie sich wichtige Erkenntnisse über Ihre Website an einem Ort an. Mit [!DNL Site-Wide Analysis Tool] erhalten Sie direkten Zugriff auf und Informationen von den [!UICONTROL Security Center Widget], [!DNL Upgrade Compatibility Tool] und [!DNL Managed Alerts].
 
-- **[!UICONTROL Security Center Widget]** : Zeigt Sicherheitserkenntnisse für Ihre Site an.<br>
-Die Sicherheitsinformationen umfassen [Tech- [!DNL Stack] -Compliance mit  [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://helpx.adobe.com/de/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool]  Best Practice-Sicherheitsempfehlungen](/help/tools/site-wide-analysis-tool/recommendations.md).
+- **[!UICONTROL Security Center Widget]** - Zeigt Sicherheits-Insights für Ihre Site an.<br>
+Die Sicherheitsinformationen umfassen [technische [!DNL Stack] Versionskonformität mit [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] Best Practice-Sicherheitsempfehlungen](/help/tools/site-wide-analysis-tool/recommendations.md).
 
-  Die [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan) bietet Kunden von Adobe Commerce und Magento Open-Source Echtzeiteinblicke in den Sicherheitszustand ihres Stores, indem sie proaktiv Malware erkennen und sie benachrichtigen, wenn ihr Store gefährdet ist.
+  [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan) bietet Kunden von Adobe Commerce und Magento Open-Source Echtzeiteinblicke in den Sicherheitszustand ihres Stores, indem sie proaktiv Malware erkennen und sie benachrichtigen, wenn ihr Store gefährdet ist.
 
 - **[[!DNL Upgrade Compatibility Tool]](../../upgrade/upgrade-compatibility-tool/overview.md)** - Überprüft Ihre Adobe Commerce-Instanz anhand der Upgrade-Version und kennzeichnet vor dem Upgrade kritische Probleme, Fehler und Warnungen, die behoben werden müssen. Die Behebung dieser Probleme optimiert den Upgrade-Prozess.“
 
-- **[[!DNL Managed Alerts]](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce.md)** - Überwachen Sie Schlüsselmetriken (CPU, Anwendungsleistung, Festplatte, Arbeitsspeicher und Datenbankzustand) und stellen Sie klare Schritte zur Fehlerbehebung bereit, damit Händler Probleme bewältigen und Ausfallzeiten vermeiden können.
+- **[[!DNL Managed Alerts]](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce.md)** - Überwachen Sie Schlüsselmetriken (CPU, Anwendungsleistung, Festplatte, Arbeitsspeicher und Datenbankzustand) und stellen Sie klare Schritte zur Fehlerbehebung bereit, damit Händler Problemen immer einen Schritt voraus sind und Ausfallzeiten vermeiden.
 
 ## Für wen ist dieser Leitfaden geeignet?
 

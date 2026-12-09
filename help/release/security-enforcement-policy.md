@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: label="Adobe Commerce nur auf Cloud 2.4.4 - 2.4.9" type="Informative" url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Versionen 2.4.4 bis 2.4.9"
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -45,13 +45,13 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> **Gilt für:** Adobe Commerce on Cloud (PaaS)-Umgebungen, auf denen Adobe Commerce-Versionen 2.4.4 bis 2.4.9 ausgeführt werden.
+> **Gilt für:** Adobe Commerce on Cloud (PaaS)-Umgebungen, auf denen die Adobe Commerce-Versionen 2.4.4 bis 2.4.9 ausgeführt werden.
 
 Die Cybersicherheitslandschaft verändert sich grundlegend, und die bestehenden Abwehrmechanismen müssen sich rasch weiterentwickeln. Sicherheit ist für E-Commerce-Unternehmen von entscheidender Bedeutung, da sie bei Online-Transaktionen mit sensiblen personenbezogenen und geschäftlichen Daten umgehen müssen und diese im Falle eines Verstoßes finanziellen und Identitätsrisiken ausgesetzt sind. PaaS-E-Commerce-Umgebungen verfügen über ein Modell der gemeinsamen Verantwortung, bei dem der Kunde für die Sicherheit und Wartung von Abhängigkeiten auf Anwendungsebene, Integrationen mit Software von Drittanbietern und Bereitstellungs-Pipelines verantwortlich ist.
 
 Wir bei Adobe setzen uns weiterhin dafür ein, die sich entwickelnden Risiken zu bewältigen und sicherzustellen, dass wir unsere Adobe Commerce on Cloud-Kunden auf die höchsten Sicherheitsstandards einrichten. Dazu gehören:
 
-1. Monatliche isolierte Sicherheitskorrekturen für einen schnelleren und vorhersehbaren Schutz vor kritischen Sicherheitslücken
+1. Monatliche Sicherheits-Patch-Versionen und isolierte kritische Sicherheitskorrekturen für einen schnelleren und vorhersehbaren Schutz vor kritischen Sicherheitslücken
 
 2. Cloud-Patches für das Commerce-Paket zur Bereitstellung von Adobe-Patches und Hotfixes, die die Integration mit Cloud-Umgebungen verbessern und eine schnelle Lösung kritischer Probleme ermöglichen
 
@@ -72,9 +72,9 @@ Um Ihre E-Commerce-Umgebung sicher zu halten und Risiken zu minimieren, müssen 
 
 1. Unterstützte Versionen aller Drittanbieter-Softwareabhängigkeiten (PHP, MariaDB, Elasticsearch, OpenSearch, Redis, RabbitMQ)
 
-1. Eine sichere und unterstützte Version von Adobe Commerce on Cloud Service. Zu den vollständig unterstützten Versionen gehören 2.4.8, 2.4.9 oder die neueste verfügbare Version. Siehe die [Lebenszyklusrichtlinie](/help/release/lifecycle-policy.md).
+1. Eine sichere und unterstützte Version von Adobe Commerce on Cloud Service. Zu den vollständig unterstützten Versionen gehören 2.4.8, 2.4.9 oder die neueste verfügbare Version. Siehe die Dokumentation zur [Lebenszyklusrichtlinie](/help/release/lifecycle-policy.md).
 
-Befolgen Sie die folgenden Richtlinien, um zu überprüfen, ob Sie Maßnahmen ergreifen müssen, um Ihre Adobe Commerce in der Cloud-Umgebung zu schützen. Umgebungen, die die Sicherheitsanforderungen nicht innerhalb der in Tabelle 1 unten angegebenen Fristen erfüllen, können den Admin-Zugriff aussetzen, während die Storefront online bleibt, und/oder eingehenden Traffic aussetzen, wodurch die Storefront offline geschaltet wird. Wenn Sie Bedenken haben, die Frist einzuhalten, wenden Sie sich bitte so bald wie möglich an Ihr Account-Team oder [&#128279;](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket) Adobe-Support.
+Befolgen Sie die folgenden Richtlinien, um zu überprüfen, ob Sie Maßnahmen ergreifen müssen, um Ihre Adobe Commerce in der Cloud-Umgebung zu schützen. Umgebungen, die die Sicherheitsanforderungen nicht innerhalb der in Tabelle 1 unten angegebenen Fristen erfüllen, können den Admin-Zugriff aussetzen, während die Storefront online bleibt, und/oder eingehenden Traffic aussetzen, wodurch die Storefront offline geschaltet wird. Wenn Sie Bedenken haben, die Frist einzuhalten, wenden Sie sich so bald wie möglich an Ihr Account-Team oder den [Adobe-Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
 
 >[!NOTE]
 >
@@ -82,7 +82,7 @@ Befolgen Sie die folgenden Richtlinien, um zu überprüfen, ob Sie Maßnahmen er
 
 **Tabelle 1: Sicherheitsanforderungen und -fristen**
 
-| Ihre Adobe Commerce on Cloud-Version | Upgrade auf unterstützte Softwareabhängigkeiten von Drittanbietern | Führen Sie ein Upgrade auf die neueste Adobe Commerce on Cloud-Version durch oder migrieren Sie zu [!DNL Adobe Commerce as a Cloud Service] |
+| Ihre Adobe Commerce on Cloud-Version | Upgrade auf unterstützte Softwareabhängigkeiten von Drittanbietern | Aktualisieren Sie auf die neueste Adobe Commerce on Cloud-Version oder migrieren Sie zu [!DNL Adobe Commerce as a Cloud Service] |
 | --- | --- | --- |
 | 2.4.4 oder 2.4.5 | Erforderlich bis zum 30. Oktober 2026. | Erforderlich bis zum 1. Juni 2027 |
 | 2.4.6 oder 2.4.7 | Erforderlich bis zum 30. Oktober 2026 oder 31. Mai 2027, je nach Software. | Erforderlich bis zum 1. Juni 2028 |
@@ -102,7 +102,7 @@ Stellen Sie sicher, dass in Ihrer Umgebung vom Anbieter unterstützte Versionen 
 2. Öffnen Sie das entsprechende Projekt und wählen Sie dann die Umgebung aus, die Sie überprüfen möchten.
 3. Öffnen Sie die Registerkarte „Container“, auf der eine Liste aller Services angezeigt wird, die derzeit in der ausgewählten Umgebung verwendet werden.
 4. Klicken Sie auf jeden Service-Link, um die genaue Version zu überprüfen, die derzeit in der Umgebung ausgeführt wird.
-Weitere Informationen finden Sie in [Konfigurieren von &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)).
+Weitere Informationen finden Sie in den Anweisungen unter [Konfigurieren von Diensten](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
 
 Alle nicht unterstützten Softwareabhängigkeiten müssen auf die Versionen aktualisiert werden, die durch die in Tabelle 2 unten angegebenen Zeitpläne beschrieben werden.
 
@@ -123,13 +123,13 @@ Alle nicht unterstützten Softwareabhängigkeiten müssen auf die Versionen aktu
 
 Adobe unterstützt Sie beim direkten Upgrade dieser Softwareabhängigkeiten.
 
-* **Erste Schritte:** Öffnen Sie ein [Support-Ticket](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) in dem Sie die Umgebungen, die Sie aktualisieren müssen, und die zugehörigen Abhängigkeiten auflisten. Öffnen Sie Ihr Ticket mindestens 30 Tage vor dem Erzwingungsdatum, damit Adobe die Arbeit planen kann.
+* **Erste Schritte:** Öffnen Sie ein [Support-Ticket](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), in dem die Umgebungen, die Sie aktualisieren müssen, und die damit verbundenen Abhängigkeiten aufgelistet sind. Öffnen Sie Ihr Ticket mindestens 30 Tage vor dem Erzwingungsdatum, damit Adobe die Arbeit planen kann.
 
-* **Ausfallzeit:** Adobe wird das erwartete Fenster bei der Planung mit Ihnen bestätigen.
+* **Ausfallzeit:** Adobe bestätigt bei der Planung das erwartete Fenster mit Ihnen.
 
-* **Testen** Aktualisieren und validieren Sie eine produktionsfremde Umgebung vor der Produktion. Überprüfen Sie mindestens Checkout, Suche, Warenkorb und alle benutzerdefinierten Integrationen. Die Anforderungen gelten für alle Ihre Umgebungen. Planen Sie daher ein Upgrade für jede Umgebung und nicht nur für die Produktion.
+* **Testen:** Führen Sie vor der Produktion ein Upgrade durch und validieren Sie eine produktionsfremde Umgebung. Überprüfen Sie mindestens Checkout, Suche, Warenkorb und alle benutzerdefinierten Integrationen. Die Anforderungen gelten für alle Ihre Umgebungen. Planen Sie daher ein Upgrade für jede Umgebung und nicht nur für die Produktion.
 
-* **Kompatibilität:** Die meisten dieser Änderungen sind Versionsaktualisierungen innerhalb derselben Software und bergen ein geringes Risiko. Die folgenden Änderungen verdienen mehr Aufmerksamkeit:
+* **Kompatibilität:** Bei den meisten dieser Änderungen handelt es sich um Versions-Upgrades innerhalb derselben Software, die mit geringem Risiko verbunden sind. Die folgenden Änderungen verdienen mehr Aufmerksamkeit:
 
   * **Elasticsearch zu OpenSearch** und **Redis zu Valkey** sind Migrationen zu anderer Software und keine Versionsaktualisierungen. Benutzerdefinierter Code, Erweiterungen oder Konfigurationen, die auf den ursprünglichen Dienst verweisen, müssen möglicherweise aktualisiert werden.
   * Ein Upgrade von **PHP 8.1 auf 8.2** kann zu veralteten Versionen von benutzerdefiniertem Code und Erweiterungen von Drittanbietern führen.
@@ -144,7 +144,7 @@ Wenn Sie Erweiterungen von Drittanbietern verwenden, sollten Sie sich bei Ihren 
 
    Die aktuelle Version wird in der rechten unteren Ecke einer beliebigen Admin-Seite angezeigt.
 
-1. Wenn die Version im Admin-Bereich ausgeblendet ist, verwenden Sie das [-Tool von Adobe Commerce](../configuration/cli/config-cli.md) um die Version anzuzeigen, indem Sie den folgenden Befehl ausführen:
+1. Wenn die Version im Admin-Bedienfeld ausgeblendet ist, verwenden Sie das Adobe Commerce [Befehlszeilen-Tool](../configuration/cli/config-cli.md), um die Version anzuzeigen, indem Sie den folgenden Befehl ausführen:
 
    ```shell
    bin/magento --version
@@ -156,8 +156,8 @@ Wenn Sie Erweiterungen von Drittanbietern verwenden, sollten Sie sich bei Ihren 
 
 | Aktuelle Version von Adobe Commerce in Cloud Manager | Erforderliche Aktion | Deadline |
 | --- |--- |--- |
-| Version 2.4.4 oder 2.4.5 | Aktualisieren Sie auf Adobe Commerce auf Cloud-Version 2.4.9 (oder die neueste Version) oder migrieren Sie auf [!DNL Adobe Commerce as a Cloud Service].<br>Grund: Die Versionen 2.4.4 und 2.4.5 erhalten bis zum 31. Mai 2027 nur begrenzte, isolierte Sicherheitskorrekturen für das Kernprogramm. Dies umfasst keine Qualitätskorrekturen, Kompatibilitätsunterstützung für Anwendungsabhängigkeiten (z. B. PHP) oder Plattformabhängigkeits-Updates. Siehe Adobe [Lebenszyklusrichtlinie](/help/release/lifecycle-policy.md). | &#x200B;1. Juni 2027 |
-| Version 2.4.6 oder 2.4.7 | Führen Sie ein Upgrade auf Adobe Commerce auf Cloud-Version 2.4.9 durch (oder auf die neueste Version) oder migrieren Sie auf [!DNL Adobe Commerce as a Cloud Service].<br>Grund: Version 2.4.6 wird bis zum 30. August 2027 erweiterte Unterstützung erhalten und erhält nur begrenzte, isolierte Sicherheitskorrekturen für die Kernanwendung bis zum 31. Mai 2028. Version 2.4.7 wird bis zum 31. Mai 2027 standardmäßige und bis zum 31. Mai 2028 erweiterte Unterstützung erhalten. Siehe Adobe [Lebenszyklusrichtlinie](/help/release/lifecycle-policy.md). | &#x200B;1. Juni 2028 |
+| Version 2.4.4 oder 2.4.5 | Führen Sie ein Upgrade auf Adobe Commerce auf Cloud-Version 2.4.9 durch (oder auf die neueste Version) oder migrieren Sie zu [!DNL Adobe Commerce as a Cloud Service].<br>Grund: Die Versionen 2.4.4 und 2.4.5 erhalten bis zum 31. Mai 2027 nur eingeschränkte isolierte Sicherheits-Patches für das Kernprogramm. Dies umfasst keine Qualitätskorrekturen, Kompatibilitätsunterstützung für Anwendungsabhängigkeiten (z. B. PHP) oder Plattformabhängigkeits-Updates. Siehe [Lebenszyklusrichtlinie von Adobe](/help/release/lifecycle-policy.md). | &#x200B;1. Juni 2027 |
+| Version 2.4.6 oder 2.4.7 | Führen Sie ein Upgrade auf Adobe Commerce auf Cloud-Version 2.4.9 durch (oder auf die neueste Version) oder migrieren Sie zu [!DNL Adobe Commerce as a Cloud Service].<br>Grund: Version 2.4.6 erhält bis zum 31. August 2027 erweiterte Unterstützung und erhält bis zum 31. Mai 2028 Nur-Sicherheits-p-Patches für die Kernanwendung. Version 2.4.7 wird bis zum 31. Mai 2027 standardmäßige und bis zum 31. Mai 2028 erweiterte Unterstützung erhalten. Siehe [Lebenszyklusrichtlinie von Adobe](/help/release/lifecycle-policy.md). | &#x200B;1. Juni 2028 |
 | Version 2.4.8 oder 2.4.9 | Es ist keine Aktion zum Aktualisieren der Adobe Commerce auf der Cloud-Version erforderlich. Die Fristen für die Abhängigkeit von Software von Drittanbietern in Aktion 1 gelten weiterhin.<br>Grund: Es wurde keine Frist festgelegt. | Nicht zutreffend |
 
 #### Schritt 2: Bestimmen des Upgrade- oder Migrationspfads
@@ -169,17 +169,17 @@ Wenn Sie Ihre Adobe Commerce on Cloud-Version aktualisieren müssen, haben Sie z
 
 Die folgende Tabelle hilft Ihnen, Ihre Optionen zu vergleichen und den besten Pfad für Sie zu ermitteln.
 
-**Tabelle 4: Adobe Commerce on Cloud im Vergleich zu[!DNL Adobe Commerce as a Cloud Service]**
+**Tabelle 4: Adobe Commerce in Cloud im Vergleich zu[!DNL Adobe Commerce as a Cloud Service]**
 
 | | Adobe Commerce auf Cloud-Version 2.4.9 | [!DNL Adobe Commerce as a Cloud Service] |
 |---|---|---|
-| **Was ist es** | Die neueste Adobe Commerce-Version mit vollständiger Sicherheitsabdeckung, Qualitätskorrekturen und Plattformabhängigkeits-Updates. | Adobes vollständig verwaltete Commerce-Plattform, die für kontinuierliche Innovation ohne den Upgrade-Overhead entwickelt wurde. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/overview). |
+| **Was es ist** | Die neueste Adobe Commerce-Version mit vollständiger Sicherheitsabdeckung, Qualitätskorrekturen und Plattformabhängigkeits-Updates. | Adobes vollständig verwaltete Commerce-Plattform, die für kontinuierliche Innovation ohne den Upgrade-Overhead entwickelt wurde. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/overview). |
 | **Am besten für Sie, wenn** | Sie möchten weiterhin Ihre eigene Infrastruktur, Upgrades und Patches verwalten. | Sie möchten die Upgrade-Zyklen endgültig hinter sich lassen, Ihre Gesamtbetriebskosten senken und die neuesten Funktionen von Adobe ohne zusätzlichen Aufwand automatisch nutzen. |
-| **Hauptvorteil** | Erfüllt die Sicherheitsanforderungen und behält gleichzeitig Ihr bestehendes Setup bei. | Eine blitzschnelle Storefront mit Edge-Bereitstellung, ein hochgradig skalierbarer Katalog, native Digital-Asset-Verwaltung und integrierte generative KI - alles auf einer von Adobe verwalteten Infrastruktur. |
+| **Wichtiger Vorteil** | Erfüllt die Sicherheitsanforderungen und behält gleichzeitig Ihr bestehendes Setup bei. | Eine blitzschnelle Storefront mit Edge-Bereitstellung, ein hochgradig skalierbarer Katalog, native Digital-Asset-Verwaltung und integrierte generative KI - alles auf einer von Adobe verwalteten Infrastruktur. |
 
 ## Was passiert, wenn bis zum Ablauf der Frist keine Maßnahmen ergriffen werden?
 
-Adobe unterstützt Sie weiterhin bei der Durchführung der erforderlichen Schritte, um eine unterstützte Version von Software von Drittanbietern einzuführen, auf die neueste Version von Adobe Commerce on Cloud zu aktualisieren oder zu Adobe Commerce as a Cloud Service zu migrieren.  Wenn Sie Bedenken hinsichtlich der Fristverlängerung haben und eine kurze Verlängerung benötigen, wenden Sie sich so bald wie möglich an Ihr Account-Team oder [&#128279;](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket) Adobe-Support.
+Adobe unterstützt Sie weiterhin bei der Durchführung der erforderlichen Schritte, um eine unterstützte Version von Software von Drittanbietern einzuführen, auf die neueste Version von Adobe Commerce on Cloud zu aktualisieren oder zu Adobe Commerce as a Cloud Service zu migrieren.  Wenn Sie Bedenken hinsichtlich der Fristverlängerung haben und eine kurze Verlängerung benötigen, wenden Sie sich so bald wie möglich an Ihr Account-Team oder den [Adobe-Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
 
 Wenn eine Umgebung die Sicherheitsanforderungen bis zu den oben genannten Erzwingungsdaten nicht erfüllt hat, ist Adobe gezwungen, geeignete Maßnahmen zu ergreifen, um die Sicherheit der Adobe Commerce-Plattform und ihrer Kunden zu gewährleisten. Dazu kann gehören, dass allen Benutzenden in der betroffenen Umgebung der Zugriff auf den Adobe Commerce-Admin verweigert wird, während die Storefront online bleibt, und/oder dass der Traffic auf die betroffene Infrastruktur unterbrochen wird, was dazu führt, dass Ihre Commerce Storefront offline geht.
 
@@ -187,25 +187,25 @@ Wenn eine Umgebung nach der Traffic-Aussetzung weiterhin nicht konform ist, kann
 
 ## Ressourcen, die Sie bei Upgrades oder Migration unterstützen
 
-**Wenn Sie sich für ein Upgrade auf Adobe Commerce auf Cloud Version 2.4.9 entscheiden:**
+**Wenn Sie sich für ein Upgrade auf Adobe Commerce in Cloud Version 2.4.9 entscheiden:**
 
-* **Upgrade-Kompatibilitätsbericht:** Adobe bietet einen detaillierten Bericht, der genau aufzeigt, was für das Upgrade auf Adobe Commerce Version 2.4.9 erforderlich ist, einschließlich der Ermittlung der Module und Dateien, die aktualisiert werden müssen, der Anzahl der kritischen Probleme usw. Weitere Informationen zum Generieren [&#x200B; Berichts zur Upgrade-Kompatibilität finden &#x200B;](/help/tools/site-wide-analysis-tool/access.md) in der Dokumentation zum Site-Wide Analysis Tool .
+* **Upgrade-Kompatibilitätsbericht:** Adobe bietet einen detaillierten Bericht, der genau aufzeigt, was für das Upgrade auf Adobe Commerce Version 2.4.9 erforderlich ist, einschließlich der Ermittlung der Module und Dateien, die aktualisiert werden müssen, der Anzahl der kritischen Probleme usw. Weitere Informationen zum Generieren Ihres Berichts zur Upgrade-Kompatibilität finden Sie in der Dokumentation zum [Site-Wide Analysis Tool](/help/tools/site-wide-analysis-tool/access.md).
 
-* **Software-Abhängigkeits-Upgrade:** Da Sie die Softwareabhängigkeiten nicht direkt aktualisieren können, öffnen Sie ein [Support-Ticket](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), damit Adobe das Upgrade für Sie übernimmt. Weitere Informationen finden Sie unter [Konfigurieren von Services](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
+* **Software-Abhängigkeits-Upgrade:** Da Sie die Software-Abhängigkeiten nicht direkt aktualisieren können, öffnen Sie ein [Support-Ticket](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) für Adobe, um das Upgrade für Sie durchzuführen. Weitere Informationen finden Sie unter [Konfigurieren von Diensten](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
 
-**Wenn Sie sich für die Migration zu [!DNL Adobe Commerce as a Cloud Service] entscheiden:**
+**Wenn Sie sich für die Migration zu [!DNL Adobe Commerce as a Cloud Service]:** entscheiden
 
-Adobe bietet Tools, die die Kosten und den Zeitaufwand für die Migration auf [!DNL Adobe Commerce as a Cloud Service] reduzieren. Sie stehen Ihnen kostenlos zur Verfügung. Diese Tools gelten nur für die Migration. Sie werden nicht für Adobe Commerce on Cloud-Versions-Upgrades verwendet. Das vollständige Migrationshandbuch, einschließlich [&#x200B; Migrationspfade und -phasen, finden Sie &#x200B;](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/migration/overview) „Migrationsübersicht“.
+Adobe bietet Tools, die die Kosten und den Zeitaufwand für die Migration auf [!DNL Adobe Commerce as a Cloud Service] reduzieren. Sie stehen Ihnen kostenlos zur Verfügung. Diese Tools gelten nur für die Migration. Sie werden nicht für Adobe Commerce on Cloud-Versions-Upgrades verwendet. Vollständige Migrationshandbücher, einschließlich Migrationspfade und -phasen, finden Sie in der [Migrationsübersicht](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/migration/overview).
 
-* **Migrationsbewertung:** Bewertung der Migrationskomplexität Ihrer Anpassungen. Siehe [Übersicht über das Migrationsbewertungs-Tool](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/migration/migration-tools/assessment).
+* **Bewertung der Migration:** bewertet die Komplexität der Migration Ihrer Anpassungen. Siehe Übersicht über das [Migrationsbewertungs-Tool](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/migration/migration-tools/assessment).
 
-* **Datenmigration:** Das Tool [Massenmigration und inkrementelle Datenmigration](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/migration/migration-tools/bulk-data/migration-tool) verschiebt Ihre Daten in Ihre neue [!DNL Adobe Commerce as a Cloud Service]. Wenden Sie sich für den Zugriff an den [Adobe-Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
+* **Datenmigration:** Das Tool für die Massenmigration und inkrementelle Datenmigration [verschiebt Ihre Daten in Ihre neue [!DNL Adobe Commerce as a Cloud Service]-Umgebung. &#x200B;](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/migration/migration-tools/bulk-data/migration-tool)Wenden Sie sich für den Zugriff an den [Adobe-Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
 
-* **KI-gestützte Migrations- und Entwicklungs-Tools:** Adobe Developer App Builder und Commerce Storefront powered by Edge Delivery Services beschleunigen die Modernisierung von Storefronts und die Neuplattform von Erweiterungen.
+* **KI-unterstützte Migrations- und Entwicklungs-Tools:** Adobe Developer App Builder und Commerce Storefront powered by Edge Delivery Services beschleunigen die Modernisierung von Storefronts und die Neuplattform von Erweiterungen.
 
-Bei Fragen wenden Sie sich bitte an Ihr Account-Team oder kontaktieren Sie [Support Services](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
+Bei Fragen wenden Sie sich bitte an Ihr Account-Team oder kontaktieren Sie [die Support-Services](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
 
 >[!MORELIKETHIS]
 >
 >* [Lebenszyklusrichtlinie](lifecycle-policy.md)
->* [Sicherheitsmodell und Betriebsmodell mit gemeinsamer Verantwortung](../security-and-compliance/shared-responsibility.md)
+>* [Sicherheits- und Betriebsmodell mit gemeinsamer Verantwortung](../security-and-compliance/shared-responsibility.md)

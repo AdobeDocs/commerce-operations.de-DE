@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
+source-git-commit: b5caa8e70da9675149fc949d6c7fafbc3bdcb849
 workflow-type: tm+mt
-source-wordcount: '11770'
+source-wordcount: '11774'
 ht-degree: 0%
 ---
 
@@ -1141,6 +1141,8 @@ ht-degree: 0%
       - [ACP2E-5046: Durch Aktualisieren der Seite beim Erstellen einer Bestellung in Admin wird dieselbe SKU mehrmals hinzugefügt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)
       - [ACP2E-3094: Das Anzeigen oder Bearbeiten von Kategorieberechtigungen für Kategorien mit vielen Berechtigungen verursacht einen nicht reagierenden Browser](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
+    - v1.1.87 {#v1-1-87}
+      - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
   - [Patch auf Adobe Commerce-Probleme mit dem Quality Patches Tool überprüfen](quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)
 - Referenz zu Befehlszeilen-Tools {#cli-reference}
   - [Adobe Commerce (lokal)](reference/commerce-on-premises.md)
