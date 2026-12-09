@@ -22,7 +22,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 185d70d3b0e9001612a10dfcff44f370817a7590
 workflow-type: tm+mt
 source-wordcount: '464'
 ht-degree: 0%
@@ -38,7 +38,7 @@ Dieser Artikel bietet einen Überblick über [!DNL Quality Patches Tool] (QPT) u
 
 ## Was ist das Quality Patches Tool?
 
-Der [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) (QPT) ist ein Tool, mit dem Sie individuelle Qualitäts-Patches anwenden können, die von Adobe und der Magento Open Source-Community entwickelt wurden.
+[[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) (QPT) ist ein Tool, mit dem Sie individuelle Qualitäts-Patches anwenden können, die von Adobe und der Magento Open Source-Community entwickelt wurden.
 
 Damit können Sie:
 
@@ -48,31 +48,31 @@ Damit können Sie:
 
 Im Folgenden finden Sie ein Beispiel für die Statustabelle, die Sie erhalten können, um die verfügbaren Patches anzuzeigen:
 
-![Quality Patches Tool-Statustabelle mit verfügbaren Patches und deren Installationsstatus](/help/assets/tools/status_table.png)
+![Tabelle mit dem Status des Quality Patches Tool mit den verfügbaren Patches und ihrem Installationsstatus](/help/assets/tools/status_table.png)
 
 Das Tool soll Ihnen die Möglichkeit geben, selbst Patches für Probleme zu erstellen, die möglicherweise bei Adobe Commerce auftreten, oder einfach Patches anzuwenden, die vom Adobe Commerce-Support vorgeschlagen werden.
 
 >[!NOTE]
 >
->QPT ist nur für qualitativ hochwertige Patches. Sicherheits-Patches finden Sie in den [Versionshinweisen für Adobe Commerce und Magento Open Source](https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html?lang=de).
+>QPT ist nur für qualitativ hochwertige Patches. Sicherheits-Patches finden Sie in den [Versionshinweisen für Adobe Commerce und Magento Open Source](https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html).
 
-## In der [!DNL Quality Patches Tool] verfügbare Patches
+## In [!DNL Quality Patches Tool] verfügbare Patches
 
 In diesem Abschnitt der Adobe Commerce Support Knowledge Base finden Sie detaillierte Beschreibungen der Probleme, die durch QPT-Patches gelöst und nach QPT-Release-Version gruppiert wurden.
-Sie können auch eine Liste der verfügbaren QPT-Patches anzeigen und die Komponente mithilfe der dynamisch generierten Tabelle auf der Seite [[!DNL Quality Patches Tool]: Patches suchen &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) unserer Support-Wissensdatenbank filtern.
+Sie können auch eine Liste der verfügbaren QPT-Patches anzeigen und die Komponente mithilfe der dynamisch generierten Tabelle auf der Seite [[!DNL Quality Patches Tool]: Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) in unserer Support-Wissensdatenbank filtern.
 
-## Installieren und Verwenden der [!DNL Quality Patches Tool]
+## Installieren und Verwenden von [!DNL Quality Patches Tool]
 
 Die Installations- und Verwendungsbefehle für Adobe Commerce On-Premise und Adobe Commerce On Cloud Infrastructure unterscheiden sich, da das QPT-Cloud-Paket im Paket ece-tools enthalten ist.
 
 ### Installieren und Verwenden von QPT für Adobe Commerce On-Premise
 
-Siehe [Commerce > Tools > Nutzung](../usage.md) in unserer Entwicklerdokumentation für Details zur Installation und Verwendung von QPT zum Anwenden und Zurücksetzen von Patches.
+Weitere Informationen zur Installation und Verwendung von QPT zum Anwenden und Zurücksetzen von Patches finden Sie unter [Commerce > Tools > Nutzung](../usage.md) in unserer Entwicklerdokumentation.
 
 ### Installieren und Verwenden von QPT für Adobe Commerce in der Cloud-Infrastruktur
 
-Weitere Informationen zur Installation und Verwendung von QPT zum Anwenden und Zurücksetzen von Patches auf Commerce in Cloud[&#128279;](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches)Infrastrukturen finden Sie in unserer Entwicklerdokumentation unter Handbuch zu Adobe Commerce in Cloud-Infrastrukturen > Patches anwenden .
+Weitere Informationen zur Installation und Verwendung von QPT zum Anwenden und Zurücksetzen von Patches auf Commerce in Cloud-Infrastrukturen finden Sie im Handbuch zu [Adobe Commerce on Cloud Infrastructure > Anwenden von Patches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) in unserer Entwicklerdokumentation.
 
 ## Verwandtes Lesen
 
-* [[!DNL Quality Patches Tool] Versionshinweise](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/release-notes.html?lang=de) in unserer Entwicklerdokumentation.
+* [[!DNL Quality Patches Tool] Versionshinweise](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/release-notes.html) in unserer Entwicklerdokumentation.
