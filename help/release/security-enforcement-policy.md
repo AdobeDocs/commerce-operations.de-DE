@@ -199,7 +199,7 @@ Adobe bietet Tools, die die Kosten und den Zeitaufwand für die Migration auf [!
 
 * **Bewertung der Migration:** bewertet die Komplexität der Migration Ihrer Anpassungen. Siehe Übersicht über das [Migrationsbewertungs-Tool](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/migration/migration-tools/assessment).
 
-* **Datenmigration:** Das Tool für die Massenmigration und inkrementelle Datenmigration [verschiebt Ihre Daten in Ihre neue [!DNL Adobe Commerce as a Cloud Service]-Umgebung. ](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/migration/migration-tools/bulk-data/migration-tool)Wenden Sie sich für den Zugriff an den [Adobe-Support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
+* **Datenmigration:** Das Tool für die Massenmigration und inkrementelle Datenmigration [verschiebt Ihre Daten in Ihre neue [!DNL Adobe Commerce as a Cloud Service]-Umgebung. &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/migration/migration-tools/bulk-data/migration-tool)Wenden Sie sich für den Zugriff an den [Adobe-Support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide?lang=en#submit-ticket).
 
 * **KI-unterstützte Migrations- und Entwicklungs-Tools:** Adobe Developer App Builder und Commerce Storefront powered by Edge Delivery Services beschleunigen die Modernisierung von Storefronts und die Neuplattform von Erweiterungen.
 
