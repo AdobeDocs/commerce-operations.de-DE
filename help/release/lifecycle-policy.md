@@ -3,7 +3,7 @@ title: Lebenszyklusrichtlinie für Software
 description: Erfahren Sie mehr über den Adobe Commerce-Standard-Support, den erweiterten Support und den Übergangszeitraum nur für Sicherheitslösungen mit Enddatum für die einzelnen Versionen.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-09-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,7 +15,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 0%
@@ -31,7 +31,7 @@ Adobe bietet keine Sicherheits- und Qualitätskorrekturen für Services und Soft
 
 Der standardmäßige dreijährige Support-Zeitraum ab dem Datum der allgemeinen Verfügbarkeit. Der Standard-Support umfasst Qualitätskorrekturen, Sicherheits-Patches und vollständigen Adobe Commerce-Support auf Abruf.
 
-- **Fehlerbehebungen für die Qualität** - Kunden können auf Fehlerbehebungen für die Qualität zugreifen, indem sie sich an den [Adobe Commerce-Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) wenden oder sich an den Self-Service [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) wenden.
+- **Fehlerbehebungen für die Qualität** - Kunden können auf Fehlerbehebungen für die Qualität zugreifen, indem sie sich an den [Adobe Commerce-Support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) wenden oder sich an den Self-Service [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) wenden.
 
 - **Sicherheitskorrekturen** - Adobe bietet Sicherheitskorrekturen durch kumulative [Sicherheits-Patches](versioning-policy.md#security-patch-release) für den dreijährigen Support-Zeitraum. Für Schwachstellen mit einem Common Vulnerability Scoring System (CVSS)-Wert von 9,0 oder höher veröffentlicht Adobe optional auch [isolierte kritische Sicherheitskorrekturen](versioning-policy.md#isolated-critical-security-fix).
 
@@ -221,7 +221,7 @@ Wenn Sie eine Version verwenden, die das Ende des Support-Zeitraums naht oder ü
 - Sie erhalten Zugriff auf die neuesten Funktionen von Adobe: KI-gestütztes Merchandising, zusammensetzbare Storefront-Architektur und native Adobe Experience Cloud-Integrationen.
 - Sie können wiederkehrende Upgrade-Zyklen vermeiden.
 
-Wenden Sie sich an Ihr Adobe-Account-Team, um eine Migrationsbewertung durchzuführen. Siehe [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/overview) für eine Produktübersicht.
+Wenden Sie sich an Ihr Adobe-Account-Team, um eine Migrationsbewertung durchzuführen. Siehe [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview) für eine Produktübersicht.
 
 ### Alternativpfad: Upgrade auf eine unterstützte Adobe Commerce-On-Cloud- oder -On-Premise-Version
 
