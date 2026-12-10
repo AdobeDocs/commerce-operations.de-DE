@@ -2,7 +2,7 @@
 title: Release-Richtlinie
 description: Erfahren Sie mehr über Adobe Commerce-Versionstypen, Marketing-Version versus Modulversionierung, Patch- und Sicherheitsversionen, Betas, Hotfixes und die allgemeine Versionsrichtlinie.
 exl-id: 61a83de6-6a7b-4a88-8fff-1638b4fe472a
-last-update: 2026-11-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -14,7 +14,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: cc7d3343d4a08e46235eb0c3ef42631907510a1b
+source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
 workflow-type: tm+mt
 source-wordcount: '703'
 ht-degree: 0%
@@ -26,14 +26,14 @@ Adobe Commerce verwendet [semantische Versionierung](https://semver.org/) auf de
 - **HAUPTVERSION**—2
 - **NEBENVERSION**—2.4
 - **PATCH-Version**—2.4.8
-  - **SECURITY Patch-Version**—2.4.8-p1
+  - **SICHERHEITS-Patch-Version**—2.4.8-p1
     - Fehlerbehebung bei der Sicherheit
     - Sicherheitsverbesserung
-- **ALPHA Patch-Version**—2.4.8-alpha1
-- **BETA Patch-Version**—2.4.8-beta1
-- **Version für Erweiterbarkeit, Infrastruktur und Services**
+- **ALPHA-Patch-Version**—2.4.8-alpha1
+- **BETA-Patch-Version**—2.4.8-beta1
+- **Erweiterbarkeit, Infrastruktur und Services**
 - **Hotfix**
-- **Individuelles Patch**
+- **Individueller Patch**
 - **Benutzerdefinierter Patch**
 
 ## NEBENVERSION
@@ -81,7 +81,7 @@ Hotfixes sind Patches, die wirkungsvolle Sicherheits- oder Qualitätskorrekturen
 
 ## Einzelnes Patch
 
-Einzelne Patches enthalten Korrekturen von geringer Qualität für ein bestimmtes Problem. Diese Fehlerbehebungen werden auf die unterstützten Nebenversionen von Adobe Commerce angewendet. Adobe veröffentlicht individuelle Patches nach Bedarf für Adobe Commerce gemäß der [Software Lifecycle Policy](lifecycle-policy.md). Rechtliche Informationen finden Sie in der [Adobe Commerce Software Lifecycle Policy (PDF)](https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/Adobe-Commerce-Software-Lifecycle-Policy.pdf). Sie werden über das [Quality Patches Tool](../tools/quality-patches-tool/usage.md) bereitgestellt.
+Einzelne Patches enthalten Korrekturen von geringer Qualität für ein bestimmtes Problem. Diese Fehlerbehebungen werden auf die unterstützten Nebenversionen von Adobe Commerce angewendet. Adobe veröffentlicht gemäß der [Lebenszyklusrichtlinie für Software](lifecycle-policy.md) nach Bedarf einzelne Patches für Adobe Commerce. Rechtliche Informationen finden Sie in der [Adobe Commerce Software Lifecycle Policy (PDF)](https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/Adobe-Commerce-Software-Lifecycle-Policy.pdf). Sie werden über das [Quality Patches Tool](../tools/quality-patches-tool/usage.md) bereitgestellt.
 
 >[!NOTE]
 >
