@@ -1,5 +1,5 @@
 ---
-source-git-commit: 19c83f6dd3fc05a15ca2df5616cf5fdb70f30266
+source-git-commit: e99aca6f4639719e182f85b24f305cc63441712d
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -101,9 +101,9 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>KI-Produkterkennung</td>
-          <td>2.1.3</td>
-          <td>2.1.3</td>
-          <td>2.1.3</td>
+          <td>2.1.4</td>
+          <td>2.1.4</td>
+          <td>2.1.4</td>
           <td>Nicht unterstützt</td>
           <td>Nicht unterstützt</td>
           <td>Nicht unterstützt</td>
