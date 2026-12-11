@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 74491ec5d49be7a774bb3af0246e4e36d2e2391f
+source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **ACP2E-5257**: Es wurde ein Problem behoben, bei dem das Hinzufügen eines Produkts zum Warenkorb für Kunden, die freigegebene Kataloge verwenden, langsam ist, insbesondere in Geschäften mit großen Produktkatalogen oder vielen freigegebenen Katalogzuweisungen.
 1. **ACP2E-5278**: Es wird das Problem behoben, dass das Exportieren großer Datensätze für [!DNL Advanced Reporting] fehlschlägt.
 1. **ACP2E-5305**: Es wurde das Problem behoben, dass beim Erstellen oder Bearbeiten eines Steuersatzes ein PHP 8.5-Veraltungsfehler auftrat.
-1. **ACP2E-5320**: Es wird das Problem behoben, dass bei einer partiellen Kundenkonto-Aktualisierung über die API Kundenattribute mit Standardwerten zurückgesetzt werden, auch wenn diese Attribute nicht in der Anfrage enthalten sind.
+1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: Es wird das Problem behoben, dass bei einer partiellen Kundenkonto-Aktualisierung über die API Kundenattribute mit Standardwerten zurückgesetzt werden, auch wenn diese Attribute nicht in der Anfrage enthalten sind.
 1. **ACP2E-5346**: Es wird das Problem behoben, bei dem die `updateCustomerV2` GraphQL-Mutation länger dauert, bis sie auf eine steigende Anzahl gespeicherter Adressen eines Kunden reagiert, selbst wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
 1. **ACP2E-5367**: Behebt das Problem, dass Gastbesucher, die mit einem Kundensegment übereinstimmen, eine unnötige **[!UICONTROL Full Page Cache]**-Fragmentierung verursachen.
 1. **ACP2E-5375**: Es wird das Problem behoben, dass gleichzeitige Aktualisierungen von Abonnements für dieselbe Datenbanktabelle mit einem Datenbank-Deadlock fehlschlagen können oder dass ein *Trigger bereits vorhanden ist*.
