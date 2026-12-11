@@ -1,6 +1,6 @@
 ---
 title: Erstellen eines Berichts zum Patch-Status
-description: Erfahren Sie, wie Sie mit dem [!DNL Commerce Version Tool] Patch-Statusberichte für Adobe Commerce im JSON- oder CSV-Format erstellen können.
+description: Erfahren Sie, wie Sie mit [!DNL Commerce Version Tool] Patch-Statusberichte für Adobe Commerce im JSON- oder CSV-Format generieren können.
 TQID: 'https://experienceleague.adobe.com/-lC-20YMpbTM3tTZjbBO5zD5gb9n7cRah5Ycy8wQoyw'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -40,12 +40,12 @@ Bevor Sie [!DNL CVT] ausführen, überprüfen Sie Folgendes:
 
 - Die Target-Installation verwendet eine unterstützte Adobe Commerce-Version und -Edition.
 - `composer.lock` ist vorhanden und entspricht der Umgebung, die Sie untersuchen möchten.
-- PHP und das System `patch` Binärdatei sind verfügbar.
+- PHP und die Systembinärdatei `patch` sind verfügbar.
 - Sie können die Projektdateien aus der Umgebung lesen, in der Sie den Befehl ausführen.
-- Das Tool kann in `var/patch_metadata/` schreiben und `var/log/`, wenn Sie Cache-Dateien und Audit-Protokolleinträge speichern möchten.
+- Das Tool kann in `var/patch_metadata/` und `var/log/` schreiben, wenn Sie Cache-Dateien und Administratorprotokoll-Einträge benötigen.
 - Anmeldeinformationen sind über `COMPOSER_AUTH` oder `auth.json` verfügbar, wenn berechtigungsbezogene Patches für die Installation gelten.
 
-Das [!DNL CVT]-Tool überprüft `COMPOSER_AUTH`, die Adobe Commerce-`auth.json` und die Global Composer-`auth.json` auf berechtigungsbezogene Patch-Anmeldeinformationen.
+Das [!DNL CVT]-Tool prüft `COMPOSER_AUTH`, das Adobe Commerce-Projekt `auth.json` und den Global Composer `auth.json` auf Berechtigungen für berechtigungsbezogene Patches.
 
 ## Bericht erstellen
 
@@ -55,7 +55,7 @@ Führen Sie im Stammverzeichnis des Adobe Commerce-Projekts Folgendes aus:
 php vendor/bin/patch-status
 ```
 
-Um eine andere Adobe Commerce-Installation zu überprüfen, verwenden Sie die `--root`:
+Um eine andere Adobe Commerce-Installation zu überprüfen, verwenden Sie die Option `--root`:
 
 ```bash
 php vendor/bin/patch-status --root=/path/to/commerce
@@ -109,7 +109,7 @@ php vendor/bin/patch-status
 }
 ```
 
-Um eine CSV-Ausgabe zu generieren, verwenden Sie die Option `--format=csv` :
+Um eine CSV-Ausgabe zu generieren, verwenden Sie die Option `--format=csv`:
 
 ```bash
 php vendor/bin/patch-status --format=csv
@@ -127,8 +127,8 @@ Der Bericht „patch-status“ gruppiert die Patch-Ergebnisse anhand der folgend
 
 | Patch-Status | Bedeutung |
 | --- | --- |
-| Angewendet | Das [!DNL CVT]-Tool erkennt den monatlichen Sicherheits-Patch in der Adobe Commerce-Code-Basis. |
-| Fehlend | Der Patch gilt für die installierte Adobe Commerce-Version oder -Komponente, das [!DNL CVT]-Tool erkennt ihn jedoch nicht. |
+| Angewendet | Das Tool [!DNL CVT] erkennt den monatlichen Sicherheits-Patch in der Adobe Commerce-Code-Basis. |
+| Fehlend | Der Patch gilt für die installierte Adobe Commerce-Version oder -Komponente, das Tool [!DNL CVT] erkennt ihn jedoch nicht. |
 | Unbekannt | Das Tool kann den Patch-Status nicht über die verfügbare Registrierung, den Patch-Unterschied oder das Erkennungsergebnis bestätigen. |
 
 {style="table-layout:auto"}
@@ -141,7 +141,7 @@ Die JSON-Ausgabe meldet CVE-Statuswerte in Großbuchstaben.
 | --- | --- |
 | `PROTECTED` | Der entsprechende Patch wird für den CVE oder die Komponente erkannt. |
 | `VULNERABLE` | Für den CVE oder die Komponente fehlt ein entsprechender Patch. |
-| `UNKNOWN` | Das [!DNL CVT]-Tool kann den CVE-Status nicht aus den verfügbaren Registrierungs- und Erkennungsdaten ermitteln. |
+| `UNKNOWN` | Das Tool [!DNL CVT] kann den CVE-Status nicht aus den verfügbaren Registrierungs- und Erkennungsdaten ermitteln. |
 | `NOT_APPLICABLE` | Der CVE gilt für eine Komponente, die nicht installiert ist, z. B. Adobe Commerce Business-to-Business (B2B), Adobe Commerce Page Builder oder Adobe Commerce Inventory. |
 
 {style="table-layout:auto"}
@@ -150,18 +150,18 @@ Die JSON-Ausgabe meldet CVE-Statuswerte in Großbuchstaben.
 
 Der Bericht kann die folgenden Informationen enthalten:
 
-- **Adobe Commerce-Basisversion** - Die installierte Basisversion, die von `composer.lock` erkannt wurde.
-- **Registrierungsquelle** - Ob Patch-Metadaten von `remote`, `cache` oder `stale_cache` stammen.
-- **Installierte Komponenten** - Von `composer.lock` erkannte Adobe Commerce-Paketbereiche.
-- **Angewendete Patches** - Monatliche Sicherheits-Patches, die in der Adobe Commerce-Code-Basis erkannt werden.
+- **Adobe Commerce-Basisversion** - Die installierte Basisversion wurde von `composer.lock` erkannt.
+- **Registrierungsquelle** - Ob die Patch-Metadaten von `remote`, `cache` oder `stale_cache` stammen.
+- **Installierte Komponenten** - Adobe Commerce-Paketbereiche von `composer.lock` erkannt.
+- **Angewendete Patches** - Monatliche Sicherheits-Patches in der Adobe Commerce-Code-Basis erkannt.
 - **Fehlende Patches** - Monatliche Sicherheits-Patches, die gelten, aber nicht erkannt werden.
 - **Unbekannte Patches** - Patches, die das [!DNL CVT]-Tool nicht klassifizieren kann.
-- **Vulnerabilitätsstatus nach CVE** - CVE-Abdeckung zugeordnet zu Status „Geschützt“, „Anfällig“, „Nicht anwendbar“ oder „Unbekannt“.
+- **Vulnerabilitätsstatus nach CVE** - CVE-Abdeckung dem Status „Geschützt“, „Anfällig“, „Nicht anwendbar“ oder „Unbekannt“ zugeordnet.
 - **Warnungen** - Bedingungen, die sich auf die Zuverlässigkeit oder Vollständigkeit des Berichts auswirken können.
 
 ## Patch-Registrierung und -Cache
 
-Die Patch-Registrierungsdatei enthält die Patch-Metadaten, mit denen das [!DNL CVT]-Tool bestimmt, welche Patches für eine installierte Version gelten. Das Tool verwendet einen neuen Registrierungscache, sofern verfügbar, ruft bei Bedarf die Remote-Registrierung ab und kann einen veralteten Cache mit einer Warnung verwenden, wenn das Netzwerk nicht verfügbar ist. Verwenden Sie `--no-cache` nur, wenn Sie neue Remote-Abrufe benötigen.
+Die Patch-Registrierungsdatei enthält die Patch-Metadaten, mit denen das Tool [!DNL CVT] bestimmt, welche Patches für eine installierte Version gelten. Das Tool verwendet einen neuen Registrierungscache, sofern verfügbar, ruft bei Bedarf die Remote-Registrierung ab und kann einen veralteten Cache mit einer Warnung verwenden, wenn das Netzwerk nicht verfügbar ist. Verwenden Sie `--no-cache` nur, wenn Sie neue Remote-Abrufe benötigen.
 
 ## Verwandte Themen
 

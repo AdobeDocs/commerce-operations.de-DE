@@ -1,5 +1,5 @@
 ---
-title: 'Überblick: [!DNL Quality Patches Tool] (QPT) v1.1.62'
+title: 'Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.62'
 description: Dieser Unterabschnitt enthält eine detaillierte Beschreibung der Probleme, die durch die in [!DNL Quality Patches Tool] (QPT) v1.1.62 verfügbaren Patches behoben wurden.
 feature: Tools and External Services
 role: Admin, Developer
@@ -27,18 +27,18 @@ workflow-type: tm+mt
 source-wordcount: '238'
 ht-degree: 0%
 ---
-# Überblick: [!DNL Quality Patches Tool] (QPT) v1.1.62
+# Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.62
 
 Dieser Unterabschnitt enthält eine detaillierte Beschreibung der Probleme, die durch die in [!DNL Quality Patches Tool] (QPT) v1.1.62 verfügbaren Patches behoben wurden.
 
 QPT v1.1.62 enthält die folgenden Patches:
 
-1. **ACSD-63406**: Es wird das Problem behoben, dass abgelaufene persistente Anführungszeichen von keinem Cron-Auftrag gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
-1. **ACSD-63520**: Es wurde ein Problem behoben, bei dem Bilder, die über **[!UICONTROL Configurations]** im Admin-Bedienfeld hinzugefügt wurden, nicht die maximale Upload-Größe erfüllten.
-1. **ACSD-64523**: Es wird das Problem behoben, dass neue Produkte ohne Namen über den Importvorgang (über Admin oder API) erstellt werden konnten, wodurch die Admin-Benutzeroberfläche beschädigt wurde und ungültige Produkte entstanden.
-1. **ACSD-64532**: Es wird ein Problem behoben, bei dem eine auf *false* gesetzte ENV-Variable als Zeichenfolge *false* statt als boolescher Wert false behandelt wird.
-1. **ACSD-64592**: Es wurde ein Problem behoben, durch das der Anforderungs-Link aus der E-Mail für eine Geschenkkarte in nicht standardmäßigen Geschäften den Geschenkkartenanspruch immer auf die standardmäßige Website umleitete.
-1. **ACSD-65164**: Es wird ein Problem behoben, bei dem die Fehlermeldung *Einige der ausgewählten Elementoptionen sind derzeit nicht verfügbar* auftritt, wenn ein konfigurierbares Produkt mit einer einzigen benutzerdefinierten Kontrollkästchenoption neu angeordnet wird.
-1. **ACSD-64732**: Es wird das Problem behoben, dass Controller von Drittanbietern nicht korrekt mit Kundensegmenten zwischengespeichert wurden.
+1. **ACSD-63406**: Es wurde das Problem behoben, dass abgelaufene persistente Anführungszeichen von keinem Cron-Auftrag gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
+1. **ACSD-63520**: Es wurde das Problem behoben, dass Bilder, die über **[!UICONTROL Configurations]** im Admin-Bedienfeld hinzugefügt wurden, nicht der maximalen Upload-Größe entsprechen.
+1. **ACSD-64523**: Es wurde das Problem behoben, dass beim Importieren (über Admin oder API) neue Produkte ohne Namen erstellt werden konnten, wodurch die Admin-Oberfläche beschädigt wurde und ungültige Produkte entstanden.
+1. **ACSD-64532**: Es wird das Problem behoben, bei dem eine auf *false* festgelegte ENV-Variable als Zeichenfolge *false* anstelle eines booleschen Werts vom Typ false behandelt wird.
+1. **ACSD-64592**: Es wurde ein Problem behoben, durch das der Anforderungs-Link aus der E-Mail für eine Geschenkkarte in nicht standardmäßigen Geschäften den Geschenkkartenanspruch immer auf die Standard-Website umleitete.
+1. **ACSD-65164**: Es wurde ein Problem behoben, bei dem die Fehlermeldung *Einige der ausgewählten Elementoptionen derzeit nicht verfügbar sind*, wenn ein konfigurierbares Produkt mit einer einzelnen benutzerdefinierten Kontrollkästchen-Option neu angeordnet wurde.
+1. **ACSD-64732**: Es wurde das Problem behoben, dass Controller von Drittanbietern nicht korrekt mit Kundensegmenten zwischengespeichert wurden.
 
 Navigieren Sie im Menü links zu einer bestimmten Patch-Seite.
