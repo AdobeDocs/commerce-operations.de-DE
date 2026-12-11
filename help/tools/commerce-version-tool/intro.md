@@ -1,6 +1,6 @@
 ---
 title: '[!DNL Commerce Version Tool]'
-description: Erfahren Sie mehr über die [!DNL Commerce Version Tool] für Adobe Commerce und überprüfen Sie mithilfe von Vendor/bin/patch-status den monatlichen Sicherheits-Patch-Status.
+description: Erfahren Sie mehr über [!DNL Commerce Version Tool] für Adobe Commerce und verwenden Sie den Status „Vendor/bin/patch-status“, um den monatlichen Sicherheits-Patch-Status zu überprüfen.
 TQID: 'https://experienceleague.adobe.com/9lDQtCrcCSIFjt3jUJkqCo-rMlIhhy3tPTtPyT4wt1Q'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -36,17 +36,17 @@ ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool]
 
-Die monatlichen Sicherheits-Patches für Adobe Commerce sind nicht kumulativ und müssen nacheinander angewendet werden. Die [!DNL Commerce Version Tool] ([!DNL CVT]) hilft Händlern bei der Überprüfung der Patch-Abdeckung, indem sie meldet, welche monatlichen Sicherheits-Patches installiert sind, welche Patches fehlen und gegen welche CVEs die Installation geschützt ist.
+Die monatlichen Sicherheits-Patches für Adobe Commerce sind nicht kumulativ und müssen nacheinander angewendet werden. Mit [!DNL Commerce Version Tool] ([!DNL CVT]) können Händler die Patch-Abdeckung überprüfen, indem sie melden, welche monatlichen Sicherheits-Patches installiert sind, welche Patches fehlen und gegen welche CVEs die Installation geschützt ist.
 
 >[!IMPORTANT]
 >
->Das [!DNL CVT]-Tool dient nur zu Informationszwecken. Es werden keine Patches angewendet, Patches zurückgesetzt oder Adobe Commerce-Quelldateien geändert. Er kann Cache-Dateien, temporäre Dry-Run-Dateien und Audit-Protokolleinträge schreiben, um Patch-Statusberichte zu unterstützen.
+>Das Tool [!DNL CVT] dient nur zu Informationszwecken. Es werden keine Patches angewendet, Patches zurückgesetzt oder Adobe Commerce-Quelldateien geändert. Er kann Cache-Dateien, temporäre Dry-Run-Dateien und Audit-Protokolleinträge schreiben, um Patch-Statusberichte zu unterstützen.
 
 ## Tool-Übersicht
 
-Das [!DNL CVT]-Tool ist eine eigenständige ausführbare Datei, die in jedem monatlichen Adobe Commerce-Sicherheits-Patch enthalten ist. Wenn der Patch auf eine Adobe Commerce-Installation angewendet wird, wird das Tool unter `vendor/bin/patch-status` installiert. Es erfordert PHP 8.1 oder höher und das System `patch` binär. Es erfordert keine Composer-Pakete, nicht standardmäßige PHP-Erweiterungen, Adobe Commerce-Bootstrap oder einen separaten Installationsschritt.
+Das Tool [!DNL CVT] ist eine eigenständige ausführbare Datei, die in jedem monatlichen Adobe Commerce-Sicherheits-Patch enthalten ist. Wenn der Patch auf eine Adobe Commerce-Installation angewendet wird, wird das Tool unter `vendor/bin/patch-status` installiert. Dazu ist PHP 8.1 oder höher und die Systembinärdatei `patch` erforderlich. Es erfordert keine Composer-Pakete, nicht standardmäßige PHP-Erweiterungen, Adobe Commerce-Bootstrap oder einen separaten Installationsschritt.
 
-Das [!DNL CVT]-Tool kann Ihnen dabei helfen:
+Das Tool [!DNL CVT] kann Ihnen dabei helfen:
 
 - Erkennen angewendeter Sicherheits-Patches für eine unterstützte Adobe Commerce-Installation.
 - Identifizieren Sie fehlende Patches in einer monatlichen isolierten Sicherheits-Patch-Sequenz.
@@ -56,7 +56,7 @@ Das [!DNL CVT]-Tool kann Ihnen dabei helfen:
 
 ## Verfügbarkeit
 
-Das [!DNL CVT]-Tool unterstützt die Patch-Statusberichterstattung für die folgenden Plattformen und Komponenten, wenn Adobe Patch-Metadaten für die installierte Version in der Patch-Registrierungsdatei bereitstellt.
+Das [!DNL CVT]-Tool unterstützt das Patch-Status-Reporting für die folgenden Plattformen und Komponenten, wenn Adobe Patch-Metadaten für die installierte Version in der Patch-Registrierungsdatei bereitstellt.
 
 | Plattform oder Komponente | Verfügbarkeit |
 | --- | --- |
@@ -71,7 +71,7 @@ Das [!DNL CVT]-Tool unterstützt die Patch-Statusberichterstattung für die folg
 
 ## Häufige Anwendungsfälle
 
-Verwenden Sie das [!DNL CVT] Tool, wenn Sie Folgendes tun müssen:
+Verwenden Sie das Tool [!DNL CVT], wenn Sie Folgendes tun müssen:
 
 - Überprüfen Sie, ob eine Adobe Commerce-Installation erforderliche isolierte Sicherheits-Patches enthält.
 - Überprüfen Sie, ob übersprungene oder unvollständige Patch-Sets die CVE-Abdeckung unvollständig lassen.
@@ -80,11 +80,11 @@ Verwenden Sie das [!DNL CVT] Tool, wenn Sie Folgendes tun müssen:
 
 ## Richtlinien für die Verwendung von Ergebnissen
 
-Die Ausgabe des [!DNL CVT]-Tools als Erkennungsdaten behandeln, die die Patch-Planung und Sicherheitsüberprüfung unterstützen.
+Die Ausgabe des [!DNL CVT]-Tools als Erkennungsdaten behandeln, die die Patch-Planung und die Sicherheitsüberprüfung unterstützen.
 
 Befolgen Sie diese Richtlinien:
 
-- Führen Sie das [!DNL CVT]-Tool für eine stabile und unterstützte Adobe Commerce-Installation aus.
+- Führen Sie das Tool [!DNL CVT] für eine stabile und unterstützte Adobe Commerce-Installation aus.
 - Überprüfen Sie fehlende und unbekannte Patches, bevor Sie Ansprüche auf den Sicherheitsstatus erheben.
 - Bewahren Sie die JSON- oder CSV-Ausgabe für Prüfbarkeit und Automatisierung auf.
 - Scanausgabe als sicherheitsrelevante Betriebsdaten behandeln.
@@ -92,18 +92,18 @@ Befolgen Sie diese Richtlinien:
 
 ## Patch-Erkennung
 
-Das [!DNL CVT]-Tool führt die Erkennung in zwei festen Schritten durch. Beide Schritte werden immer ausgeführt, wenn Sie einen Patch-Statusbericht generieren.
+Das Tool [!DNL CVT] führt die Erkennung in zwei festen Schritten durch. Beide Schritte werden immer ausgeführt, wenn Sie einen Patch-Statusbericht generieren.
 
-- **Composer-Erkennung:** Das Tool liest die `composer.lock`-Datei, um die [!DNL Adobe Commerce] Basisversion und die installierten Komponentenbereiche zu ermitteln. Wenn das Tool eine Basisversion nicht erkennen kann, wird sie mit Code `1` beendet.
+- **Composer-Erkennung:** Das Tool liest die Datei `composer.lock`, um die [!DNL Adobe Commerce] Basisversion und die installierten Komponentenbereiche zu ermitteln. Wenn das Tool eine Basisversion nicht erkennen kann, wird sie mit Code `1` beendet.
 
 - **Dry-Run-Erkennung:** Für jeden anwendbaren Patch verwendet das Tool eine Dry-Run-Prüfung anhand der Patch-Änderungen, um festzustellen, ob der Patch bereits angewendet wurde, nicht angewendet wurde oder ob der Patch-Status unbekannt ist. Das Tool behandelt Patch-Abhängigkeiten während dieser Prüfung, sodass die Ergebnisse die installierte Komponentenversion widerspiegeln.
 
 Der Bericht enthält nur Patches, die für die erkannte Installation und die installierten Komponenten gelten. Wenn das Tool nicht bestätigen kann, ob ein entsprechender Patch vorhanden ist, wird der Patch als unbekannt klassifiziert.
 
-## Mit der Verwendung von [!DNL CVT] beginnen
+## Verwenden von [!DNL CVT] beginnen
 
 Verwenden Sie diese Themen, um Patch-Statusberichte zu generieren, zu beheben und zu verfolgen:
 
-- [Erzeugen eines Patch-Statusberichts](generate-report.md), um das [!DNL CVT] Tool auszuführen, die Befehlsoptionen zu überprüfen und die Berichtsergebnisse zu interpretieren.
-- [[!DNL Commerce Version Tool] Fehlerbehebung](troubleshooting.md) um unerwartete Ergebnisse oder Befehlsfehler zu beheben.
-- [[!DNL Commerce Version Tool] Versionshinweise](release-notes.md) zur Überprüfung von Versionsaktualisierungen.
+- [Erstellen eines Patch-Statusberichts](generate-report.md), um das Tool [!DNL CVT] auszuführen, die Befehlsoptionen zu überprüfen und die Berichtsergebnisse zu interpretieren.
+- [[!DNL Commerce Version Tool] Fehlerbehebung](troubleshooting.md) zum Beheben von unerwarteten Ergebnissen oder Befehlsfehlern.
+- [[!DNL Commerce Version Tool] Versionshinweise](release-notes.md) zur Überprüfung der Versionsaktualisierungen.
