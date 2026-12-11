@@ -52,4 +52,4 @@ Nach der Installation des Tools können Sie nach verfügbaren Patches suchen und
 * Versionshinweise zum Quality Patches Tool {#quality-patches-tool-release-notes}
   * [Quality Patches Tool v1.0.3-1.0.26 - Versionshinweise](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Quality Patches Tool v1.1.0-1.1.x - Versionshinweise](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de)

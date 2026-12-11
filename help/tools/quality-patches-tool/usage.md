@@ -35,12 +35,12 @@ QPT ist für die zielgerichtete Problembehebung vorgesehen, nicht für die laufe
 
 QPT ersetzt keine Adobe Commerce-Upgrades, Sicherheitsaktualisierungsverfahren oder benutzerdefinierte Entwicklung.
 
-Sehen Sie sich das technische Video [an](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html), um zu erfahren, wie Sie das Quality Patches Tool verwenden.
+Sehen Sie sich das technische Video [an](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=de), um zu erfahren, wie Sie das Quality Patches Tool verwenden.
 
 >[!INFO]
 >
 >Anweisungen zum Anwenden von Patches auf Ihre Adobe Commerce-Projekte finden Sie unter [Anwenden einzelner Patches](#apply-individual-patches).
->Siehe [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html), um veröffentlichte Patches und ihre unterstützten Adobe Commerce-Versionen anzuzeigen.
+>Siehe [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de), um veröffentlichte Patches und ihre unterstützten Adobe Commerce-Versionen anzuzeigen.
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Verfügbare Patches werden bestimmt durch:
 
 | Typ | Beschreibung |
 |--- |--- |
-| optional | Alle Patches aus dem Paket [!DNL Quality Patches Tool] und [Handbuch für Commerce in Cloud-Infrastruktur > Patches anwenden](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) sind für Adobe Commerce-Installationen optional. |
+| optional | Alle Patches aus dem Paket [!DNL Quality Patches Tool] und [Handbuch für Commerce in Cloud-Infrastruktur > Patches anwenden](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=de) sind für Adobe Commerce-Installationen optional. |
 | Veraltet | Ein Pflaster, das nicht mehr zur Verwendung empfohlen wird und in der Regel durch ein anderes Pflaster ersetzt wurde. Wenn Sie das Pflaster aufgeklebt haben, empfehlen wir, es rückgängig zu machen. Nachdem der Patch zurückgesetzt wurde, wird er aus der Statustabelle entfernt. |
 
 ### Patch-Status
@@ -112,7 +112,7 @@ Verfügbare Patches werden bestimmt durch:
 
 >[!WARNING]
 >
->Testen Sie Patches in einer Entwicklungs- oder Staging-Umgebung, bevor Sie sie in der Produktion bereitstellen. Erstellen Sie eine Sicherungskopie, bevor Sie Patches anwenden. Siehe [Sichern und Zurücksetzen von Dateisystem, Medien und Datenbank](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Testen Sie Patches in einer Entwicklungs- oder Staging-Umgebung, bevor Sie sie in der Produktion bereitstellen. Erstellen Sie eine Sicherungskopie, bevor Sie Patches anwenden. Siehe [Sichern und Zurücksetzen von Dateisystem, Medien und Datenbank](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=de).
 
 Bevor Sie einen Patch anwenden, überprüfen Sie die Patch-Beschreibung, um festzustellen, ob das Problem Ihre Umgebung betrifft.
 
@@ -142,7 +142,7 @@ Nachdem Sie einen Patch angewendet haben, bereinigen Sie den Cache, bevor Sie di
 
 >[!WARNING]
 >
->Testen Sie die Patch-Wiederherstellung in einer Entwicklungs- oder Staging-Umgebung, bevor Sie sie in der Produktion bereitstellen. Erstellen Sie eine Sicherungskopie, bevor Sie Patches zurücksetzen. Siehe [Sichern und Zurücksetzen von Dateisystem, Medien und Datenbank](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Testen Sie die Patch-Wiederherstellung in einer Entwicklungs- oder Staging-Umgebung, bevor Sie sie in der Produktion bereitstellen. Erstellen Sie eine Sicherungskopie, bevor Sie Patches zurücksetzen. Siehe [Sichern und Zurücksetzen von Dateisystem, Medien und Datenbank](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=de).
 
 Um einen einzelnen Patch wiederherzustellen, führen Sie den folgenden Befehl aus, wobei `ACP2E-XXXX` die in der Statustabelle angegebene Patch-ID ist:
 
