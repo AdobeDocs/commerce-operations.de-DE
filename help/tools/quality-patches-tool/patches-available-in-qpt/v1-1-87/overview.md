@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ab5b4e397517f00795f2b26bbc8b53c7ddf33d7c
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -71,7 +71,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **ACP2E-5252**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts für eine bestimmte Store-Ansicht als Admin-Benutzerin oder -Benutzer mit eingeschränkten Berechtigungen das Produkt deaktiviert werden kann, obwohl sein Status im globalen Umfang konfiguriert ist und nicht geändert wurde.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: Es wurde ein Problem behoben, bei dem das Hinzufügen eines Produkts zum Warenkorb für Kunden, die freigegebene Kataloge verwenden, langsam ist, insbesondere in Geschäften mit großen Produktkatalogen oder vielen freigegebenen Katalogzuweisungen.
 1. **ACP2E-5278**: Es wird das Problem behoben, dass das Exportieren großer Datensätze für [!DNL Advanced Reporting] fehlschlägt.
-1. **ACP2E-5305**: Es wurde das Problem behoben, dass beim Erstellen oder Bearbeiten eines Steuersatzes ein PHP 8.5-Veraltungsfehler auftrat.
+1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Es wurde das Problem behoben, dass beim Erstellen oder Bearbeiten eines Steuersatzes ein PHP 8.5-Veraltungsfehler auftrat.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: Es wird das Problem behoben, dass bei einer partiellen Kundenkonto-Aktualisierung über die API Kundenattribute mit Standardwerten zurückgesetzt werden, auch wenn diese Attribute nicht in der Anfrage enthalten sind.
 1. **ACP2E-5346**: Es wird das Problem behoben, bei dem die `updateCustomerV2` GraphQL-Mutation länger dauert, bis sie auf eine steigende Anzahl gespeicherter Adressen eines Kunden reagiert, selbst wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
 1. **ACP2E-5367**: Behebt das Problem, dass Gastbesucher, die mit einem Kundensegment übereinstimmen, eine unnötige **[!UICONTROL Full Page Cache]**-Fragmentierung verursachen.
