@@ -1,6 +1,6 @@
 ---
 title: Patch-Veröffentlichungszeitplan
-description: Erfahren Sie, wann Adobe die Veröffentlichung monatlicher Sicherheits-Patches, isolierter Sicherheitskorrekturen und anderer Patches für jede unterstützte Adobe Commerce-Release-Reihe plant.
+description: Erfahren Sie, wann Adobe die Veröffentlichung monatlicher Sicherheits-Patches, isolierter wichtiger Sicherheitskorrekturen und anderer Patches für jede unterstützte Adobe Commerce-Release-Reihe plant.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: c5e6aef5f744a04cbdfc0e7373150e1161875c45
+source-git-commit: 9fc4df3f46ed65affd2994085f784a795bd3b35d
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1027'
 ht-degree: 3%
 ---
 
@@ -85,22 +85,22 @@ Einzelheiten finden Sie in den folgenden Kalendern. Versionen im Rahmen der best
 
 +++Kalender 2027 als Tabelle anzeigen
 
-Isolierte kritische Sicherheitskorrekturen können jeden Monat von Januar bis Oktober für Veröffentlichungszeilen im Standard- oder erweiterten Support veröffentlicht werden.
+Es können isolierte kritische Sicherheitskorrekturen veröffentlicht werden, sofern sie für Versionszeilen im Standard- oder erweiterten Support gelten.
 
-| Veröffentlichungsdatum | -Version | Sicherheitspatches | Isolierte Sicherheits-Patches |
-| --- | --- | --- | --- |
-| &#x200B;12. Januar | Keine | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
-| &#x200B;8. Februar | Keine | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
-| &#x200B;9. März | Keine | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
-| &#x200B;13. April | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
-| &#x200B;11. Mai | Keine | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
-| &#x200B;8. Juni | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Keine |
-| &#x200B;13. Juli | Keine | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Keine |
-| &#x200B;10. August | Keine | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Keine |
-| &#x200B;14. September | Keine | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Keine |
-| &#x200B;12. Oktober | Keine | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Keine |
-| &#x200B;9. November | | Keine | Keine |
-| &#x200B;14. Dezember | | Keine | Keine |
+| Veröffentlichungsdatum | -Version | Sicherheitspatches | Isolierte Sicherheits-Patches | Isolierte kritische Sicherheitskorrekturen |
+| --- | --- | --- | --- | --- |
+| &#x200B;12. Januar | Keine | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 | Falls zutreffend |
+| &#x200B;8. Februar | Keine | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 | Falls zutreffend |
+| &#x200B;9. März | Keine | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 | Falls zutreffend |
+| &#x200B;13. April | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 | Falls zutreffend |
+| &#x200B;11. Mai | Keine | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 | Falls zutreffend |
+| &#x200B;8. Juni | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Keine | Falls zutreffend |
+| &#x200B;13. Juli | Keine | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Keine | Falls zutreffend |
+| &#x200B;10. August | Keine | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Keine | Falls zutreffend |
+| &#x200B;14. September | Keine | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Keine | Falls zutreffend |
+| &#x200B;12. Oktober | Keine | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Keine | Falls zutreffend |
+| &#x200B;9. November | Keine | Keine | Keine | Falls zutreffend |
+| &#x200B;14. Dezember | Keine | Keine | Keine | Falls zutreffend |
 
 +++
 
