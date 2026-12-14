@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '755'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -74,7 +74,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: Es wird das Problem behoben, bei dem die GraphQL-Mutation updateCustomerV2 länger dauert, bis sie auf eine wachsende Anzahl gespeicherter Adressen eines Kunden reagiert, auch wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Es wurde das Problem behoben, dass beim Erstellen oder Bearbeiten eines Steuersatzes ein PHP 8.5-Veraltungsfehler auftrat.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: Es wird das Problem behoben, dass bei einer partiellen Kundenkonto-Aktualisierung über die API Kundenattribute mit Standardwerten zurückgesetzt werden, auch wenn diese Attribute nicht in der Anfrage enthalten sind.
-1. **ACP2E-5367**: Behebt das Problem, dass Gastbesucher, die mit einem Kundensegment übereinstimmen, eine unnötige **[!UICONTROL Full Page Cache]**-Fragmentierung verursachen.
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: Es wurde ein Problem behoben, bei dem Gastbesucher, die mit einem Kundensegment übereinstimmten, eine unnötige Fragmentierung des vollständigen Seiten-Caches verursachten.
 1. **ACP2E-5375**: Es wird das Problem behoben, dass gleichzeitige Aktualisierungen von Abonnements für dieselbe Datenbanktabelle mit einem Datenbank-Deadlock fehlschlagen können oder dass ein *Trigger bereits vorhanden ist*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: Es wurde ein Problem behoben, bei dem die Vorschau einer E-Mail-Vorlage mit Variablen einen Fehler generiert.
 1. **ACP2E-5390**: Behebt Probleme mit der Kategorie-URL-Verwaltung, einschließlich veralteter Store-View-URL-Pfade nach URL-Schlüsseländerungen, falscher URL-Pfadaktualisierungen beim Zurücksetzen von URL-Schlüsseln auf **[!UICONTROL Use Default Value]**, Fehlern beim Verschieben von Kategorien in Stores mit einer großen Anzahl von URL-Umschreibungen und fehlenden URL-Pfadneuberechnungen für verschobene Kategorien und deren Unterkategorien.
