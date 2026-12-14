@@ -27,7 +27,7 @@ In diesem Zeitplan sind Termine für die Ankündigung der Veröffentlichung von 
 
 >[!NOTE]
 >
->Weitere Informationen zu neuen Funktionen, zur Cloud-Infrastruktur und zu Erweiterbarkeitsversionen finden Sie in der [Versionsdokumentation zu Adobe Commerce Services](https://experienceleague.adobe.com/en/docs/commerce/user-guides/release-information/release-notes-all).
+>Weitere Informationen zu neuen Funktionen, zur Cloud-Infrastruktur und zu Erweiterbarkeitsversionen finden Sie in der [Versionsdokumentation zu Adobe Commerce Services](https://experienceleague.adobe.com/de/docs/commerce/user-guides/release-information/release-notes-all).
 
 Zusätzlich zu den auf dieser Seite aufgelisteten geplanten Qualitäts-, Sicherheits- und Beta-Patches bietet Adobe über das [Qualitäts-Patches-Tool](../tools/quality-patches-tool/usage.md) Zugriff auf [einzelne Patches](versioning-policy.md#individual-patch). Mit dem Tool können Sie allgemeine Informationen über alle einzelnen Patches, die für die installierte Version von Adobe Commerce verfügbar sind, anwenden, zurücksetzen und anzeigen.
 
