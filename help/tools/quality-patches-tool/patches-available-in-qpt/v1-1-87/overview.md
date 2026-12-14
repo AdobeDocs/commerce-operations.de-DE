@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -76,7 +76,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **ACP2E-5346**: Es wird das Problem behoben, bei dem die `updateCustomerV2` GraphQL-Mutation länger dauert, bis sie auf eine steigende Anzahl gespeicherter Adressen eines Kunden reagiert, selbst wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
 1. **ACP2E-5367**: Behebt das Problem, dass Gastbesucher, die mit einem Kundensegment übereinstimmen, eine unnötige **[!UICONTROL Full Page Cache]**-Fragmentierung verursachen.
 1. **ACP2E-5375**: Es wird das Problem behoben, dass gleichzeitige Aktualisierungen von Abonnements für dieselbe Datenbanktabelle mit einem Datenbank-Deadlock fehlschlagen können oder dass ein *Trigger bereits vorhanden ist*.
-1. **ACP2E-5379**: Es wurde ein Problem behoben, bei dem die Vorschau einer E-Mail-Vorlage mit Variablen einen Fehler generiert.
+1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: Es wurde ein Problem behoben, bei dem die Vorschau einer E-Mail-Vorlage mit Variablen einen Fehler generiert.
 1. **ACP2E-5390**: Behebt Probleme mit der Kategorie-URL-Verwaltung, einschließlich veralteter Store-View-URL-Pfade nach URL-Schlüsseländerungen, falscher URL-Pfadaktualisierungen beim Zurücksetzen von URL-Schlüsseln auf **[!UICONTROL Use Default Value]**, Fehlern beim Verschieben von Kategorien in Stores mit einer großen Anzahl von URL-Umschreibungen und fehlenden URL-Pfadneuberechnungen für verschobene Kategorien und deren Unterkategorien.
 1. **ACP2E-5326**: Es wird ein Problem behoben, bei dem durch Zurücksetzen des URL-Schlüssels einer übergeordneten Kategorie auf den Standardwert für eine Store-Ansicht Unterkategorie-URL-Pfade überschrieben werden, selbst wenn sie mit den Werten übereinstimmen, die für alle Store-Ansichten verwendet werden, es sei denn, eine Unterkategorie verfügt über eine eigene URL-Schlüssel-Überschreibung.
 1. **ACP2E-5411**: Es wird das Problem behoben, dass die aktiven Zugriffstoken eines Unternehmensbenutzers unerwartet widerrufen werden, wenn er seine Kontoinformationen speichert.
@@ -85,7 +85,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **ACP2E-5477**: Es wird das Problem behoben, dass die Aktualisierung eines freigegebenen Katalogs zu einem Sperrwartetimeout führen kann, während Kategorieberechtigungen gleichzeitig verarbeitet werden.
 1. **ACP2E-5496**: Es wurde ein Problem behoben, bei dem beim Checkout die ursprüngliche Versandrate anstelle des ausgehandelten Versandbetrags von 0,00 $ in der Bestellzusammenfassung für ein verhandelbares Angebot angezeigt wurde.
 1. **ACP2E-5498**: Es wurde ein Problem behoben, bei dem GraphQL-Anfragen zum Festlegen von Rechnungs- oder Versandadressen für einen Warenkorb abgelehnt wurden, wenn die Telefonnummer weggelassen wurde, selbst wenn **[!UICONTROL Show Telephone]** auf `Optional` gesetzt war.
-1. **ACP2E-5510**: Es wird das Problem behoben, dass beim Wechsel eines Indexers von **[!UICONTROL Update on Save]** zu **[!UICONTROL Update by Schedule]** der Fehler auftritt, dass eine erforderliche Änderungsprotokolltabelle fehlt.
+1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: Es wird das Problem behoben, dass beim Wechsel eines Indexers von **[!UICONTROL Update on Save]** zu **[!UICONTROL Update by Schedule]** der Fehler auftritt, dass eine erforderliche Änderungsprotokolltabelle fehlt.
 1. **ACP2E-5522**: Es wird das Problem behoben, dass die `updateCustomerV2`-GraphQL-Mutation keine benutzerdefinierten Kundenattributwerte für Kunden auf nicht standardmäßigen Websites speichert, wenn die Kopfzeile `X-Adobe-Company` in der Anfrage enthalten ist.
 1. **ACP2E-5532**: Behebt das Problem, dass GraphQL-Warenkorbvorgänge in Geschäften, die viele Kundensegmente und Warenkorbpreisregelrabatte basierend auf Kundensegmenten haben, langsam reagieren und nicht aktualisiert werden, wenn qualifizierte Produkte zum Warenkorb hinzugefügt oder daraus entfernt werden.
 1. **ACP2E-3493**: Behebt das Problem, dass abgelaufene persistente Anführungszeichen nicht gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
