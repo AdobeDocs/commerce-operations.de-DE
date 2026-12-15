@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -71,17 +71,17 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **ACP2E-5252**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts für eine bestimmte Store-Ansicht als Admin-Benutzerin oder -Benutzer mit eingeschränkten Berechtigungen das Produkt deaktiviert werden kann, obwohl sein Status im globalen Umfang konfiguriert ist und nicht geändert wurde.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: Es wurde ein Problem behoben, bei dem das Hinzufügen eines Produkts zum Warenkorb für Kunden, die freigegebene Kataloge verwenden, langsam ist, insbesondere in Geschäften mit großen Produktkatalogen oder vielen freigegebenen Katalogzuweisungen.
 1. **ACP2E-5278**: Es wird das Problem behoben, dass das Exportieren großer Datensätze für [!DNL Advanced Reporting] fehlschlägt.
+1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: Es wird das Problem behoben, bei dem die GraphQL-Mutation updateCustomerV2 länger dauert, bis sie auf eine wachsende Anzahl gespeicherter Adressen eines Kunden reagiert, auch wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Es wurde das Problem behoben, dass beim Erstellen oder Bearbeiten eines Steuersatzes ein PHP 8.5-Veraltungsfehler auftrat.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: Es wird das Problem behoben, dass bei einer partiellen Kundenkonto-Aktualisierung über die API Kundenattribute mit Standardwerten zurückgesetzt werden, auch wenn diese Attribute nicht in der Anfrage enthalten sind.
-1. **ACP2E-5346**: Es wird das Problem behoben, bei dem die `updateCustomerV2` GraphQL-Mutation länger dauert, bis sie auf eine steigende Anzahl gespeicherter Adressen eines Kunden reagiert, selbst wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
-1. **ACP2E-5367**: Behebt das Problem, dass Gastbesucher, die mit einem Kundensegment übereinstimmen, eine unnötige **[!UICONTROL Full Page Cache]**-Fragmentierung verursachen.
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: Es wurde ein Problem behoben, bei dem Gastbesucher, die mit einem Kundensegment übereinstimmten, eine unnötige Fragmentierung des vollständigen Seiten-Caches verursachten.
 1. **ACP2E-5375**: Es wird das Problem behoben, dass gleichzeitige Aktualisierungen von Abonnements für dieselbe Datenbanktabelle mit einem Datenbank-Deadlock fehlschlagen können oder dass ein *Trigger bereits vorhanden ist*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: Es wurde ein Problem behoben, bei dem die Vorschau einer E-Mail-Vorlage mit Variablen einen Fehler generiert.
 1. **ACP2E-5390**: Behebt Probleme mit der Kategorie-URL-Verwaltung, einschließlich veralteter Store-View-URL-Pfade nach URL-Schlüsseländerungen, falscher URL-Pfadaktualisierungen beim Zurücksetzen von URL-Schlüsseln auf **[!UICONTROL Use Default Value]**, Fehlern beim Verschieben von Kategorien in Stores mit einer großen Anzahl von URL-Umschreibungen und fehlenden URL-Pfadneuberechnungen für verschobene Kategorien und deren Unterkategorien.
 1. **ACP2E-5326**: Es wird ein Problem behoben, bei dem durch Zurücksetzen des URL-Schlüssels einer übergeordneten Kategorie auf den Standardwert für eine Store-Ansicht Unterkategorie-URL-Pfade überschrieben werden, selbst wenn sie mit den Werten übereinstimmen, die für alle Store-Ansichten verwendet werden, es sei denn, eine Unterkategorie verfügt über eine eigene URL-Schlüssel-Überschreibung.
 1. **ACP2E-5411**: Es wird das Problem behoben, dass die aktiven Zugriffstoken eines Unternehmensbenutzers unerwartet widerrufen werden, wenn er seine Kontoinformationen speichert.
 1. **ACP2E-5441**: Es wurde das Problem behoben, dass GraphQL-Produktpreise ohne Steuer zurückgegeben wurden, wenn **[!UICONTROL Display Product Prices in Catalog]** und **[!UICONTROL Display Shipping Amount]** beide auf `Including Tax` gesetzt waren.
-1. **ACP2E-5457**: Es wurde das Problem behoben, dass Kundinnen und Kunden das Auschecken für Produkte nicht abschließen können, wenn **[!UICONTROL Manage Stock]** während der gleichzeitigen Auftragsverarbeitung deaktiviert ist.
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: Es wurde das Problem behoben, dass Kundinnen und Kunden das Auschecken für Produkte nicht abschließen können, wenn **[!UICONTROL Manage Stock]** während der gleichzeitigen Auftragsverarbeitung deaktiviert ist.
 1. **ACP2E-5477**: Es wird das Problem behoben, dass die Aktualisierung eines freigegebenen Katalogs zu einem Sperrwartetimeout führen kann, während Kategorieberechtigungen gleichzeitig verarbeitet werden.
 1. **ACP2E-5496**: Es wurde ein Problem behoben, bei dem beim Checkout die ursprüngliche Versandrate anstelle des ausgehandelten Versandbetrags von 0,00 $ in der Bestellzusammenfassung für ein verhandelbares Angebot angezeigt wurde.
 1. **ACP2E-5498**: Es wurde ein Problem behoben, bei dem GraphQL-Anfragen zum Festlegen von Rechnungs- oder Versandadressen für einen Warenkorb abgelehnt wurden, wenn die Telefonnummer weggelassen wurde, selbst wenn **[!UICONTROL Show Telephone]** auf `Optional` gesetzt war.

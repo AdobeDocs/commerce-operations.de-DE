@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11840'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,9 @@ ht-degree: 0%
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367: Vollständige Seiten-Cache-Fragmentierung für Gastbesucher, die einem Kundensegment entsprechen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
+      - [ACP2E-5346: Die Reaktionszeit der UpdateCustomerV2-Mutation steigt mit der Anzahl der Kundenadressen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457: Checkout schlägt fehl, wobei Stock verwalten während der gleichzeitigen Auftragsverarbeitung deaktiviert ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
       - [ACP2E-5379: Fehler bei der Vorschau einer E-Mail-Vorlage mit Variablen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
       - [ACP2E-5510: Indexer kann nicht auf Update by Schedule umgestellt werden, da der Fehler „Änderungsprotokolltabelle fehlt“](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305: PHP 8.5-Verwertungsfehler beim Erstellen oder Bearbeiten eines Steuersatzes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
