@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: 3fde5388343e3a693a6ec807b11f7522e04ebd33
 workflow-type: tm+mt
-source-wordcount: '11876'
+source-wordcount: '11971'
 ht-degree: 0%
 ---
 
@@ -53,7 +53,7 @@ ht-degree: 0%
   - [Verwaltete Warnhinweise für Adobe Commerce: Warnhinweis für CPU](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce-cpu-warning-alert.md)
 - Quality Patches Tool {#quality-patches-tool}
   - [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
-  - [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de){target="_blank"}
+  - [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
   - [Nutzung](quality-patches-tool/usage.md)
   - Versionshinweise zum Quality Patches Tool {#quality-patches-tool-release-notes}
     - [Quality Patches Tool v1.1.0-1.1.x - Versionshinweise](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
@@ -903,8 +903,8 @@ ht-degree: 0%
       - [ACSD-67603: Sitemap-Generierung lange Verarbeitungszeiten für Produkte mit aktivierter Bildeinbindung](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67603.md)
       - [ACSD-67093: Beim Abrufen von Bestellungen über GraphQL mithilfe des Datumsbereichsfilters werden falsche Ergebnisse zurückgegeben](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67093.md)
       - [ACSD-67652: Bundle-Produktstatus, der in GraphQL-Aufrufen mit untergeordneten und übergeordneten Produkten als nicht vorrätig zurückgegeben wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67652.md)
-      - [ACSD-60624: Das Hochladen eines Bildes schlägt aufgrund leerer Inhalte in den Abschnitten „Bild“, „Banner“ und „Schieberegler“ in [!DNL Page Builder] fehl](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)
-      - [ACSD-67904: Bestellungen können nicht aufgegeben werden, wenn der Stadtname Ziffern (0-9), kaufmännisches Und-Zeichen (&amp;), Punkte (.) oder Klammern () enthält](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)
+      - [ACSD-60624: Das Hochladen eines Bildes schlägt aufgrund leerer Inhalte in den Abschnitten „Bild“, „Banner“ und „Schieberegler“ in [!DNL Page Builder]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md) fehl
+      - [ACSD-67904: Bestellungen können nicht aufgegeben werden, wenn der Stadtname Ziffern (0-9), kaufmännisches Und-Zeichen (&amp;), Punkte (.) oder Klammern ()](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md) enthält
       - [ACSD-67459: Produkte mit Beschreibungen, die länger als 65.536 Zeichen sind, können nicht importiert werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67459.md)
     - v1.1.72 {#v1-1-72}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.72](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-72/overview.md)
@@ -1143,6 +1143,12 @@ ht-degree: 0%
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5441: GraphQL-Produktpreise werden steuerfrei zurückgegeben, wenn Katalog- und Versandpreise angezeigt werden, einschließlich MwSt.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532: Langsame GraphQL-Warenkorboperationen mit vielen Kundensegmenten und segmentbasierten Warenkorbpreisregeln](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477: Sperren der Wartezeit beim Aktualisieren eines freigegebenen Katalogs, während Kategorieberechtigungen gleichzeitig verarbeitet werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547: Katalogpreisregel reduziert Produktpreis auf null, wenn das Attribut für die Store-Ansicht leer ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167: Vollständige Neuindizierung des Indexers für Kundenraster bei Bereitstellung, wenn die Trigger unverändert sind](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054: Produkte, die nicht der aktuellen Website zugeordnet sind, können in den Warenkorb gelegt und gekauft werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367: Vollständige Seiten-Cache-Fragmentierung für Gastbesucher, die einem Kundensegment entsprechen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346: Die Reaktionszeit der UpdateCustomerV2-Mutation steigt mit der Anzahl der Kundenadressen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457: Checkout schlägt fehl, wobei Stock verwalten während der gleichzeitigen Auftragsverarbeitung deaktiviert ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
@@ -1170,7 +1176,7 @@ ht-degree: 0%
   - [Die Registerkarte „Warnhinweise“](observation-for-adobe-commerce/alerts-tab.md)
   - [Die Registerkarte WAF](observation-for-adobe-commerce/waf-tab.md)
   - [Die Registerkarte CDN](observation-for-adobe-commerce/cdn-tab.md)
-  - [Die Registerkarte  [!DNL RabbitMQ] &#x200B;](observation-for-adobe-commerce/rabbitmq-tab.md)
+  - [Die Registerkarte  [!DNL RabbitMQ] ](observation-for-adobe-commerce/rabbitmq-tab.md)
   - [Registerkarte „Cron“](observation-for-adobe-commerce/cron-tab.md)
   - [Registerkarte Indizierung](observation-for-adobe-commerce/indexing-tab.md)
   - [Die Registerkarte Schnellansicht](observation-for-adobe-commerce/oac-quickview-tab.md)
@@ -1198,6 +1204,6 @@ ht-degree: 0%
     - [Daten, die eine manuelle Migration erfordern](data-migration-tool/migrate-data/manual.md)
     - [Schritte nach der Datenmigration](data-migration-tool/migrate-data/post-migration.md)
   - Ressourcen {#resources}
-    - [Fehlerbehebung](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
+    - [Fehlerbehebung](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
     - [Changelog](https://github.com/magento/data-migration-tool/blob/2.4/CHANGELOG.md)
-- [Zurück zu den Betriebshandbüchern](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=de)
+- [Zurück zu den Betriebshandbüchern](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
