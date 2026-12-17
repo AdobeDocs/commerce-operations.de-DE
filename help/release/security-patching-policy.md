@@ -33,9 +33,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 714d4402be559dc59bb40662f1c014c6be2dea71
 workflow-type: tm+mt
-source-wordcount: '1173'
+source-wordcount: '1151'
 ht-degree: 0%
 ---
 # Sicherheits-Patching-Richtlinie
@@ -57,7 +57,7 @@ Adobe Commerce 2.4.6 erhält während der Übergangszeit für reine Sicherheit w
 
 ## Isolierte kritische Sicherheitskorrekturen
 
-Ab Januar 2027 veröffentlicht Adobe monatlich [isolierte kritische Sicherheitskorrekturen](versioning-policy.md#isolated-critical-security-fix) für die Veröffentlichungszeilen in der standardmäßigen oder erweiterten Unterstützung, wenn eine Schwachstelle einen CVSS-Wert von 9,0 oder höher hat. Die Anwendung ist optional, und die entsprechende Version `-pN` enthält jede Fehlerbehebung. Sie ersetzen nicht das Upgrade auf die neueste Version `-pN`. Während der Übergangszeit, in der nur die Sicherheit wichtig ist, erhalten Adobe Commerce 2.4.4 und 2.4.5 stattdessen isolierte Sicherheits-Patches, während 2.4.6 nur die Sicherheit betreffende `-pN` Versionen erhält.
+Ab Januar 2027 veröffentlicht Adobe monatlich [isolierte kritische Sicherheitskorrekturen](versioning-policy.md#isolated-critical-security-fix) für die Veröffentlichungszeilen in der standardmäßigen oder erweiterten Unterstützung, wenn eine kritische Schwachstelle einen hohen CVSS-Wert aufweist. Die Anwendung ist optional, und die entsprechende Version `-pN` enthält jede Fehlerbehebung. Sie ersetzen nicht das Upgrade auf die neueste Version `-pN`. Während der Übergangszeit, in der nur die Sicherheit wichtig ist, erhalten Adobe Commerce 2.4.4 und 2.4.5 stattdessen isolierte Sicherheits-Patches.
 
 ## Isolierte Sicherheits-Patches während der Übergangszeit, die nur für die Sicherheit gilt
 
@@ -99,7 +99,7 @@ Die folgenden Anweisungen für Sicherheits-Patches gelten nur für Adobe Commerc
 1. **Berechtigung bestätigen.** Vergewissern Sie sich, dass sich Ihre Release-Zeile innerhalb der Übergangszeit befindet, die nur für die Sicherheit gilt.
 1. **Überprüfen Sie das Sicherheitsbulletin und die Installationsanweisungen.** Identifizieren Sie betroffene Sicherheitslücken, Komponenten und alle Patch-Voraussetzungen.
 1. **Baseline-Version bestätigen.** Isolierte Sicherheits-Patches werden ausschließlich anhand der neuesten Sicherheits-Patch-Version - der neuesten `-p`-Version - für die entsprechende Release-Zeile getestet. Führen Sie ein Upgrade auf diese Baseline durch, bevor Sie isolierte Patches anwenden.
-1. **Überprüfen Sie die installierten Fehlerbehebungen.** Mit dem [Commerce-Versionstool](../tools/commerce-version-tool/intro.md) können Sie installierte und fehlende Patches identifizieren. Cloud-Kunden sollten auch ihre installierten [Cloud-Patches für die Commerce-Version](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest) überprüfen, bevor sie manuell eine Fehlerbehebung anwenden, die möglicherweise bereits enthalten ist.
+1. **Überprüfen Sie die installierten Fehlerbehebungen.** Mit dem [Commerce-Versionstool](../tools/commerce-version-tool/intro.md) können Sie installierte und fehlende Patches identifizieren. Cloud-Kunden sollten auch ihre installierten [Cloud-Patches für die Commerce-Version](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest) überprüfen, bevor sie manuell eine Fehlerbehebung anwenden, die möglicherweise bereits enthalten ist.
 1. **Alle zutreffenden fehlenden Patches nacheinander anwenden.** Folgen Sie den Installationsanweisungen und verwenden Sie die Dateien, die den installierten Komponentenversionen entsprechen. Das Anwenden nur des neuesten isolierten Patches umfasst keine früheren Fehlerbehebungen.
 1. **Validieren und Bereitstellen.** Testen Sie im Staging, stellen Sie sie über Ihren normalen Änderungsprozess bereit und überprüfen Sie den resultierenden Patch-Status.
 
@@ -113,7 +113,7 @@ Anzahl Ab Januar 2027 erhalten Release-Versionen mit Standard- oder erweiterter 
 
 ### Wie unterscheiden sich isolierte kritische Sicherheitskorrekturen von isolierten Sicherheits-Patches?
 
-Ab Januar 2027 bieten isolierte kritische Sicherheitskorrekturen optionale, einmalige Aktualisierungskorrekturen für Versionszeilen in der Standard- oder erweiterten Unterstützung. Die entsprechende Version `-pN` enthält diese. Sie werden nur für Schwachstellen mit einem CVSS-Wert von 9.0 oder höher veröffentlicht. Gemäß dieser Richtlinie sind isolierte Sicherheits-Patches nur für Adobe Commerce 2.4.4 und 2.4.5 während der Übergangszeiträume verfügbar, die nur für die Sicherheit gelten. Diese beiden Release-Zeilen erhalten keine neuen `-pN` Releases. Adobe Commerce 2.4.6 erhält stattdessen nur sicherheitsrelevante `-pN` Versionen während des Übergangszeitraums.
+Ab Januar 2027 bieten isolierte kritische Sicherheitskorrekturen optionale, einmalige Aktualisierungskorrekturen für Versionszeilen in der Standard- oder erweiterten Unterstützung. Die entsprechende Version `-pN` enthält diese. Sie werden nur für kritische Schwachstellen mit einem hohen CVSS-Wert veröffentlicht. Gemäß dieser Richtlinie sind isolierte Sicherheits-Patches nur für Adobe Commerce 2.4.4 und 2.4.5 während der Übergangszeiträume verfügbar, die nur für die Sicherheit gelten. Diese beiden Release-Zeilen erhalten keine neuen `-pN` Releases.
 
 ### Erhalten alle älteren Versionen isolierte Sicherheits-Patches?
 
