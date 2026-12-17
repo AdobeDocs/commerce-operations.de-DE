@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
+source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -88,7 +88,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: Es wird das Problem behoben, dass beim Wechsel eines Indexers von **[!UICONTROL Update on Save]** zu **[!UICONTROL Update by Schedule]** der Fehler auftritt, dass eine erforderliche Änderungsprotokolltabelle fehlt.
 1. **ACP2E-5522**: Es wird das Problem behoben, dass die `updateCustomerV2`-GraphQL-Mutation keine benutzerdefinierten Kundenattributwerte für Kunden auf nicht standardmäßigen Websites speichert, wenn die Kopfzeile `X-Adobe-Company` in der Anfrage enthalten ist.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: Behebt das Problem, dass GraphQL-Warenkorbvorgänge in Geschäften, die viele Kundensegmente und Warenkorbpreisregelrabatte basierend auf Kundensegmenten haben, langsam reagieren und nicht aktualisiert werden, wenn qualifizierte Produkte zum Warenkorb hinzugefügt oder daraus entfernt werden.
-1. **ACP2E-3493**: Behebt das Problem, dass abgelaufene persistente Anführungszeichen nicht gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
+1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: Behebt das Problem, dass abgelaufene persistente Anführungszeichen nicht gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: Es wird das Problem behoben, dass eine Katalogpreisregel den Preis eines Produkts auf null reduziert, wenn ein Produktattribut für eine Store-Ansicht explizit leer ist.
 1. **ACP2E-5550**: Es wird das Problem behoben, dass konfigurierbare Produktvarianten nicht alle übereinstimmenden Katalogpreisregel-Rabatte erhalten, wenn die Regeln gleiche Prioritäten haben.
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**: Behebt das Problem, dass einige Inventarreservierungen nicht gelöscht werden, wenn bei der Auftragserteilung ein Fehler auftritt.
