@@ -48,7 +48,7 @@ Das folgende Diagramm zeigt die möglichen Workflows beim Ausführen von [!DNL U
 
 In diesem Video erfahren Sie mehr über die [!DNL Upgrade Compatibility Tool]:
 
->[!VIDEO](https://video.tv.adobe.com/v/341245?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3409509?captions=ger&quality=12)
 
 ## Hilfe bei der Verbesserung von [!DNL Upgrade Compatibility Tool]
 
