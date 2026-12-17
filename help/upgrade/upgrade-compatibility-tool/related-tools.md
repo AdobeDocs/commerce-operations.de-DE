@@ -24,7 +24,7 @@ ht-degree: 0%
 
 Es gibt Tools im Zusammenhang mit [!DNL Upgrade Compatibility Tool], die für ähnliche Ergebnisse verwendet werden können oder eine Ausführung von [!DNL Upgrade Compatibility Tool] Trigger verursachen können.
 
-- **[!DNL Security scanner]**: Bietet Adobe Commerce-Kunden Echtzeiteinblicke in den Sicherheitsstatus ihres Stores, indem sie proaktiv Malware erkennen und sie benachrichtigen, wenn ihr Store gefährdet ist. Weitere Informationen finden Sie im [[!DNL Security scan] Benutzerhandbuch](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/security-scan).
+- **[!DNL Security scanner]**: Bietet Adobe Commerce-Kunden Echtzeiteinblicke in den Sicherheitsstatus ihres Stores, indem sie proaktiv Malware erkennen und sie benachrichtigen, wenn ihr Store gefährdet ist. Weitere Informationen finden Sie im [[!DNL Security scan] Benutzerhandbuch](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/security/security-scan).
 
 - **[!DNL Site-Wide Analysis Tool]**: Ein proaktives Self-Service-Tool und ein zentrales Repository, das detaillierte Systemeinblicke und Empfehlungen enthält, um die Sicherheit und Bedienbarkeit Ihrer Adobe Commerce-Installation sicherzustellen. Sie bietet rund um die Uhr Echtzeit-Leistungsüberwachung, Berichte und Beratung, um potenzielle Probleme zu identifizieren und bessere Einblicke in den Zustand, die Sicherheit und die Anwendungskonfigurationen der Site zu bieten. Weitere Informationen finden Sie im [[!DNL Site-Wide Analysis Tool] Handbuch](../../tools/site-wide-analysis-tool/intro.md).
 
@@ -34,6 +34,6 @@ Es gibt Tools im Zusammenhang mit [!DNL Upgrade Compatibility Tool], die für ä
   >
   >[!DNL AmpersandHQ] ist kein offizielles Adobe-Tool.
 
-- **[!DNL Quality Patches Tool]**: Ein Befehlszeilen-Tool, das geprüfte Patches für Adobe Commerce bereitstellt. Weitere Informationen finden Sie im [[!DNL Quality patches tool] Benutzerhandbuch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}.
+- **[!DNL Quality Patches Tool]**: Ein Befehlszeilen-Tool, das geprüfte Patches für Adobe Commerce bereitstellt. Weitere Informationen finden Sie im [[!DNL Quality patches tool] Benutzerhandbuch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de){target="_blank"}.
 
 - **Commerce-Upgrade-Toolkit**: Ein von KI gesteuerter Workflow für das Upgrade von Adobe Commerce auf Cloud-Infrastrukturen (PaaS). Sie verwendet [!DNL Upgrade Compatibility Tool] (UCT)-Ergebnisse, um die Bewertung, Planung und von Entwicklern genehmigte Änderungen von Upgrades zu unterstützen, und ist derzeit in der Beta-Version verfügbar. Weitere Informationen finden Sie in der Übersicht über das [Commerce Upgrade Toolkit](../commerce-upgrade-toolkit/overview.md).

@@ -97,4 +97,4 @@ Wenn die Live-Erkennung noch nicht genehmigt oder verfügbar ist, kann `/upgrade
 - [Einrichtungshandbuch für das Toolkit](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [Melden eines Toolkit-Problems](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-Geben Sie keinen Kundencode, Anmeldeinformationen, persönliche Daten oder vertrauliches Material in öffentlichen Ausgaben an. Melden Sie vermutete Sicherheitslücken über den Sicherheitsberichtskanal von [Adobe](https://helpx.adobe.com/security/alertus.html).
+Geben Sie keinen Kundencode, Anmeldeinformationen, persönliche Daten oder vertrauliches Material in öffentlichen Ausgaben an. Melden Sie vermutete Sicherheitslücken über den Sicherheitsberichtskanal von [Adobe](https://helpx.adobe.com/de/security/alertus.html).

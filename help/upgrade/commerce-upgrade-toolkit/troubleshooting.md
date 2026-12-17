@@ -109,4 +109,4 @@ Befolgen Sie bei beibehaltenen Installationen und unterbrochenen Legacy-Bereinig
 
 Melden Sie reproduzierbare, nicht vertrauliche Toolkit-Probleme im [Toolkit-Repository](https://github.com/adobe/commerce-upgrade-toolkit/issues). Fügen Sie die Toolkit-Version, den Codierer, das Betriebssystem in die Entwicklungs-Shell, Laufzeitversionen und eine bereinigte Beschreibung des fehlgeschlagenen Schritts ein.
 
-Fügen Sie keine Kundenquelle, Rohdaten, Geheimnisse oder vertrauliche Konfiguration hinzu. Verwenden Sie den Sicherheitsberichterstellungskanal von [Adobe](https://helpx.adobe.com/security/alertus.html) für vermutete Sicherheitslücken.
+Fügen Sie keine Kundenquelle, Rohdaten, Geheimnisse oder vertrauliche Konfiguration hinzu. Verwenden Sie den Sicherheitsberichterstellungskanal von [Adobe](https://helpx.adobe.com/de/security/alertus.html) für vermutete Sicherheitslücken.
