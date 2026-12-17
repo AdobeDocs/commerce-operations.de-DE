@@ -1,5 +1,5 @@
 ---
-source-git-commit: e99aca6f4639719e182f85b24f305cc63441712d
+source-git-commit: 40dfd15c15b495774d2ceceb396cabac9f6709da
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -36,7 +36,7 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>Adobe Commerce Admin-Benutzeroberfläche SDK</td>
-          <td>5.2.0</td>
+          <td>5.2.1</td>
           <td>2.0+</td>
           <td>1.3+</td>
           <td>1.3+</td>
