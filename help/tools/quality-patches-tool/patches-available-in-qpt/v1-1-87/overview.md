@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
+source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '757'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -68,7 +68,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 
 1. **AC-17867**: Es wurde das Problem behoben, dass veraltete [!DNL Redis]-, [!DNL Valkey]-, Datei- und L1/L2-Cache-Konfigurationen nach dem Upgrade auf Adobe Commerce 2.4.9 nicht mehr funktionieren.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: Es wird das Problem behoben, dass der [!DNL Customer Grid]-Indexer während der Bereitstellung ungültig gemacht wird, selbst wenn seine Konfiguration nicht geändert wurde, was eine unnötige vollständige Neuindizierung auslöst.
-1. **ACP2E-5252**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts für eine bestimmte Store-Ansicht als Admin-Benutzerin oder -Benutzer mit eingeschränkten Berechtigungen das Produkt deaktiviert werden kann, obwohl sein Status im globalen Umfang konfiguriert ist und nicht geändert wurde.
+1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts für eine bestimmte Store-Ansicht als Admin-Benutzerin oder -Benutzer mit eingeschränkten Berechtigungen das Produkt deaktiviert werden kann, obwohl sein Status im Bereich **[!UICONTROL Global]** konfiguriert ist und nicht geändert wurde.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: Es wurde ein Problem behoben, bei dem das Hinzufügen eines Produkts zum Warenkorb für Kunden, die freigegebene Kataloge verwenden, langsam ist, insbesondere in Geschäften mit großen Produktkatalogen oder vielen freigegebenen Katalogzuweisungen.
 1. **ACP2E-5278**: Es wird das Problem behoben, dass das Exportieren großer Datensätze für [!DNL Advanced Reporting] fehlschlägt.
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**: Es wird das Problem behoben, dass gleichzeitige Aktualisierungen von Abonnements für dieselbe Datenbanktabelle mit einem Datenbank-Deadlock oder dem Fehler &quot;Trigger existiert bereits“ fehlschlagen können.
@@ -81,7 +81,6 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **ACP2E-5326**: Es wird ein Problem behoben, bei dem durch Zurücksetzen des URL-Schlüssels einer übergeordneten Kategorie auf den Standardwert für eine Store-Ansicht Unterkategorie-URL-Pfade überschrieben werden, selbst wenn sie mit den Werten übereinstimmen, die für alle Store-Ansichten verwendet werden, es sei denn, eine Unterkategorie verfügt über eine eigene URL-Schlüssel-Überschreibung.
 1. **ACP2E-5411**: Es wird das Problem behoben, dass die aktiven Zugriffstoken eines Unternehmensbenutzers unerwartet widerrufen werden, wenn er seine Kontoinformationen speichert.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: Es wurde das Problem behoben, dass GraphQL-Produktpreise ohne Steuer zurückgegeben wurden, wenn **[!UICONTROL Display Product Prices in Catalog]** und **[!UICONTROL Display Shipping Amount]** beide auf `Including Tax` gesetzt waren.
-1. **ACP2E-5457**: Es wurde das Problem behoben, dass Kundinnen und Kunden das Auschecken für Produkte nicht abschließen können, wenn **[!UICONTROL Manage Stock]** während der gleichzeitigen Auftragsverarbeitung deaktiviert ist.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: Es wird das Problem behoben, dass die Aktualisierung eines freigegebenen Katalogs zu einem Sperrwartetimeout führen kann, während Kategorieberechtigungen gleichzeitig verarbeitet werden.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: Es wurde das Problem behoben, dass Kundinnen und Kunden das Auschecken für Produkte nicht abschließen können, wenn **[!UICONTROL Manage Stock]** während der gleichzeitigen Auftragsverarbeitung deaktiviert ist.
 1. **ACP2E-5496**: Es wurde ein Problem behoben, bei dem beim Checkout die ursprüngliche Versandrate anstelle des ausgehandelten Versandbetrags von 0,00 $ in der Bestellzusammenfassung für ein verhandelbares Angebot angezeigt wurde.
