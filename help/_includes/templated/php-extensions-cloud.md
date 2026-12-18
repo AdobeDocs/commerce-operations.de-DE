@@ -3,7 +3,6 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
 # PHP-Erweiterungen für Cloud
 
@@ -26,8 +25,8 @@ ht-degree: 0%
             <td>
                 bcmath<br>
                 BZ2<br>
-                <br>
-                exif<br>
+                Kalender<br>
+                Exif<br>
                 GD<br>
                 getText<br>
                 intl<br>
@@ -37,71 +36,71 @@ ht-degree: 0%
                 PCNTL<br>
                 pdo_mysql<br>
                 Reflexion<br>
-                SOAP<br>
+                Seife<br>
                 Steckdosen<br>
-                SPL <br>
-                Standard<br>
-                Swole<br>
+                SPL<br>
+                Maßstab<br>
+                Trampel<br>
                 sysvmsg<br>
-                Systemsystem<br>
-                sysvshm<br>
-                zip<br>
+                System<br>
+                Systematik<br>
+                PLZ<br>
                 zlib<br>
             </td>
             <td>
                 ctype<br>
-                cURL<br>
+                Locken drehen<br>
                 Datum<br>
                 DBA<br>
                 DOM<br>
                 fileInfo<br>
-                filter<br>
+                Filter<br>
                 FTP<br>
-                hash<br>
-                iconv<br>
+                hacken<br>
+                Iconv<br>
                 JSON<br>
-                mbstring<br>
+                MBstring<br>
                 mysqlnd<br>
                 openssl<br>
                 PCRE<br>
-                g.U<br>
+                GUB<br>
                 pdo_sqlite<br>
                 PHAR<br>
-                POSIX<br>
-                bereit<br>
+                posix<br>
+                Lidlinie<br>
                 Sitzung<br>
                 sqlite3<br>
                 Tokenizer<br>
                 XML<br>
                 XmlReader<br>
-                XmlWriter<br>
+                xmlWriter<br>
             </td>
             <td>
                 GeoIP<br>
                 gmp<br>
                 binär<br>
-                imagick<br>
+                imaginär<br>
                 IMAP<br>
                 LDAP<br>
-                mailParse<br>
+                mailparse<br>
                 mcrypt<br>
-                msgpack<br>
+                MsgPack<br>
                 mysqli<br>
                 OAuth<br>
                 pdo_mysql<br>
-                Pro<br>
-                pspell<br>
-                raphf<br>
-                neu kodieren<br>
-                Redis<br>
-                Verkaufsstellen<br>
+                angemessen<br>
+                Zauberformel<br>
+                Graf<br>
+                umschlüsseln<br>
+                Redi<br>
+                Shopbuchsen<br>
                 Natrium<br>
-                ssh2<br>
-                Aufgeräumt<br>
+                SSH2<br>
+                aufgeräumt<br>
                 xdebug<br>
                 xmlrpc<br>
                 XSL<br>
-                YAML<br>
+                Yaml<br>
             </td>
         </tr>
     </tbody>
