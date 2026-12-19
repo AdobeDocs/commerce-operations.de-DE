@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # Überblick
@@ -45,13 +45,13 @@ whatsnew_consolidated:
   projects:
     - repo: commerce-operations.en
       title: Adobe Commerce operational guides
-      website: https://experienceleague.adobe.com/de/docs/commerce-operations/operational-guides/home
+      website: https://experienceleague.adobe.com/en/docs/commerce-operations/operational-guides/home
     - repo: commerce-webapi
       title: Adobe Commerce web APIs
       website: https://developer.adobe.com/commerce/webapi/
     - repo: commerce.en
       title: Adobe Commerce
-      website: https://experienceleague.adobe.com/de/docs/commerce
+      website: https://experienceleague.adobe.com/en/docs/commerce
 ```
 
 Einträge in geänderte Abschnittsreihenfolge verschieben. Sie können Projekte von beiden Plattformen frei miteinander verzahnen. Repository-Namen, die mit `.en` enden, verwenden den ExL-Quellpfad `help/_includes/templated/whats-new.md`. Alle anderen Repositorys verwenden den DevSite-Quellpfad `src/pages/_includes/templated/whats-new.md`.
@@ -86,7 +86,7 @@ Die Aufgabe stimmt mit `Feedback` als vollständigem, kommagetrenntem Typwert ü
 
 Übereinstimmende Zeilen, Duplikate, Projektüberschriften im Klartext, Quellsätze (falls vorhanden) und Projekt- und Zeilenreihenfolge bleiben unverändert. Projekte ohne übereinstimmende Einträge werden weggelassen. Wenn nichts übereinstimmt, enthält die Ausgabe insgesamt eine Nicht-Feedback-Nachricht.
 
-Die Eingabe muss bereits vorhanden sein. `bundle exec rake whatsnew_consolidated` separat ausführen, wenn Sie sie aktualisieren möchten. Die Feedback-Aufgabe ruft keine Remote-Inhalte ab, liest die Projektkonfiguration und generiert keine Eingabe.
+Die Eingabe muss bereits vorhanden sein und UTF-8-Codierung verwenden. Die Aufgabe liest es explizit als UTF-8, unabhängig von der Standardcodierung von Ruby. `bundle exec rake whatsnew_consolidated` separat ausführen, wenn Sie sie aktualisieren möchten. Die Feedback-Aufgabe ruft keine Remote-Inhalte ab, liest die Projektkonfiguration und generiert keine Eingabe.
 
 Fehlende oder falsch formatierte Eingaben führen dazu, dass die Aufgabe fehlschlägt, ohne ein vorhandenes gefiltertes Include zu ersetzen. Die Eingabedatei wird nie geändert, und die gefilterte Ausgabe wird automatisch veröffentlicht.
 
