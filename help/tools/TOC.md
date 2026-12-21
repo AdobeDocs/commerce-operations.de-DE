@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: e749bb7365f933b3c1495ed0e3f2c0dca8ca3b86
 workflow-type: tm+mt
-source-wordcount: '12053'
+source-wordcount: '12067'
 ht-degree: 0%
 ---
 
@@ -53,7 +53,7 @@ ht-degree: 0%
   - [Verwaltete Warnhinweise für Adobe Commerce: Warnhinweis für CPU](/help/tools/managed-alerts-for-adobe-commerce/managed-alerts-for-magento-commerce-cpu-warning-alert.md)
 - Quality Patches Tool {#quality-patches-tool}
   - [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
-  - [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de){target="_blank"}
+  - [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
   - [Nutzung](quality-patches-tool/usage.md)
   - Versionshinweise zum Quality Patches Tool {#quality-patches-tool-release-notes}
     - [Quality Patches Tool v1.1.0-1.1.x - Versionshinweise](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
@@ -903,8 +903,8 @@ ht-degree: 0%
       - [ACSD-67603: Sitemap-Generierung lange Verarbeitungszeiten für Produkte mit aktivierter Bildeinbindung](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67603.md)
       - [ACSD-67093: Beim Abrufen von Bestellungen über GraphQL mithilfe des Datumsbereichsfilters werden falsche Ergebnisse zurückgegeben](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67093.md)
       - [ACSD-67652: Bundle-Produktstatus, der in GraphQL-Aufrufen mit untergeordneten und übergeordneten Produkten als nicht vorrätig zurückgegeben wird](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67652.md)
-      - [ACSD-60624: Das Hochladen eines Bildes schlägt aufgrund leerer Inhalte in den Abschnitten „Bild“, „Banner“ und „Schieberegler“ in [!DNL Page Builder] fehl](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md)
-      - [ACSD-67904: Bestellungen können nicht aufgegeben werden, wenn der Stadtname Ziffern (0-9), kaufmännisches Und-Zeichen (&amp;), Punkte (.) oder Klammern () enthält](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md)
+      - [ACSD-60624: Das Hochladen eines Bildes schlägt aufgrund leerer Inhalte in den Abschnitten „Bild“, „Banner“ und „Schieberegler“ in [!DNL Page Builder]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-60624.md) fehl
+      - [ACSD-67904: Bestellungen können nicht aufgegeben werden, wenn der Stadtname Ziffern (0-9), kaufmännisches Und-Zeichen (&amp;), Punkte (.) oder Klammern ()](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67904.md) enthält
       - [ACSD-67459: Produkte mit Beschreibungen, die länger als 65.536 Zeichen sind, können nicht importiert werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-71/acsd-67459.md)
     - v1.1.72 {#v1-1-72}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.72](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-72/overview.md)
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5496: Checkout zeigt die ursprüngliche Versandrate anstelle von 0,00 $ für ein verhandelbares Angebot an](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498: GraphQL-Adressanfragen werden ohne Telefonnummer abgelehnt, wenn „Telefon anzeigen“ optional ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390: Probleme bei der Verwaltung von Kategorie-URLs mit URL-Schlüsseländerungen und dem Verschieben von Kategorien in Geschäften mit vielen URL-Neuschreibungen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
       - [ACP2E-3493: Abgelaufene persistente Anführungszeichen werden nicht durch persistente_clear_expi-Cron-Auftrag gelöscht](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
@@ -1182,7 +1183,7 @@ ht-degree: 0%
   - [Die Registerkarte „Warnhinweise“](observation-for-adobe-commerce/alerts-tab.md)
   - [Die Registerkarte WAF](observation-for-adobe-commerce/waf-tab.md)
   - [Die Registerkarte CDN](observation-for-adobe-commerce/cdn-tab.md)
-  - [Die Registerkarte  [!DNL RabbitMQ] &#x200B;](observation-for-adobe-commerce/rabbitmq-tab.md)
+  - [Die Registerkarte  [!DNL RabbitMQ] ](observation-for-adobe-commerce/rabbitmq-tab.md)
   - [Registerkarte „Cron“](observation-for-adobe-commerce/cron-tab.md)
   - [Registerkarte Indizierung](observation-for-adobe-commerce/indexing-tab.md)
   - [Die Registerkarte Schnellansicht](observation-for-adobe-commerce/oac-quickview-tab.md)
@@ -1210,6 +1211,6 @@ ht-degree: 0%
     - [Daten, die eine manuelle Migration erfordern](data-migration-tool/migrate-data/manual.md)
     - [Schritte nach der Datenmigration](data-migration-tool/migrate-data/post-migration.md)
   - Ressourcen {#resources}
-    - [Fehlerbehebung](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
+    - [Fehlerbehebung](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/data-migration-tool-troubleshooting)
     - [Changelog](https://github.com/magento/data-migration-tool/blob/2.4/CHANGELOG.md)
-- [Zurück zu den Betriebshandbüchern](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=de)
+- [Zurück zu den Betriebshandbüchern](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)

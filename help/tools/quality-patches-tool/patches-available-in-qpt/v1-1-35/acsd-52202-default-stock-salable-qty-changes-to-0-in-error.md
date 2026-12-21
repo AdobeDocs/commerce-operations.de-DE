@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '454'
+source-wordcount: '395'
 ht-degree: 0%
 ---
 # ACSD-52202: Die Standardlagermenge ändert sich irrtümlich auf 0, wenn eine nicht standardmäßige Lagermenge in einem Auftrag auf 0 gesetzt wird
@@ -30,7 +31,7 @@ Mit dem Patch ACSD-52202 wird das Problem behoben, dass eine standardmäßige La
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5-p1
 
@@ -38,9 +39,7 @@ Mit dem Patch ACSD-52202 wird das Problem behoben, dass eine standardmäßige La
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3 - 2.4.6-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -48,19 +47,19 @@ Die Standardlagerverkaufsmenge ändert sich irrtümlich auf 0, wenn eine nicht s
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Melden Sie sich beim [!DNL Admin] an.
-1. Erstellen Sie **website2**.
-1. Erstellen Sie benutzerdefiniertes **source2**.
-1. Erstellen Sie benutzerdefiniertes **stock2**.
-1. Weisen Sie **source2** und **stock2** der **website1** und die Standardquelle und den Standardbestand der Standardwebsite zu.
-1. Erstellen Sie ein einfaches Produkt und weisen Sie **qty** = *10* für die Standardquelle und **qty** = *1* für die **source2** Quelle zu.
-1. Bestellung mit **qty** = *1* für **website2**.
+1. Melden Sie sich bei [!DNL Admin] an.
+1. **Website2** erstellen.
+1. Benutzerdefinierte **Quelle2** erstellen.
+1. Benutzerdefiniertes **Lager2** erstellen.
+1. Weisen Sie **Quelle2** und **Lager2** der **Website1** und die Standardquelle und den Standardbestand der Standard-Website zu.
+1. Erstellen Sie ein einfaches Produkt und weisen Sie **Menge** = *10* für die Standardquelle und **Menge** = *1* für die **Quelle2** zu.
+1. Bestellung mit **Menge** = *1* für **Website2**.
 1. Erstellen Sie eine Rechnung und eine Lieferung.
-1. Überprüfen Sie das einfache Produkt **verkaufsfähige Menge**.
+1. Überprüfen Sie die **verkaufsfähige Menge** des einfachen Produkts.
 
 <u>Erwartete Ergebnisse</u>:
 
-Die **verkaufbare Menge** = *10* für **source2**.
+Die **verkaufbare Menge** = *10* für **Quelle2**.
 
 <u>Tatsächliche Ergebnisse</u>:
 
@@ -70,15 +69,15 @@ Die **verkaufbare Menge** = *0* für beide Quellen.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].
