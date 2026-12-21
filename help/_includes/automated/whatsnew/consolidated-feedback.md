@@ -1,7 +1,7 @@
 ---
-source-git-commit: 57fc50988c8c6d644ece818cc930c71f9ce23f75
+source-git-commit: 9e3da27e032e3efa5c24fb0edf5b8ce76ef0d2fa
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '596'
 ht-degree: 0%
 ---
 # Feedback-gesteuerte Aktualisierungen der Dokumentation
@@ -19,8 +19,6 @@ Diese Aktualisierungen stammen aus dem Abschnitt *Neue Funktionen* der Startseit
 | Es wurden [Merchandising-API-Anleitungen](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/merchandising-services) mit Links zu den ersten Schritten für die REST- und GraphQL-APIs hinzugefügt. | Feedback, technisch | [25. November 2026](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
 | Informationen zur Fehlerbehebung bei [Rollen](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/user-management#troubleshooting-roles) wurden hinzugefügt, um Benutzenden bei Problemen beim Zugriff auf Admin in Adobe Commerce as a Cloud Service zu helfen. | Feedback | [17. November 2026](https://github.com/AdobeDocs/commerce.en/commit/b019c35fcb86c4c2b346c368234657981ae37a1e) |
 | Es wurden Informationen hinzugefügt, wie Sie [eine Erhöhung](https://experienceleague.adobe.com/de/docs/commerce/live-search/boundaries-limits) des unterstützten Facettenlimits [!DNL Live Search] von 100 auf 500 Facetten über den Adobe-Support anfordern können. | Feedback, technisch | [29. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/bcb4f6eefcd1a2d11e01a3bef92b1a0fb878f091) |
-| Die Dokumentation zu Merchandising-Regeln wurde aktualisiert, um den Regeltyp Alle Produktlisten in [Übersicht über Merchandising-Regeln](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview), [Regeln erstellen und verwalten](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add) und [Versionshinweise](https://experienceleague.adobe.com/de/docs/commerce/optimizer/release-notes) in Standardsuchregeln umzubenennen. Dies entspricht der umbenannten Option im Menü „Regeltyp für Admin“. | Feedback | [16. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/b5c9b1b4ead9f355cd7438d3a8f1b90ac08b12d1) |
-| Es wurde Dokumentation für den neuen Filter für nicht vorrätige Ausschlüsse für Empfehlungseinheiten in [Filtern](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/recommendations/filters) hinzugefügt, der nicht vorrätige Produkte von Empfehlungen ausschließt. | Feedback, große Aktualisierung | [12. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/abba2327d9c678e374a94c5bc5ed091f401c8aff) |
 
 ## Adobe Commerce-Betriebshandbücher
 
@@ -28,6 +26,7 @@ Diese Aktualisierungen stammen aus dem Abschnitt *Neue Funktionen* der [Adobe Co
 
 | Beschreibung | Typ | Datum/Quelle |
 | --- | --- | --- |
+| Veröffentlicht am [Veröffentlichungskalender für 2027](https://experienceleague.adobe.com/de/docs/commerce-operations/release/planning/schedule) und aktualisiert die [Sicherheits-Patching-Richtlinie](https://experienceleague.adobe.com/de/docs/commerce-operations/release/planning/security-patching-policy) für Änderungen, die im Januar 2027 beginnen. Veröffentlichungszeilen in Standard- oder erweiterter Unterstützung erhalten monatliche kumulative Composer-`-pN`-Versionen sowie alle anwendbaren isolierten kritischen Sicherheitskorrekturen für Sicherheitslücken mit hohen CVSS-Werten. Während der Übergangszeiträume, in denen ausschließlich Sicherheit veröffentlicht wurde, erhalten Adobe Commerce 2.4.4 und 2.4.5 nicht kumulative isolierte Sicherheits-Patches, während Adobe Commerce 2.4.6 stattdessen nur sicherheitsrelevante `-pN` Versionen erhält. | Feedback, große Aktualisierung | [9. Dezember 2026](https://github.com/AdobeDocs/commerce-operations.en/commit/bc48db087818637d0d4eb5a28d1c82f9920d97a9) |
 | Die Dokumentation zum _Commerce-Versions-Tool_ wurde aktualisiert und enthält jetzt eine Anleitung zur Fehlerbehebung beim [UNBEKANNTEN CVE-Status](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/commerce-version-tool/troubleshooting#unknown-cve-status), in der nicht schlüssige Erkennungsergebnisse und die nächsten Ermittlungsschritte erläutert werden. | Feedback, technisch | [8. Dezember 2026](https://github.com/AdobeDocs/commerce-operations.en/commit/44b4164e0f793d6631d24572e65130bbe7f88518) |
 | Die [Anleitungen für das Dokumentations-Feedback](https://experienceleague.adobe.com/de/docs/commerce-operations/release/documentation-updates#provide-feedback) wurden aktualisiert, um zu erklären, wo Experience League-Feedback-Steuerelemente auf breiteren und schmalen Bildschirmen zu finden sind, wie ein Kommentar hinterlassen werden kann und wo Beitragsanweisungen für Experience League und Adobe Developer zu finden sind. | Feedback, technisch | [20. November 2026](https://github.com/AdobeDocs/commerce-operations.en/commit/def568dccb1ef329d82f8e7ea82c2611fbcc36f1) |
 

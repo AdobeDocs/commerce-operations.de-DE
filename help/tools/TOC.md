@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '11876'
+source-wordcount: '12053'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,18 @@ ht-degree: 0%
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5498: GraphQL-Adressanfragen werden ohne Telefonnummer abgelehnt, wenn „Telefon anzeigen“ optional ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
+      - [ACP2E-5390: Probleme bei der Verwaltung von Kategorie-URLs mit URL-Schlüsseländerungen und dem Verschieben von Kategorien in Geschäften mit vielen URL-Neuschreibungen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
+      - [ACP2E-3493: Abgelaufene persistente Anführungszeichen werden nicht durch persistente_clear_expi-Cron-Auftrag gelöscht](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
+      - [ACP2E-5252: Der Produktstatus ändert sich unerwartet, wenn ein eingeschränkter Admin-Benutzer Änderungen der Store-Ansicht speichert](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
+      - [ACP2E-5375: Fehler wegen Datenbanksperre oder &quot;Trigger existiert bereits“ bei gleichzeitigen Abonnementaktualisierungen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+      - [ACP2E-5240: Inventarreservierungen werden nach einem Fehler bei der Auftragserteilung nicht gelöscht](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+      - [ACP2E-5441: GraphQL-Produktpreise werden steuerfrei zurückgegeben, wenn Katalog- und Versandpreise angezeigt werden, einschließlich MwSt.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532: Langsame GraphQL-Warenkorboperationen mit vielen Kundensegmenten und segmentbasierten Warenkorbpreisregeln](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477: Sperren der Wartezeit beim Aktualisieren eines freigegebenen Katalogs, während Kategorieberechtigungen gleichzeitig verarbeitet werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547: Katalogpreisregel reduziert Produktpreis auf null, wenn das Attribut für die Store-Ansicht leer ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167: Vollständige Neuindizierung des Indexers für Kundenraster bei Bereitstellung, wenn die Trigger unverändert sind](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054: Produkte, die nicht der aktuellen Website zugeordnet sind, können in den Warenkorb gelegt und gekauft werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367: Vollständige Seiten-Cache-Fragmentierung für Gastbesucher, die einem Kundensegment entsprechen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346: Die Reaktionszeit der UpdateCustomerV2-Mutation steigt mit der Anzahl der Kundenadressen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457: Checkout schlägt fehl, wobei Stock verwalten während der gleichzeitigen Auftragsverarbeitung deaktiviert ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
