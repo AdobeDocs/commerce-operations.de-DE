@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '756'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -67,10 +67,10 @@ Dieser Unterabschnitt enthält eine detaillierte Beschreibung der Probleme, die 
 QPT v1.1.87 enthält die folgenden Patches:
 
 1. **AC-17867**: Es wurde das Problem behoben, dass veraltete [!DNL Redis]-, [!DNL Valkey]-, Datei- und L1/L2-Cache-Konfigurationen nach dem Upgrade auf Adobe Commerce 2.4.9 nicht mehr funktionieren.
+1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: Es wird das Problem behoben, dass beim Exportieren großer Datensätze für erweiterte Berichte fehlschlägt.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: Es wird das Problem behoben, dass der [!DNL Customer Grid]-Indexer während der Bereitstellung ungültig gemacht wird, selbst wenn seine Konfiguration nicht geändert wurde, was eine unnötige vollständige Neuindizierung auslöst.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts für eine bestimmte Store-Ansicht als Admin-Benutzerin oder -Benutzer mit eingeschränkten Berechtigungen das Produkt deaktiviert werden kann, obwohl sein Status im Bereich **[!UICONTROL Global]** konfiguriert ist und nicht geändert wurde.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: Es wurde ein Problem behoben, bei dem das Hinzufügen eines Produkts zum Warenkorb für Kunden, die freigegebene Kataloge verwenden, langsam ist, insbesondere in Geschäften mit großen Produktkatalogen oder vielen freigegebenen Katalogzuweisungen.
-1. **ACP2E-5278**: Es wird das Problem behoben, dass das Exportieren großer Datensätze für [!DNL Advanced Reporting] fehlschlägt.
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**: Es wird das Problem behoben, dass gleichzeitige Aktualisierungen von Abonnements für dieselbe Datenbanktabelle mit einem Datenbank-Deadlock oder dem Fehler &quot;Trigger existiert bereits“ fehlschlagen können.
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: Es wird das Problem behoben, bei dem die GraphQL-Mutation updateCustomerV2 länger dauert, bis sie auf eine wachsende Anzahl gespeicherter Adressen eines Kunden reagiert, auch wenn bei der Aktualisierung nur ein Kontofeld geändert wird.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Es wurde das Problem behoben, dass beim Erstellen oder Bearbeiten eines Steuersatzes ein PHP 8.5-Veraltungsfehler auftrat.
@@ -79,7 +79,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: Es wurde ein Problem behoben, bei dem die Vorschau einer E-Mail-Vorlage mit Variablen einen Fehler generiert.
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: Behebt Probleme mit der Kategorie-URL-Verwaltung, einschließlich veralteter Store-View-URL-Pfade nach URL-Schlüsseländerungen, falscher URL-Pfadaktualisierungen beim Zurücksetzen von URL-Schlüsseln auf **[!UICONTROL Use Default Value]**, Fehlern beim Verschieben von Kategorien in Stores mit einer großen Anzahl von URL-Umschreibungen und fehlenden URL-Pfadneuberechnungen für verschobene Kategorien und deren Unterkategorien.
 1. **ACP2E-5326**: Es wird ein Problem behoben, bei dem durch Zurücksetzen des URL-Schlüssels einer übergeordneten Kategorie auf den Standardwert für eine Store-Ansicht Unterkategorie-URL-Pfade überschrieben werden, selbst wenn sie mit den Werten übereinstimmen, die für alle Store-Ansichten verwendet werden, es sei denn, eine Unterkategorie verfügt über eine eigene URL-Schlüssel-Überschreibung.
-1. **ACP2E-5411**: Es wird das Problem behoben, dass die aktiven Zugriffstoken eines Unternehmensbenutzers unerwartet widerrufen werden, wenn er seine Kontoinformationen speichert.
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**: Es wurde ein Problem behoben, durch das beim Speichern der Kontoinformationen eines Kunden, der keinem Unternehmen zugewiesen ist, unerwartet die aktiven Zugriffstoken des Kunden auf einer B2B-Website widerrufen wurden.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: Es wurde das Problem behoben, dass GraphQL-Produktpreise ohne Steuer zurückgegeben wurden, wenn **[!UICONTROL Display Product Prices in Catalog]** und **[!UICONTROL Display Shipping Amount]** beide auf `Including Tax` gesetzt waren.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: Es wird das Problem behoben, dass die Aktualisierung eines freigegebenen Katalogs zu einem Sperrwartetimeout führen kann, während Kategorieberechtigungen gleichzeitig verarbeitet werden.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: Es wurde das Problem behoben, dass Kundinnen und Kunden das Auschecken für Produkte nicht abschließen können, wenn **[!UICONTROL Manage Stock]** während der gleichzeitigen Auftragsverarbeitung deaktiviert ist.
