@@ -1,5 +1,5 @@
 ---
-source-git-commit: 40dfd15c15b495774d2ceceb396cabac9f6709da
+source-git-commit: 8da0cbaa10b8ba8ea848b50393b74d1d0f99a844
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -62,7 +62,7 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>Adobe Experience Manager Assets-Integration für Commerce</td>
-          <td>1.4.12</td>
+          <td>1.4.13</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>

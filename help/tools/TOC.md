@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: e749bb7365f933b3c1495ed0e3f2c0dca8ca3b86
 workflow-type: tm+mt
-source-wordcount: '12053'
+source-wordcount: '12067'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5496: Checkout zeigt die ursprüngliche Versandrate anstelle von 0,00 $ für ein verhandelbares Angebot an](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498: GraphQL-Adressanfragen werden ohne Telefonnummer abgelehnt, wenn „Telefon anzeigen“ optional ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390: Probleme bei der Verwaltung von Kategorie-URLs mit URL-Schlüsseländerungen und dem Verschieben von Kategorien in Geschäften mit vielen URL-Neuschreibungen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
       - [ACP2E-3493: Abgelaufene persistente Anführungszeichen werden nicht durch persistente_clear_expi-Cron-Auftrag gelöscht](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)

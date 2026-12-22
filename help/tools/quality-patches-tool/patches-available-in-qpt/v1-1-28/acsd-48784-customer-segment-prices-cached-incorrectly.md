@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '462'
+source-wordcount: '403'
 ht-degree: 0%
 ---
 # ACSD-48784: Preise von Kundensegmenten wurden zwischen Kundengruppen falsch zwischengespeichert
@@ -39,7 +40,7 @@ Mit dem Patch ACSD-48784 wird das Problem behoben, dass Kundensegmentpreise zwis
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3-p2
 
@@ -47,9 +48,7 @@ Mit dem Patch ACSD-48784 wird das Problem behoben, dass Kundensegmentpreise zwis
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -57,7 +56,7 @@ Kundensegmentpreise werden zwischen Kundengruppen falsch zwischengespeichert.
 
 <u>Voraussetzungen</u>:
 
-Konfigurieren Sie [!DNL Varnish] oder [!DNL Fastly].
+[!DNL Varnish] oder [!DNL Fastly] konfigurieren.
 
 <u>Schritte zur Reproduktion</u>:
 
@@ -66,7 +65,7 @@ Konfigurieren Sie [!DNL Varnish] oder [!DNL Fastly].
 1. Navigieren Sie zu einer Produktseite für ein Produkt mit speziellen Kundengruppenpreisen. Beachten Sie den *Sonderpreis*.
 1. Öffnen Sie dieselbe Produktseite wie ein Gastbenutzer, ohne sich anzumelden, in einem separaten Browser. Beobachten Sie den regulären Preis.
 1. Greifen Sie auf die Verwaltungsoberfläche von Adobe Commerce zu und löschen Sie den Adobe Commerce- und [!DNL Fastly]-Cache für diesen Store.
-1. Entfernen Sie im angemeldeten Browser das `X-Magento-Vary`-Cookie.
+1. Entfernen Sie im angemeldeten Browser das Cookie `X-Magento-Vary`.
 1. Laden Sie im angemeldeten Browser dieselbe Produktseite mehrmals neu, bis das Caching vollständig geleert ist.
 1. Laden Sie im nicht angemeldeten Browser die Produktseite neu, um nun die Kundengruppenpreise anzuzeigen.
 
@@ -83,15 +82,15 @@ Die Produktseite zeigt den korrekten Preis für bestimmte Kundengruppen an.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

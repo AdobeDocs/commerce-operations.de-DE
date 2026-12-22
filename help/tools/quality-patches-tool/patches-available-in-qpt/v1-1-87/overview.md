@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '756'
 ht-degree: 0%
 ---
 # Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -83,7 +83,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: Es wurde das Problem behoben, dass GraphQL-Produktpreise ohne Steuer zurückgegeben wurden, wenn **[!UICONTROL Display Product Prices in Catalog]** und **[!UICONTROL Display Shipping Amount]** beide auf `Including Tax` gesetzt waren.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: Es wird das Problem behoben, dass die Aktualisierung eines freigegebenen Katalogs zu einem Sperrwartetimeout führen kann, während Kategorieberechtigungen gleichzeitig verarbeitet werden.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: Es wurde das Problem behoben, dass Kundinnen und Kunden das Auschecken für Produkte nicht abschließen können, wenn **[!UICONTROL Manage Stock]** während der gleichzeitigen Auftragsverarbeitung deaktiviert ist.
-1. **ACP2E-5496**: Es wurde ein Problem behoben, bei dem beim Checkout die ursprüngliche Versandrate anstelle des ausgehandelten Versandbetrags von 0,00 $ in der Bestellzusammenfassung für ein verhandelbares Angebot angezeigt wurde.
+1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**: Es wurde ein Problem behoben, bei dem beim Checkout die ursprüngliche Versandrate anstelle des ausgehandelten Versandbetrags von 0,00 $ im **[!UICONTROL Order Summary]** für ein verhandelbares Angebot angezeigt wurde.
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: Es wurde ein Problem behoben, bei dem GraphQL-Anfragen zum Festlegen von Abrechnungs- oder Versandadressen für einen Warenkorb abgelehnt wurden, wenn die Telefonnummer weggelassen wurde, selbst wenn **[!UICONTROL Show Telephone]** auf *Optional* gesetzt war.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: Es wird das Problem behoben, dass beim Wechsel eines Indexers von **[!UICONTROL Update on Save]** zu **[!UICONTROL Update by Schedule]** der Fehler auftritt, dass eine erforderliche Änderungsprotokolltabelle fehlt.
 1. **ACP2E-5522**: Es wird das Problem behoben, dass die `updateCustomerV2`-GraphQL-Mutation keine benutzerdefinierten Kundenattributwerte für Kunden auf nicht standardmäßigen Websites speichert, wenn die Kopfzeile `X-Adobe-Company` in der Anfrage enthalten ist.
