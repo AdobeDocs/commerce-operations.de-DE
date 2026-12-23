@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -90,7 +90,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: Behebt das Problem, dass GraphQL-Warenkorbvorgänge in Geschäften, die viele Kundensegmente und Warenkorbpreisregelrabatte basierend auf Kundensegmenten haben, langsam reagieren und nicht aktualisiert werden, wenn qualifizierte Produkte zum Warenkorb hinzugefügt oder daraus entfernt werden.
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: Behebt das Problem, dass abgelaufene persistente Anführungszeichen nicht gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: Es wird das Problem behoben, dass eine Katalogpreisregel den Preis eines Produkts auf null reduziert, wenn ein Produktattribut für eine Store-Ansicht explizit leer ist.
-1. **ACP2E-5550**: Es wird das Problem behoben, dass konfigurierbare Produktvarianten nicht alle übereinstimmenden Katalogpreisregel-Rabatte erhalten, wenn die Regeln gleiche Prioritäten haben.
+1. **[ACP2E-5550](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)**: Es wird das Problem behoben, dass konfigurierbare Produktvarianten nicht alle übereinstimmenden Katalogpreisregel-Rabatte erhalten, wenn die Regeln gleiche Prioritäten haben.
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**: Behebt das Problem, dass einige Inventarreservierungen nicht gelöscht werden, wenn bei der Auftragserteilung ein Fehler auftritt.
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**: Es wurde das Problem behoben, bei dem Produkte, die nicht der aktuellen Website zugewiesen sind, weiterhin zum Warenkorb hinzugefügt und gekauft werden können.
 
