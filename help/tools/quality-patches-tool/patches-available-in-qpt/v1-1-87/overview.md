@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ Dieser Unterabschnitt enthält eine detaillierte Beschreibung der Probleme, die 
 
 QPT v1.1.87 enthält die folgenden Patches:
 
-1. **AC-17867**: Es wurde das Problem behoben, dass veraltete [!DNL Redis]-, [!DNL Valkey]-, Datei- und L1/L2-Cache-Konfigurationen nach dem Upgrade auf Adobe Commerce 2.4.9 nicht mehr funktionieren.
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**: Es wurde das Problem behoben, dass veraltete [!DNL Redis]-, [!DNL Valkey]-, Datei- und L1/L2-Cache-Konfigurationen nach dem Upgrade auf Adobe Commerce 2.4.9 nicht mehr funktionieren.
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: Es wird das Problem behoben, dass beim Exportieren großer Datensätze für erweiterte Berichte fehlschlägt.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: Es wird das Problem behoben, dass der [!DNL Customer Grid]-Indexer während der Bereitstellung ungültig gemacht wird, selbst wenn seine Konfiguration nicht geändert wurde, was eine unnötige vollständige Neuindizierung auslöst.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: Es wurde ein Problem behoben, durch das beim Speichern eines Produkts für eine bestimmte Store-Ansicht als Admin-Benutzerin oder -Benutzer mit eingeschränkten Berechtigungen das Produkt deaktiviert werden kann, obwohl sein Status im Bereich **[!UICONTROL Global]** konfiguriert ist und nicht geändert wurde.
