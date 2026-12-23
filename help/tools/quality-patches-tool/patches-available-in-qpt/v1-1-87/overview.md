@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -86,7 +86,7 @@ QPT v1.1.87 enthält die folgenden Patches:
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**: Es wurde ein Problem behoben, bei dem beim Checkout die ursprüngliche Versandrate anstelle des ausgehandelten Versandbetrags von 0,00 $ im **[!UICONTROL Order Summary]** für ein verhandelbares Angebot angezeigt wurde.
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: Es wurde ein Problem behoben, bei dem GraphQL-Anfragen zum Festlegen von Abrechnungs- oder Versandadressen für einen Warenkorb abgelehnt wurden, wenn die Telefonnummer weggelassen wurde, selbst wenn **[!UICONTROL Show Telephone]** auf *Optional* gesetzt war.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: Es wird das Problem behoben, dass beim Wechsel eines Indexers von **[!UICONTROL Update on Save]** zu **[!UICONTROL Update by Schedule]** der Fehler auftritt, dass eine erforderliche Änderungsprotokolltabelle fehlt.
-1. **ACP2E-5522**: Es wird das Problem behoben, dass die `updateCustomerV2`-GraphQL-Mutation keine benutzerdefinierten Kundenattributwerte für Kunden auf nicht standardmäßigen Websites speichert, wenn die Kopfzeile `X-Adobe-Company` in der Anfrage enthalten ist.
+1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**: Es wird das Problem behoben, dass die `updateCustomerV2`-GraphQL-Mutation keine benutzerdefinierten Kundenattributwerte für Kunden auf nicht standardmäßigen Websites speichert, wenn die Kopfzeile `X-Adobe-Company` in der Anfrage enthalten ist.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: Behebt das Problem, dass GraphQL-Warenkorbvorgänge in Geschäften, die viele Kundensegmente und Warenkorbpreisregelrabatte basierend auf Kundensegmenten haben, langsam reagieren und nicht aktualisiert werden, wenn qualifizierte Produkte zum Warenkorb hinzugefügt oder daraus entfernt werden.
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: Behebt das Problem, dass abgelaufene persistente Anführungszeichen nicht gelöscht werden, wenn der `persistent_clear_expired` Cron-Auftrag ausgeführt wird.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: Es wird das Problem behoben, dass eine Katalogpreisregel den Preis eines Produkts auf null reduziert, wenn ein Produktattribut für eine Store-Ansicht explizit leer ist.
