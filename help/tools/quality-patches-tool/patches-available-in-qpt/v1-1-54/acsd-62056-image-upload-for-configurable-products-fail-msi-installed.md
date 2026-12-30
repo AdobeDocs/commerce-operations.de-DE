@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '337'
+source-wordcount: '278'
 ht-degree: 0%
 ---
 # ACSD-62056: Image-Upload für konfigurierbares Produkt schlägt fehl, wenn MSI installiert ist
@@ -32,7 +33,7 @@ Mit dem Patch ACSD-62056 wird das Problem behoben, dass Bilder für konfigurierb
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p2
 
@@ -40,13 +41,11 @@ Mit dem Patch ACSD-62056 wird das Problem behoben, dass Bilder für konfigurierb
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Beim Bearbeiten eines konfigurierbaren Produkts mit aktiviertem [!UICONTROL Inventory Management/MSI] funktionieren die Optionen zum Hinzufügen von Bildern nicht. Dies wirkt sich sowohl auf die [!UICONTROL Apply a single set of images to all SKUs]- als auch auf die [!UICONTROL Apply unique images by attribute to each SKU] aus.
+Beim Bearbeiten eines konfigurierbaren Produkts mit aktiviertem [!UICONTROL Inventory Management/MSI] funktionieren die Optionen zum Hinzufügen von Bildern nicht. Dies wirkt sich sowohl auf die Optionen [!UICONTROL Apply a single set of images to all SKUs] als auch [!UICONTROL Apply unique images by attribute to each SKU] aus.
 
 <u>Voraussetzungen</u>:
 
@@ -58,7 +57,7 @@ Beim Bearbeiten eines konfigurierbaren Produkts mit aktiviertem [!UICONTROL Inve
 1. Erstellen Sie ein neues Lager und weisen Sie die neue Quelle zu.
 1. Bearbeiten Sie ein konfigurierbares Produkt.
 1. Klicken Sie auf **[!UICONTROL Edit Configurations]** > **[!UICONTROL Next]** > **[!UICONTROL Next]**.
-1. Wählen Sie eine der folgenden Optionen aus und fügen Sie ein Bild hinzu.
+1. Fügen Sie eine der folgenden Aktionen aus Select hinzu und fügen Sie ein Bild hinzu.
 
    * [!UICONTROL Apply a single set of images to all SKUs]
    * [!UICONTROL Apply unique images by attribute to each SKU]
@@ -75,11 +74,11 @@ Die Bilder werden nicht hinzugefügt.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

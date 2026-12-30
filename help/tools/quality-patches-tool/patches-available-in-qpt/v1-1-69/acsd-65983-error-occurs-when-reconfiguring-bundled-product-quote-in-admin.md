@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-65983: Fehler tritt auf, wenn das gebündelte Produktangebot in Admin neu konfiguriert wird'
-description: Wenden Sie den Patch ACSD-65983 an, um das Adobe Commerce-Problem zu beheben, bei dem beim Versuch, ein Bundle-Produkt im Bildschirm [!UICONTROL Sales] > [!UICONTROL Quotes] > [!UICONTROL Edit] am Backend zu konfigurieren, ein Fehler auftritt.
+description: Wenden Sie den Patch ACSD-65983 an, um das Adobe Commerce-Problem zu beheben, bei dem beim Versuch, ein Bundle-Produkt im Bildschirm [!UICONTROL Sales] > [!UICONTROL Quotes] > [!UICONTROL Edit] im Backend zu konfigurieren, ein Fehler auftritt.
 feature: B2B, Quotes
 role: Admin, Developer
 type: Troubleshooting
@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # ACSD-65983: Fehler tritt auf, wenn das gebündelte Produktangebot in Admin neu konfiguriert wird
@@ -35,7 +36,7 @@ Der Patch ACSD-65983 behebt das Problem, dass die Neukonfiguration eines gebünd
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.8
 
@@ -43,9 +44,7 @@ Der Patch ACSD-65983 behebt das Problem, dass die Neukonfiguration eines gebünd
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.8 - 2.4.8-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -53,16 +52,16 @@ Die Neukonfiguration eines gebündelten Produktangebots im Admin-Backend gibt ei
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Wechseln Sie zum Admin-Bedienfeld und aktivieren Sie die **[!UICONTROL B2B Feature]**: **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL General]** > **[!UICONTROL B2B Feature]**.
-1. Erstellen Sie ein Bundle-Produkt mit festem Betrag (z. B.: *$10*) und fügen Sie drei oder mehr einfache Produkte mit *0* Betrag, *2* in **Option 1** und *Sonstige* in **Option 2** hinzu.
+1. Wechseln Sie zum Admin-Bedienfeld und aktivieren Sie **[!UICONTROL B2B Feature]**: **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL General]** > **[!UICONTROL B2B Feature]**.
+1. Erstellen Sie ein Bundle-Produkt mit festem Betrag (z. B.: *$10*) und fügen Sie drei oder mehr einfache Produkte mit *0* Betrag, *2* in **Option 1** und *weiteren* in **Option 2** hinzu.
 1. Erstellen Sie ein Unternehmenskonto aus dem Frontend.
-1. Gehen Sie zu **[!UICONTROL Catalog]** > **[!UICONTROL Shared Catalogs]** und weisen Sie das erstellte Unternehmen und die erstellten Produkte dem neuen/benutzerdefinierten freigegebenen Katalog zu.
-1. Melden Sie sich als **Unternehmensbenutzer“** Frontend an und fügen Sie dem Warenkorb ein einfaches Produkt aus dem -Bundle hinzu.
+1. Wechseln Sie zu **[!UICONTROL Catalog]** > **[!UICONTROL Shared Catalogs]** und weisen Sie das erstellte Unternehmen und die erstellten Produkte dem neuen/benutzerdefinierten freigegebenen Katalog zu.
+1. Melden Sie sich als **Unternehmensbenutzer** am Frontend an und fügen Sie dem Warenkorb ein einfaches Produkt aus dem Bundle hinzu.
 1. Öffnen Sie die Warenkorbseite und senden Sie sie als **Angebot anfordern**.
 1. Rufen Sie das Backend auf und bearbeiten Sie das erstellte Angebot.
-1. Klicken **Abschnitt &quot;**&quot; auf die Schaltfläche **Konfigurieren**.
-1. Wählen Sie ein anderes einfaches Produkt aus der **Option 2**.
-1. Klicken Sie nun auf **OK** und sehen Sie die Fehlermeldung.
+1. Klicken Sie im Abschnitt **Angebotselement** auf die Schaltfläche **Konfigurieren**.
+1. Select ist ein weiteres einfaches Produkt aus der **Option 2**.
+1. Klicken Sie nun auf die Schaltfläche **OK**, um die Fehlermeldung anzuzeigen.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -78,11 +77,11 @@ Die folgende Fehlermeldung wird angezeigt:
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > &#x200B;](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch

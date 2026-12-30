@@ -1,6 +1,6 @@
 ---
-title: '[!DNL ACSD-47280]: Freigegebenen Katalog deaktivieren liefert falsche Produktsuchergebnisse'
-description: Wenden Sie den [!DNL ACSD-47280] Patch an, um das Problem zu beheben, dass die richtigen Suchergebnisse angezeigt werden, wenn die Funktion „Freigegebener Katalog“ deaktiviert ist.
+title: '[!DNL ACSD-47280]: Durch Deaktivieren des freigegebenen Katalogs erhalten Sie falsche Produktsuchergebnisse'
+description: Wenden Sie den Patch [!DNL ACSD-47280] an, um zu beheben, dass die richtigen Suchergebnisse angezeigt werden, wenn die Funktion „Freigegebener Katalog“ deaktiviert ist.
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -12,26 +12,25 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '362'
+source-wordcount: '305'
 ht-degree: 0%
 ---
 # [!DNL ACSD-47280]: Durch Deaktivieren des freigegebenen Katalogs erhalten Sie falsche Produktsuchergebnisse
 
-Der [!DNL ACSD-47280] Patch behebt die Anzeige der richtigen Suchergebnisse, wenn die [!DNL shared catalog] deaktiviert ist. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 installiert ist. Die [!DNL patch ID] ist [!DNL ACSD-47280]. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
+Der Patch [!DNL ACSD-47280] behebt die Anzeige der richtigen Suchergebnisse, wenn die Funktion [!DNL shared catalog] deaktiviert ist. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 installiert ist. [!DNL patch ID] ist [!DNL ACSD-47280]. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5
 
 **Kompatibel mit Adobe Commerce-Versionen:**
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie den [!DNL patch ID] als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -39,13 +38,13 @@ Durch Deaktivieren von [!DNL shared catalog] erhalten Sie falsche Produktsucherg
 
 <u>Voraussetzungen</u>:
 
-* Installierte [!DNL B2B]
+* [!DNL B2B] Module installiert
 
 <u>Schritte zur Reproduktion</u>:
 
 1. Erstellen Sie eine zweite Website.
 1. Weisen Sie der zweiten Website ein Produkt zu.
-1. Überprüfen Sie die Produkte auf der **zweiten Website** mithilfe von [!DNL GraphQL]:
+1. Produkte auf der **zweiten Website** mit [!DNL GraphQL] überprüfen:
 
    ```GraphQL
    {
@@ -63,31 +62,31 @@ Durch Deaktivieren von [!DNL shared catalog] erhalten Sie falsche Produktsucherg
    }
    ```
 
-1. Aktivieren Sie **[!UICONTROL Shared Catalog]** auf [!DNL scope].
-1. Die [!DNL GraphQL] Anfrage zeigt keine Produkte mehr für die zweite Website an, was das richtige Ergebnis ist.
-1. Gehen Sie zum [!DNL scope] der zweiten Website und deaktivieren Sie **[!UICONTROL Company]**.
+1. Aktivieren Sie **[!UICONTROL Shared Catalog]** auf Standard [!DNL scope].
+1. Die [!DNL GraphQL]-Anfrage zeigt für die zweite Website keine Produkte mehr an, was das richtige Ergebnis ist.
+1. Zur [!DNL scope] der zweiten Website gehen und **[!UICONTROL Company]** deaktivieren.
 
 <u>Erwartete Ergebnisse</u>:
 
-Die [!DNL GraphQL] sollte weiterhin Produkte für die zweite Website enthalten.
+Die [!DNL GraphQL]-Anfrage sollte weiterhin Produkte für die zweite Website enthalten.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Die [!DNL GraphQL] Anfrage zeigt keine Produkte für die zweite Website an.
+Die [!DNL GraphQL]-Anfrage zeigt keine Produkte für die zweite Website an.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

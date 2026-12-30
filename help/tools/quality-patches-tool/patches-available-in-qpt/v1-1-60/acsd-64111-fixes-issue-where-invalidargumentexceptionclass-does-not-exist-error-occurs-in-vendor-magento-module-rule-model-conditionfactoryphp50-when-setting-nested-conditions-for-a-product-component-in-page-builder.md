@@ -5,9 +5,10 @@ feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '339'
 ht-degree: 0%
 ---
 # ACSD-64111: Behebt den Fehler *InvalidArgumentException: Class does not exist* beim Festlegen verschachtelter Bedingungen für eine Produktkomponente in [!DNL Page Builder]
@@ -23,9 +24,7 @@ Der Patch „ACSD-64111“ behebt das Problem, dass der Fehler *InvalidArgumentE
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool] Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das Paket `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -39,7 +38,7 @@ Fehler *InvalidArgumentException: Klasse existiert nicht in /app/&lt;project id\
 1. Erweitern Sie den Abschnitt **[!UICONTROL Content]** und klicken Sie auf **[!UICONTROL Edit with Page Builder]**.
 1. Fügen Sie eine neue Zeile und dann das Widget **[!UICONTROL Products]** hinzu.
 1. Konfigurieren des Widgets **[!UICONTROL Products]**.
-1. Wählen Sie **[!UICONTROL Condition]** unter **[!UICONTROL Select Products By]** aus.
+1. Select die **[!UICONTROL Condition]** unter **[!UICONTROL Select Products By]**.
 1. Fügen Sie eine neue Bedingung hinzu und wählen Sie **[!UICONTROL Conditions Combination]** aus dem Dropdown-Menü aus.
 
 <u>Erwartete Ergebnisse</u>:

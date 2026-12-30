@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '395'
+source-wordcount: '336'
 ht-degree: 0%
 ---
 # ACSD-63870: Kunde hat sich während der Änderung des Unternehmensstatus nicht ordnungsgemäß abgemeldet
@@ -37,7 +38,7 @@ Mit dem Patch ACSD-63870 wird das Problem behoben, dass ein Firmenkunde nicht or
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4-p6
 
@@ -45,9 +46,7 @@ Mit dem Patch ACSD-63870 wird das Problem behoben, dass ein Firmenkunde nicht or
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.4-p10
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -59,8 +58,8 @@ Fehler bei der Kundenabmeldung, wenn der Unternehmensstatus während einer aktiv
 1. Erstellen Sie ein einfaches Produkt.
 1. Erstellen Sie eine neue Firma und markieren Sie sie als *Aktiv*.
 1. Melden Sie sich als Unternehmensbenutzer an und fügen Sie dem Warenkorb ein Produkt hinzu.
-1. Gehen Sie bis zum [!UICONTROL Shipping Address] Schritt zur Kasse. Geben Sie die Adresse nicht ein.
-1. Wechseln Sie zu „Admin“ und ändern Sie den Unternehmensstatus in *Ausstehende Genehmigung*.
+1. Mit dem Auschecken bis zum Schritt [!UICONTROL Shipping Address] fortfahren. Geben Sie die Adresse nicht ein.
+1. Wechseln Sie zu „Admin“ und ändern Sie den Unternehmensstatus in *Genehmigung ausstehend*.
 1. Gehen Sie zurück zum Frontend und füllen Sie die Lieferadresse aus.
 
 <u>Erwartete Ergebnisse</u>:
@@ -69,7 +68,7 @@ Kunde wurde abgemeldet.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-* Benutzende erhalten den Fehler *Irgendetwas ist schiefgelaufen*.
+* Benutzende erhalten den Fehler *Etwas ist schiefgelaufen*.
 * `var/log/exception.log` enthält:
 
   ```yaml
@@ -81,7 +80,7 @@ Kunde wurde abgemeldet.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Zusätzliche Schritte nach der Patch-Installation erforderlich
@@ -92,4 +91,4 @@ Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Pa
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

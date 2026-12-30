@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '453'
 ht-degree: 0%
 ---
 # ACSD-55100: [!DNL GraphQL] gibt in den Suchergebnissen keine Produkte zurück, die länger als 10.000 sind
@@ -39,11 +40,11 @@ ht-degree: 0%
 >
 >Ein aktualisierter Patch ([ACSD-62332](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-55/acsd-62332-product-listing-graphql-query-limit-plus-live-search-current-page.md)) wurde veröffentlicht, um dasselbe Problem für die Versionen 2.4.6 - 2.4.6-p8 zu beheben. Weitere Informationen finden Sie unter [ACSD-62332](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-55/acsd-62332-product-listing-graphql-query-limit-plus-live-search-current-page.md).
 
-Mit dem Patch ACSD-55100 wird das Problem behoben, dass [!DNL GraphQL] in den Suchergebnissen keine Produkte über *10k* zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.46 installiert ist. Die Patch-ID ist ACSD-55100. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Der Patch „ACSD-55100“ behebt das Problem, dass [!DNL GraphQL] in den Suchergebnissen keine Produkte nach *10k* zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.46 installiert ist. Die Patch-ID ist ACSD-55100. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6
 
@@ -51,39 +52,37 @@ Mit dem Patch ACSD-55100 wird das Problem behoben, dass [!DNL GraphQL] in den Su
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6 - 2.4.6-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-[!DNL GraphQL] gibt in den Suchergebnissen keine Produkte zurück *die über 10* hinausgehen.
+[!DNL GraphQL] gibt in den Suchergebnissen keine Produkte nach *10k* zurück.
 
 <u>Voraussetzungen</u>:
 
-Stellen Sie im **[!DNL OpenSearch]** sicher, dass Sie die neueste verfügbare Version verwenden.
+Im Fall von **[!DNL OpenSearch]** stellen Sie sicher, dass Sie die neueste verfügbare Version verwenden.
 
 Um das gemeldete Problem zu beheben, wird die Point-in-Time-Funktion eingeführt, die nach **[!DNL OpenSearch]** 2.5.0 verfügbar ist und Version 2.2 des `opensearch-project/opensearch-php`-Pakets erfordert.
 
-Es besteht jedoch ein Konflikt mit der `magento/magento-cloud-metapackage`, die eine Abhängigkeit vom `opensearch-project/opensearch-php` angibt, die kleiner als Version 2.0.1 sein sollte.
+Es besteht jedoch ein Konflikt mit `magento/magento-cloud-metapackage`, der eine Abhängigkeit vom Paket `opensearch-project/opensearch-php` angibt, die kleiner als Version 2.0.1 sein sollte.
 
 
 Diese Abhängigkeit verhindert, dass das Paket [opensearch-project/opensearch-php] auf die neueste Version 2.2 aktualisiert wird.
 
-Daher tritt der folgende Fehler auf und gibt für Produkte mit einem Wert von mehr als *10.000 null*.
+Daher tritt der folgende Fehler auf und gibt null Ergebnisse für Produkte zurück, die *10.000* überschreiten.
 
 `Namespace [createPointInTime] not found in /vendor/opensearch-project/opensearch-php/src/OpenSearch/Client.php:135`
 
-Die vorhandene Abhängigkeit macht es schwierig, der `composer.json`-Datei direkt eine Version hinzuzufügen und das `opensearch-project/opensearch-php`-Paket auf Version 2.2 zu aktualisieren.
+Die vorhandene Abhängigkeit macht es schwierig, der Datei `composer.json` direkt eine Version hinzuzufügen und das Paket `opensearch-project/opensearch-php` auf Version 2.2 zu aktualisieren.
 
-Um das Problem zu beheben, fügen Sie die folgende Zeile in Ihre `composer.json`-Hauptdatei unter dem erforderlichen Block ein. Stellen Sie anschließend erneut bereit, um das problematische Paket auf die neueste Version zu aktualisieren.
+Um das Problem zu beheben, fügen Sie die folgende Zeile in Ihre Hauptdatei `composer.json` unter dem erforderlichen Block ein. Stellen Sie anschließend erneut bereit, um das problematische Paket auf die neueste Version zu aktualisieren.
 
 `"opensearch-project/opensearch-php": "2.2.0 as 2.0.0",`
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Generieren Sie den Katalog mit *15k*-Produkten.
-1. Senden Sie die [!DNL GraphQL]:
+1. Generieren Sie den Katalog mit *15k* Produkten.
+1. Senden Sie [!DNL GraphQL]:
 
 ```graphql
     query {
@@ -139,21 +138,21 @@ Sie sollten alle Produkte anzeigen können.
 <u>Tatsächliche Ergebnisse</u>:
 
 total_count = *10k*
-Es können keine weiteren Produkte mehr angezeigt werden, nachdem der *10k* Batch.
+Nach dem *10k*-Batch können keine weiteren Produkte mehr angezeigt werden.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

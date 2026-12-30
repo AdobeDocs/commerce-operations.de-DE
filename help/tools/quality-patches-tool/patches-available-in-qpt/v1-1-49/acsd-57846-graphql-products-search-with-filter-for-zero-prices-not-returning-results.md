@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-57846: GraphQL-Produkte suchen mit Filter für Null Preise geben keine Ergebnisse zurück'
-description: Wenden Sie den ACSD-57846-Patch an, um das Adobe Commerce-Problem zu beheben, bei dem das Filtern von Produkten nach einem Preis von null zu einer fehlerhaften Anfrage an [!DNL OpenSearch] führt und keine Ergebnisse zurückgibt.
+description: Wenden Sie den Patch ACSD-57846 an, um das Adobe Commerce-Problem zu beheben, bei dem das Filtern von Produkten nach dem Preis von null zu einer fehlerhaften Anfrage an [!DNL OpenSearch] führt und keine Ergebnisse zurückgibt.
 feature: GraphQL, Products
 role: Admin, Developer
 exl-id: ec523a54-201b-4a8f-85ce-cbe1d0bf1304
@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '338'
 ht-degree: 0%
 ---
 # ACSD-57846: GraphQL-Produkte suchen mit Filter für Null Preise geben keine Ergebnisse zurück
 
-Mit dem Patch ACSD-57846 wird das Problem behoben, dass das Filtern von Produkten nach einem Preis von null zu einer fehlerhaften Anfrage an [!DNL OpenSearch] führt und keine Ergebnisse zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.49 installiert ist. Die Patch-ID ist ACSD-57846. Beachten Sie, dass das Problem in Adobe Commerce 2.4.7 behoben wurde.
+Der Patch ACSD-57846 behebt das Problem, dass das Filtern von Produkten nach einem Preis von null zu einer fehlerhaften Anfrage an [!DNL OpenSearch] führt und keine Ergebnisse zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.49 installiert ist. Die Patch-ID ist ACSD-57846. Beachten Sie, dass das Problem in Adobe Commerce 2.4.7 behoben wurde.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6-p4
 
@@ -43,13 +44,11 @@ Mit dem Patch ACSD-57846 wird das Problem behoben, dass das Filtern von Produkte
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.2 - 2.4.6-p7
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Das Filtern von Produkten nach dem Preis von Null bei einer GraphQL-Produktsuche führt zu einer falsch formatierten Anfrage an [!DNL OpenSearch] und gibt keine Ergebnisse zurück.
+Das Filtern von Produkten nach dem Preis von null bei einer GraphQL-Produktsuche führt zu einer falsch formatierten Anfrage an [!DNL OpenSearch] und gibt keine Ergebnisse zurück.
 
 <u>Schritte zur Reproduktion</u>:
 
@@ -57,7 +56,7 @@ Das Filtern von Produkten nach dem Preis von Null bei einer GraphQL-Produktsuche
    * simple1 - Preis $0
    * simple2 - Preis $10
 1. Stellen Sie sicher, dass beide Produkte im Frontend sichtbar sind.
-1. Senden Sie eine Anfrage mit `price:{from:"1"}`.
+1. Anforderung mit `price:{from:"1"}` senden.
 
    ```graphql
    query {
@@ -83,8 +82,8 @@ Das Filtern von Produkten nach dem Preis von Null bei einer GraphQL-Produktsuche
    }
    ```
 
-1. Dadurch wird das Produkt &quot;*2“*.
-1. Senden Sie jetzt eine Anfrage mit `price:{from:"0"}`.
+1. Dadurch wird das Produkt *simple2* zurückgegeben.
+1. Jetzt eine Anfrage mit `price:{from:"0"}` senden.
 
    ```graphql
    query {
@@ -133,15 +132,15 @@ Es werden keine Produkte zurückgegeben.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

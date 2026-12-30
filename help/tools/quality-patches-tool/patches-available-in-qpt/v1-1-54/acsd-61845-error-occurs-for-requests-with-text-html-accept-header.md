@@ -22,18 +22,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '297'
 ht-degree: 0%
 ---
-# ACSD-61845: Bei Anfragen mit dem Accept-Header *text/*&quot; tritt ein Fehler auf
+# ACSD-61845: Fehler bei Anfragen mit *text/html* Accept-Header
 
-Mit dem Patch ACSD-61845 wird das Problem behoben, dass eine HTTP-Anfrage mit nur einer *text/html* Accept-Kopfzeile einen 500-Fehler verursacht, da bei der Antwortverarbeitung keine Übereinstimmung mit dem Medientyp vorliegt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.54 installiert ist. Die Patch-ID ist ACSD-61845. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Der Patch „ACSD-61845“ behebt das Problem, dass eine HTTP-Anfrage mit nur einer *text/html* Accept-Kopfzeile einen 500-Fehler verursacht, da bei der Antwortverarbeitung keine Übereinstimmung mit dem Medientyp vorliegt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.54 installiert ist. Die Patch-ID ist ACSD-61845. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p1
 
@@ -41,13 +42,11 @@ Mit dem Patch ACSD-61845 wird das Problem behoben, dass eine HTTP-Anfrage mit nu
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p1 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Beim Senden einer HTTP-Anfrage mit nur *text/html* in der Accept-Kopfzeile tritt ein 500-Fehler aufgrund einer Nichtübereinstimmung in der Medientyp-Konfiguration auf.
+Beim Senden einer HTTP-Anfrage mit nur *text/html* in der Accept-Kopfzeile tritt aufgrund einer Nichtübereinstimmung in der Medientyp-Konfiguration ein 500-Fehler auf.
 
 <u>Voraussetzungen</u>:
 
@@ -55,7 +54,7 @@ B2B-Module sind installiert und aktiviert.
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Senden Sie wie folgt eine Anfrage, *im Accept* Header nur „text/html“ enthält:
+1. Senden Sie wie folgt eine Anfrage, bei der in der Accept-Kopfzeile nur *text/html* enthalten ist:
 
    ```shell
    curl -I --header "Accept: text/html, text/plain" http://<hostname>/pub/
@@ -63,11 +62,11 @@ B2B-Module sind installiert und aktiviert.
 
 <u>Erwartete Ergebnisse</u>:
 
-Die Seite wird mit einem *200-Status-Code)*.
+Die Seite wird mit einem *200-Status-Code* zurückgegeben.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Es wird ein 500-Fehler zurückgegeben, mit der folgenden Fehlermeldung im `exception.log`:
+Es wird ein 500-Fehler mit der folgenden Fehlermeldung in der `exception.log` zurückgegeben:
 
 ```text
 Magento\Framework\Webapi\Exception: Server cannot match any of the given Accept HTTP header media type(s) from the request: "text/html" with media types from the config of response renderer. in vendor/magento/framework/Webapi/Rest/Response/RendererFactory.php:84
@@ -77,11 +76,11 @@ Magento\Framework\Webapi\Exception: Server cannot match any of the given Accept 
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-[[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+[[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

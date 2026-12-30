@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '347'
 ht-degree: 1%
 ---
 # ACSD-63062: Falsche Rabattberechnungen beim Warenkorb mit mehreren sich überlappenden Regeln
@@ -30,7 +31,7 @@ Der Patch ACSD-63062 behebt das Problem, dass falsche Warenkorbabzinsberechnunge
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p2
 
@@ -38,13 +39,11 @@ Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p2
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Falsche Berechnungen des Warenkorbabschlags treten auf, wenn mehrere überlappende Regeln angewendet werden.
+Falsche Berechnungen des Warenkorbabschlags treten auf, wenn mehrere sich überschneidende Regeln angewendet werden.
 
 <u>Schritte zur Reproduktion</u>:
 
@@ -60,14 +59,14 @@ Falsche Berechnungen des Warenkorbabschlags treten auf, wenn mehrere überlappen
    * Regel 1:
 
      * *[!UICONTROL Priority]*: 100
-     * Registerkarte &quot;*[!UICONTROL Conditions]*&quot;: Verwenden Sie ein einfaches 2-Produkt (280 $), wenn die Gesamtmenge gleich oder größer als 3 ist
-     * Registerkarte &quot;*[!UICONTROL Actions]*&quot;: SKU ist einfach2
+     * Registerkarte *[!UICONTROL Conditions]*: Verwenden Sie ein einfaches 2-Produkt ($280), wenn die Gesamtmenge gleich oder größer als 3 ist
+     * Registerkarte *[!UICONTROL Actions]*: SKU ist einfach2
      * *[!UICONTROL Fixed Amount Discount]*: $80
 
    * Regel 2:
 
      * *[!UICONTROL Priority]*: 200
-     * Registerkarte &quot;*[!UICONTROL Actions]*&quot;: SKU ist einfach2
+     * Registerkarte *[!UICONTROL Actions]*: SKU ist einfach2
      * *[!UICONTROL Percentage of Product Price Discount]*: 20%
 
    * Artikel 3:
@@ -79,8 +78,8 @@ Falsche Berechnungen des Warenkorbabschlags treten auf, wenn mehrere überlappen
    * Artikel 4:
 
      * *[!UICONTROL Priority]*: 400
-     * Registerkarte &quot;*[!UICONTROL Conditions]*&quot;: Verwenden Sie ein einfaches 1-Produkt ($1080), wenn die Gesamtmenge gleich oder größer als 2 ist
-     * Registerkarte &quot;*[!UICONTROL Actions]*&quot;: SKU ist einfach1
+     * Registerkarte *[!UICONTROL Conditions]*: Verwenden Sie ein einfaches 1-Produkt ($1080), wenn die Gesamtmenge gleich oder größer als 2 ist
+     * Registerkarte *[!UICONTROL Actions]*: SKU ist einfach1
      * *[!UICONTROL Fixed Amount Discount]* für den gesamten Warenkorb: $960
 
 1. Gehen Sie zur Storefront und fügen Sie die folgenden Produkte mit der angegebenen Menge in den Warenkorb:
@@ -103,7 +102,7 @@ Der angewendete Rabatt beträgt $1525,33.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 
@@ -111,4 +110,4 @@ Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Pa
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

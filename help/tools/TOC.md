@@ -4,9 +4,9 @@ user-guide-description: Erfahren Sie mehr über die verschiedenen Tools, die Sie
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: e749bb7365f933b3c1495ed0e3f2c0dca8ca3b86
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '12067'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,12 @@ ht-degree: 0%
       - [ACP2E-5050: Beim Anzeigen oder Speichern von RMA in Admin wird die RMA-Nummer im Bericht „Aktionsprotokolle“ nicht angezeigt](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Übersicht: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522: Die GraphQL-UpdateCustomerV2-Mutation speichert keine benutzerdefinierten Attribute auf nicht standardmäßigen Websites mit der Kopfzeile X-Adobe-Company](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+      - [ACP2E-5550: Konfigurierbare Produktvarianten verpassen übereinstimmende Katalogpreisregeln-Rabatte, wenn Regeln gleiche Prioritäten haben](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
+      - [ACP2E-5326: URL-Pfade von Unterkategorien bleiben nach dem Zurücksetzen der übergeordneten Kategorie [!UICONTROL URL Key] auf [!UICONTROL Use Default Value] überschrieben](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
+      - [AC-17867: Abwärtskompatibilität des alten Caches mit dem Symfony L2-Cache](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
+      - [ACP2E-5411: Kunden-Zugriffstoken beim Speichern von Kontoinformationen bei aktiviertem Unternehmen widerrufen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
+      - [ACP2E-5278: Große Datensätze können nicht aus Advanced Reporting exportiert werden](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
       - [ACP2E-5496: Checkout zeigt die ursprüngliche Versandrate anstelle von 0,00 $ für ein verhandelbares Angebot an](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498: GraphQL-Adressanfragen werden ohne Telefonnummer abgelehnt, wenn „Telefon anzeigen“ optional ist](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390: Probleme bei der Verwaltung von Kategorie-URLs mit URL-Schlüsseländerungen und dem Verschieben von Kategorien in Geschäften mit vielen URL-Neuschreibungen](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)

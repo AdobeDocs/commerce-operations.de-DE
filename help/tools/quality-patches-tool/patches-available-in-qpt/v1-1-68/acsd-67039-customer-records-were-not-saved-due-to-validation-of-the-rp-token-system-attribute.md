@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '396'
+source-wordcount: '337'
 ht-degree: 1%
 ---
-# ACSD-67039: Kundendatensätze wurden aufgrund der Validierung `rp_token` Systemattributs nicht gespeichert
+# ACSD-67039: Kundendatensätze wurden aufgrund der `rp_token` Validierung des Systemattributs nicht gespeichert
 
-Mit dem Patch ACSD-67039 wird das Problem behoben, dass aufgrund der Validierung des `rp_token` Systemattributs keine Kundendatensätze gespeichert wurden und die Diakritik-Validierung nur auf die resultierende Kunden-E-Mail angewendet wurde. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.68 installiert ist. Die Patch-ID ist ACSD-67039. Beachten Sie, dass dieses Problem in Adobe Commerce 2.4.7 behoben wurde.
+Mit dem Patch „ACSD-67039“ wird das Problem behoben, dass aufgrund der Validierung des Systemattributs `rp_token` keine Kundendatensätze gespeichert wurden und die Diakritik-Validierung nur auf die resultierende Kunden-E-Mail angewendet wurde. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.68 installiert ist. Die Patch-ID ist ACSD-67039. Beachten Sie, dass dieses Problem in Adobe Commerce 2.4.7 behoben wurde.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6-p9
 
@@ -43,25 +44,23 @@ Mit dem Patch ACSD-67039 wird das Problem behoben, dass aufgrund der Validierung
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6-p9 - 2.4.6-p11
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Die Kodierung diakritischer Zeichen führt bei `rp_token` zu Validierungsfehlern, die von der Validierung ausgeschlossen sind. Diakritische Zeichen sind nur für E-Mail-Adressen zulässig, wie vorgesehen.
+Die Kodierung diakritischer Zeichen führt zu Validierungsfehlern bei `rp_token`, die von der Validierung ausgeschlossen sind. Diakritische Zeichen sind nur für E-Mail-Adressen zulässig, wie vorgesehen.
 
 <u>Schritte zur Reproduktion</u>:
 
 1. Installieren Sie Adobe Commerce Version 2.4.4.
 1. Erstellen Sie einen Kunden.
 1. Aktualisieren Sie Adobe Commerce auf Version 2.4.6 der früheren Version 2.4.4, in der der Kunde bereits erstellt wurde.
-1. Setzen Sie den Verschlüsselungsschlüssel auf `env.php` =
-   *D337B914E91FF703B1E94BA4156AADF0*
-1. Legen Sie die folgenden Werte für jeden Kunden unter der `customer_entity`-Tabelle in der Datenbank fest:
+1. Verschlüsselungsschlüssel auf `env.php` = festlegen
+   *d337b914e91ff703b1e94ba4156aadf0*
+1. Legen Sie die folgenden Werte für jeden Kunden unter der Tabelle `customer_entity` in der Datenbank fest:
 *`rp_token` = *INCR4869*
 *`rp_token_created_at` =* 2021-04-29 20:06:14*
-1. Navigieren Sie im Admin-Bedienfeld zu **[!UICONTROL Customers]** > **[!UICONTROL All Customers]**.
+1. Wechseln Sie im Admin-Bedienfeld zu **[!UICONTROL Customers]** > **[!UICONTROL All Customers]**.
 1. Bearbeiten Sie den Kunden, für den Sie die oben genannten Werte aktualisiert haben.
 1. Klicken Sie auf **[!UICONTROL Save Customer]** oder **[!UICONTROL Save and Continue Edit]**.
 
@@ -71,8 +70,8 @@ Die Kundenwerte wurden erfolgreich gespeichert.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Der Kundendatensatz wird nicht gespeichert und der Administrator sieht die Fehlermeldung „Beim Speichern des Kunden ist *Fehler aufgetreten.*
-Die `system.log` enthält den folgenden Fehler:
+Der Kundendatensatz wird nicht gespeichert und der Administrator sieht die Fehlermeldung *Beim Speichern des Kunden ist ein Fehler aufgetreten.*
+`system.log` enthält den folgenden Fehler:
 
 ```text
 report.CRITICAL: Exception message: Notice: iconv(): Detected an incomplete multibyte character in input string in /vendor/magento/module-eav/Model/Attribute/Data/Text.php on line 190
@@ -82,11 +81,11 @@ report.CRITICAL: Exception message: Notice: iconv(): Detected an incomplete mult
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > &#x200B;](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch

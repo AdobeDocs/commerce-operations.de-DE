@@ -1,6 +1,6 @@
 ---
-title: 'ACSD-64149: Kundensegment mit einer [!UICONTROL Date range] Bedingung kann gespeichert werden, wenn nur ein Datum bearbeitet wird'
-description: Wenden Sie den Patch ACSD-64149 an, um das Adobe Commerce-Problem zu beheben, bei dem Kundensegmente mit einer **[!UICONTROL Date range]**-Bedingung gespeichert werden können, wenn nur eines der Daten bearbeitet wird.
+title: 'ACSD-64149: Kundensegment mit einer [!UICONTROL Date range]-Bedingung kann gespeichert werden, wenn nur ein Datum bearbeitet wird'
+description: Wenden Sie den Patch ACSD-64149 an, um das Adobe Commerce-Problem zu beheben, bei dem Kundensegmente mit einer **[!UICONTROL Date range]**-Bedingung gespeichert werden können, wenn nur eines der Datumsangaben bearbeitet wird.
 feature: Customers, Admin Workspace
 role: Admin, Developer
 exl-id: 5423bbd3-75e9-4137-b2d5-3a0ceb3384ad
@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '423'
+source-wordcount: '364'
 ht-degree: 0%
 ---
-# ACSD-64149: Kundensegment mit einer [!UICONTROL Date range] Bedingung kann gespeichert werden, wenn nur ein Datum bearbeitet wird
+# ACSD-64149: Kundensegment mit einer [!UICONTROL Date range]-Bedingung kann gespeichert werden, wenn nur ein Datum bearbeitet wird
 
 Mit dem Patch ACSD-64149 wird das Problem behoben, dass ein Kundensegment mit einer Bedingung für den Datumsbereich gespeichert werden kann, wenn nur eines der Daten bearbeitet wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60 installiert ist. Die Patch-ID ist ACSD-64149. Dieses Problem wird voraussichtlich in Adobe Commerce 2.4.8 behoben.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6-p8
 
@@ -43,31 +44,29 @@ Mit dem Patch ACSD-64149 wird das Problem behoben, dass ein Kundensegment mit ei
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Beim Bearbeiten eines bestehenden Kundensegments mit einer Bedingung für Produkte innerhalb des Warenkorbs, die durch einen Datumsbereich angegeben wird, schlägt die `matchCustomerSegmentProcessor` mit einem SQL-Fehler fehl.
+Beim Bearbeiten eines bestehenden Kundensegments mit einer Bedingung für Produkte innerhalb des durch einen Datumsbereich angegebenen Warenkorbs schlägt der Verbraucher `matchCustomerSegmentProcessor` mit einem SQL-Fehler fehl.
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Stellen Sie sicher, dass die `matchCustomerSegmentProcessor` ausgeführt wird:
+1. Stellen Sie sicher, dass der Verbraucher `matchCustomerSegmentProcessor` ausgeführt wird:
 
    ```shell
    $ bin/magento que:cons:st matchCustomerSegmentProcessor
    ```
 
-1. Gehen Sie zum **[!UICONTROL Magento backend]**.
+1. Navigieren Sie zu **[!UICONTROL Magento backend]**.
 1. Navigieren Sie zu **[!UICONTROL Customers]** > **[!UICONTROL Segments]**.
 1. Klicken Sie auf **[!UICONTROL Add Segment]**.
-1. Geben Sie einen **[!UICONTROL Segment Name]** ein, wählen Sie eine Website unter **[!UICONTROL Assigned to Website]** aus und stellen Sie sicher, dass die **[!UICONTROL Status]** auf *Aktiv* eingestellt ist.
+1. Geben Sie eine **[!UICONTROL Segment Name]** ein, wählen Sie eine Website unter **[!UICONTROL Assigned to Website]** aus und stellen Sie sicher, dass **[!UICONTROL Status]** auf *Aktiv* eingestellt ist.
 1. Klicken Sie auf **[!UICONTROL Save and Continue Edit]**.
 1. Wechseln Sie zur Registerkarte **[!UICONTROL Conditions]** und fügen Sie eine neue Bedingung hinzu: *Produkte{} > {}Produktliste*{*}*.
-1. Fügen Sie eine Unterbedingung für die **[!UICONTROL Date range]** hinzu und legen Sie eine gültige **[!UICONTROL Date range]** fest.
-1. Klicken Sie auf die grüne Bestätigungsschaltfläche neben dem **[!UICONTROL Date range]**.
-1. Klicken Sie erneut auf die **[!UICONTROL Date range]**, wählen Sie die Datumsauswahl aus, bearbeiten Sie einen der Datumswerte und bestätigen Sie den Vorgang, indem Sie auf die grüne Schaltfläche klicken.
+1. Fügen Sie eine Unterbedingung für **[!UICONTROL Date range]** hinzu und legen Sie eine gültige **[!UICONTROL Date range]** fest.
+1. Klicken Sie auf die grüne Bestätigungsschaltfläche neben **[!UICONTROL Date range]**.
+1. Klicken Sie erneut auf **[!UICONTROL Date range]**, wählen Sie die Datumsauswahl aus, bearbeiten Sie einen der Datumswerte und bestätigen Sie den Vorgang, indem Sie auf die grüne Schaltfläche klicken.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -75,7 +74,7 @@ Der **[!UICONTROL Date range]**-Selektor sollte beim Bearbeiten keine Zeit zum D
 
 <u>Tatsächliche Ergebnisse</u>:
 
-* Mit dem **[!UICONTROL Date range]**-Selektor wird dem Datum Zeit hinzugefügt:
+* Der **[!UICONTROL Date range]**-Selektor fügt dem Datum Zeit hinzu:
   * Ein Datum enthält nur das Datum, während das andere sowohl das Datum als auch die Uhrzeit enthält.
 * Der folgende Fehler wird in den Protokollen angezeigt:
 
@@ -89,11 +88,11 @@ Der **[!UICONTROL Date range]**-Selektor sollte beim Bearbeiten keine Zeit zum D
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: Upgrades und Patches > Anwenden von Patches im Handbuch zu Commerce in Cloud-Infrastruktur .
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

@@ -19,18 +19,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '446'
+source-wordcount: '387'
 ht-degree: 0%
 ---
-# ACSD-49737: Der Gutschein wird nach einer *Kartenzahlung fälschlicherweise als* verwendet“ gekennzeichnet
+# ACSD-49737: Der Gutschein wurde nach einer fehlgeschlagenen Kartenzahlung fälschlicherweise als *verwendet* gekennzeichnet
 
-Mit dem Patch ACSD-49737 wird das Problem behoben, dass der Coupon nach einer fehlgeschlagenen Kartenzahlung fälschlicherweise *verwendet* gekennzeichnet wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.30 installiert ist. Die Patch-ID ist ACSD-49737. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
+Der Patch „ACSD-49737“ behebt das Problem, dass der Coupon nach einer fehlgeschlagenen Kartenzahlung fälschlicherweise als *Verwendet* gekennzeichnet ist. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.30 installiert ist. Die Patch-ID ist ACSD-49737. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4
 
@@ -38,42 +39,40 @@ Mit dem Patch ACSD-49737 wird das Problem behoben, dass der Coupon nach einer fe
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.1-p1 - 2.4.6
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Der Gutschein wird nach einer *Zahlung fälschlicherweise als* verwendet“ gekennzeichnet.
+Der Coupon wird nach einer fehlgeschlagenen Kartenzahlung fälschlicherweise als *Verwendet* gekennzeichnet.
 
 <u>Voraussetzungen</u>:
 
-1. Konfigurieren Sie die **[!UICONTROL Braintree sandbox payment]**.
-1. Stellen Sie sicher [*dass der Verbraucher*](https://experienceleague.adobe.com/docs/commerce-operations/configuration-guide/message-queues/consumers.html?lang=de)sales.rule.update.coupon.usage) eingerichtet ist und ausgeführt wird.
+1. Methode **[!UICONTROL Braintree sandbox payment]** konfigurieren.
+1. Stellen Sie sicher, dass der Verbraucher [*sales.rule.update.coupon.usage*](https://experienceleague.adobe.com/docs/commerce-operations/configuration-guide/message-queues/consumers.html?lang=de) eingerichtet ist und ausgeführt wird.
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Erstellen Sie eine **[!UICONTROL Cart Price Rule]** mit automatisch generierten Gutscheincodes.
+1. Erstellen Sie eine **[!UICONTROL Cart Price Rule]** mit automatisch generierten Couponcodes.
 1. Melden Sie sich als Kunde an.
 1. Produkt(e) zum Warenkorb hinzufügen.
 1. Anwenden eines automatisch generierten Couponcodes.
 1. Versuchen Sie, eine Bestellung mit einer fehlgeschlagenen Zahlung aufzugeben.
-1. Überprüfen Sie die Couponnutzung im **[!UICONTROL Cart Price Rule]** auf der Registerkarte **[!UICONTROL Manage Coupon Codes]** .
+1. Überprüfen Sie die Couponnutzung auf der Registerkarte **[!UICONTROL Manage Coupon Codes]** in **[!UICONTROL Cart Price Rule]**.
 
 <u>Erwartete Ergebnisse</u>:
 
-Coupons sollten nicht als &quot;*&quot; gekennzeichnet werden* wenn die Zahlung fehlgeschlagen ist.
+Der Coupon sollte nicht als *Verwendet* gekennzeichnet werden, wenn die Zahlung fehlgeschlagen ist.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-* Gutscheincode sagt - Verwendet: *Ja*, Verwendete Zeit: *1*
+* Gutschein-Code sagt - Verwendet: *Ja*, Verwendet: *1*
 * Der Couponcode ist nur für eine einmalige Verwendung gültig.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Zusätzliche Schritte nach der Patch-Installation erforderlich
@@ -84,8 +83,8 @@ Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Pa
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

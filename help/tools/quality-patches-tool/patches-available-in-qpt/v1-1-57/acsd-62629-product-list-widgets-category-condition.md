@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '332'
 ht-degree: 0%
 ---
 # ACSD-62629: Die Produktliste in Widgets zeigt falsche Kategorien an
@@ -30,7 +31,7 @@ Der Patch ACSD-62629 behebt das Problem, dass die in Widgets verwendete Produktl
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p2
 
@@ -38,9 +39,7 @@ Der Patch ACSD-62629 behebt das Problem, dass die in Widgets verwendete Produktl
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -48,13 +47,13 @@ Die in Widgets verwendete Produktliste berücksichtigt die Kategoriebedingung ni
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Erstellen Sie eine [!UICONTROL simple product] mit dem Namen TEST und fügen Sie sie der Kategorie 1 hinzu.
+1. Erstellen Sie einen [!UICONTROL simple product] mit dem Namen TEST und fügen Sie ihn der Kategorie 1 hinzu.
 1. Erstellen Sie eine Staging-Aktualisierung ohne Enddatum für das Testprodukt. Warten Sie, bis die Aktualisierung aktiv wird.
-1. Erstellen Sie eine [!UICONTROL configurable product] mit dem Namen TEST 2 mit zwei untergeordneten Produkten und fügen Sie sie der Kategorie 2 hinzu.
+1. Erstellen Sie einen [!UICONTROL configurable product] mit dem Namen TEST 2 mit zwei untergeordneten Produkten und fügen Sie ihn Kategorie 2 hinzu.
 1. Erstellen Sie eine weitere [!UICONTROL simple product] mit dem Namen TEST 5 und fügen Sie sie der Kategorie 1 hinzu.
 1. Führen Sie eine vollständige Neuindizierung aus.
 1. Navigieren Sie zu **[!UICONTROL Content]** > **[!UICONTROL Elements]** > **[!UICONTROL Pages]** und bearbeiten Sie die Startseite.
-1. Fügen Sie ein [!UICONTROL Products]-Widget hinzu, dessen *[!UICONTROL Appearance]* auf *[!UICONTROL Product Carousel]* und dessen Kategorie 2 eingestellt *[!UICONTROL Category]*. Speichern Sie die Seite.
+1. Fügen Sie ein [!UICONTROL Products]-Widget hinzu, bei dem *[!UICONTROL Appearance]* auf *[!UICONTROL Product Carousel]* und *[!UICONTROL Category]* auf Kategorie 2 eingestellt ist. Speichern Sie die Seite.
 1. Wechseln Sie zum Frontend und öffnen Sie die Startseite.
 
 <u>Erwartete Ergebnisse</u>:
@@ -69,7 +68,7 @@ Auf der Seite sind sowohl das Produkt TEST 5 (einfach) als auch das Produkt TEST
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 
@@ -77,4 +76,4 @@ Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Pa
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

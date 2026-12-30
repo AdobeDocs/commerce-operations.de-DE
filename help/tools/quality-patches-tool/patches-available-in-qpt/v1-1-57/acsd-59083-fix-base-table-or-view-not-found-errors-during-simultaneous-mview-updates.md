@@ -19,18 +19,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '298'
 ht-degree: 0%
 ---
-# ACSD-59083: *Basistabelle oder -ansicht nicht gefunden* Fehler bei gleichzeitigen `mview`
+# ACSD-59083: *Basistabelle oder Ansicht nicht gefunden* Fehler bei gleichzeitigen `mview` Aktualisierungen
 
-Der Patch ACSD-59083 behebt das Problem, dass bestimmte Datenbankaktualisierungsvorgänge mit dem Fehler „Basistabelle oder Ansicht nicht gefunden“ fehlschlagen, wenn `mview` Aktualisierungen gleichzeitig ausgeführt werden. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.57 installiert ist. Die Patch-ID ist ACSD-59083. Beachten Sie, dass das Problem in Adobe Commerce 2.4.8 behoben wurde.
+Der Patch „ACSD-59083“ behebt das Problem, dass bestimmte Datenbankaktualisierungsvorgänge mit dem Fehler „Basistabelle oder Ansicht nicht gefunden“ fehlschlagen, wenn `mview` Aktualisierungen gleichzeitig ausgeführt werden. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.57 installiert ist. Die Patch-ID ist ACSD-59083. Beachten Sie, dass das Problem in Adobe Commerce 2.4.8 behoben wurde.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5-p5
 
@@ -38,9 +39,7 @@ Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5-p5
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -48,7 +47,7 @@ Bestimmte Datenbankaktualisierungsvorgänge führen zu Fehlern der Art „Basist
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Setzen Sie den Indexermodus auf **[!UICONTROL Update on Schedule]**.
+1. Indexermodus auf **[!UICONTROL Update on Schedule]** festlegen.
 1. Fügen Sie Datensätze mithilfe der folgenden SQL-Befehle in `cl` Tabellen ein:
 
    ```sql
@@ -66,10 +65,10 @@ Bestimmte Datenbankaktualisierungsvorgänge führen zu Fehlern der Art „Basist
    INSERT INTO targetrule_rule_product_cl SELECT NULL, entity_id FROM catalog_product_entity;
    ```
 
-1. Installieren Sie das `setup/performance-toolkit/profiles/ce/small.xml`.
-1. Fügen Sie einen Haltepunkt in der Datei `magento2ee/lib/internal/Magento/Framework/ForeignKey/Config/DbReader.php` in Zeile 72 hinzu.
+1. Installieren Sie das Profil `setup/performance-toolkit/profiles/ce/small.xml`.
+1. Fügen Sie in der Datei `magento2ee/lib/internal/Magento/Framework/ForeignKey/Config/DbReader.php` in Zeile 72 einen Haltepunkt hinzu.
 1. Löschen Sie den Cache.
-1. Klicken Sie auf ein beliebiges Produkt **[!UICONTROL Add to Cart]**.
+1. Auf ein beliebiges Produkt klicken **[!UICONTROL Add to Cart]**.
 1. Starten Sie den Cron-Vorgang, wenn die Ausführung den Breakpoint erreicht.
 1. Setzen Sie den Prozess nach dem Starten des Cron-Auftrags fort.
 
@@ -89,7 +88,7 @@ SQLSTATE[42S02]: Base table or view not found: 1146 Table 'magento24.design_conf
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 
@@ -97,4 +96,4 @@ Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Pa
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

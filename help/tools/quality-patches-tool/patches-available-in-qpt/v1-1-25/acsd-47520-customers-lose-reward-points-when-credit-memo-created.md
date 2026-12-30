@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '435'
+source-wordcount: '376'
 ht-degree: 0%
 ---
 # ACSD-47520: Kunden verlieren Bonuspunkte, wenn eine Gutschrift erstellt wird
@@ -39,15 +40,13 @@ Der Patch von ACSD-47520 behebt das Problem, dass Kunden Prämienpunkte verliere
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5
 
 **Kompatibel mit Adobe Commerce-Versionen:**
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.0 - 2.4.5-p4
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -60,13 +59,13 @@ Kunden verlieren Bonuspunkte, wenn eine Gutschrift erstellt wird.
    * **[!UICONTROL Enable Reward Points Functionality]** = _Ja_
    * **[!UICONTROL Enable Reward Points Functionality on Storefront]** = _Ja_
    * **[!UICONTROL Customers May See Reward Points History]** = _Ja_
-   * **[!UICONTROL Refund Reward Points Automatically]** = _Nein_
+   * **[!UICONTROL Refund Reward Points Automatically]** = _nein_
    * **[!UICONTROL Deduct Reward Points from Refund Amount Automatically]** = _Ja_
 1. Gehen Sie zu Admin > **[!UICONTROL Store]** > **[!UICONTROL Other Settings]** > **[!UICONTROL Reward Exchange Rates]** und klicken Sie auf **[!UICONTROL Add New Rate]**.
 1. Fügen Sie eine neue Rate (1:1) hinzu und leeren Sie den Cache.
 1. Erstellen Sie einen Kunden und fügen Sie diesem Konto 10 Prämienpunkte hinzu.
-1. Gehen Sie zu Admin > **[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Create New Order]** und wählen Sie den im vorherigen Schritt erstellten Kunden aus.
-1. Wählen Sie ein Produkt aus, dessen Preis höher ist als die Prämienpunkte.
+1. Gehen Sie zu Admin > **[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Create New Order]** > Select , die der Kunde im vorherigen Schritt erstellt hat.
+1. Select : Jedes Produkt, dessen Preis höher ist als die Prämienpunkte.
 1. Bestellung über eine beliebige Zahlungsmethode und die Belohnungspunkte.
 1. Rechnung für die Bestellung erstellen.
 1. Erstellen Sie eine Gutschrift, erstatten Sie jedoch nicht die Belohnungspunkte.
@@ -87,15 +86,15 @@ Kunden verlieren Bonuspunkte, wenn eine Gutschrift erstellt wird.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

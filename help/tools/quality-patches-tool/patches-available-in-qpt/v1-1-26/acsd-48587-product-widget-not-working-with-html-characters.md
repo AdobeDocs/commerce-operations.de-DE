@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '357'
 ht-degree: 0%
 ---
 # ACSD-48587: Produkt-Widget funktioniert nicht mit SKUs, die HTML-Zeichen enthalten
@@ -37,7 +38,7 @@ Der Patch ACSD-48587 behebt das Problem, dass HTML-Sonderzeichen in den Überein
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4
 
@@ -45,13 +46,11 @@ Der Patch ACSD-48587 behebt das Problem, dass HTML-Sonderzeichen in den Überein
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Das Produkt-Widget funktioniert nicht mit SKUs, die *&quot;&amp;&quot;*-Symbole enthalten.
+Das Produkt-Widget funktioniert nicht mit SKUs, die *&quot;&amp;&quot;* Symbole enthalten.
 
 <u>Schritte zur Reproduktion</u>:
 
@@ -59,9 +58,9 @@ Das Produkt-Widget funktioniert nicht mit SKUs, die *&quot;&amp;&quot;*-Symbole 
 1. Bearbeiten des Inhalts einer CMS-Seite im *Page Builder*.
 1. Ein Produkt-Widget hinzufügen.
 1. Bearbeiten Sie das Widget und legen Sie **[!UICONTROL Select Products by]** = **[!UICONTROL SKU]** fest.
-1. Geben Sie die SKU ein, die *&quot;&amp;&quot;* im Feld Produkt-SKUs enthält.
+1. Geben Sie die SKU, die *&quot;&amp;&quot;* enthält, in das Feld Produkt-SKUs ein.
 1. Speichern Sie den Inhalt und die CMS-Seite.
-1. Überprüfen Sie den Inhalt der *CMS* Seite für die *Page Builder-Vorschau* und die Produkt-Storefront.
+1. Überprüfen Sie den Inhalt der *CMS-Seite* für die *Page Builder-Vorschau* und die Produkt-Storefront.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -69,21 +68,21 @@ Das Produkt mit *&quot;&amp;&quot;* in der SKU wird in der Page Builder-Vorschau
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Das Produkt mit *&quot;&amp;&quot;* in der SKU wird in der Page Builder-Vorschau nicht angezeigt.
+Das Produkt mit *&quot;&amp;&quot;* in der SKU wird nicht in der Page Builder-Vorschau angezeigt.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

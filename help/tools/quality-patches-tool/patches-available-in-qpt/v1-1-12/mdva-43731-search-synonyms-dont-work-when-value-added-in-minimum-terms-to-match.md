@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '449'
 ht-degree: 0%
 ---
 # MDVA-43731: Suchsynonyme funktionieren nicht, wenn ein Wert in „Mindestbegriffe für Übereinstimmung“ hinzugefügt wird
@@ -37,7 +38,7 @@ Der Patch MDVA-43731 behebt das Problem, dass Suchsynonyme nicht mehr funktionie
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3
 
@@ -45,9 +46,7 @@ Der Patch MDVA-43731 behebt das Problem, dass Suchsynonyme nicht mehr funktionie
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3 - 2.4.3-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen Versionen des Quality Patches Tool auf andere Versionen anwendbar werden. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -58,10 +57,10 @@ Suchsynonyme funktionieren nicht mehr, wenn ein Wert in „Abzugleichende Mindes
 1. Installieren Sie Adobe Commerce mit Beispieldaten.
 1. Konfigurieren Sie Elasticsearch7 als Suchmaschine.
 1. Suchen Sie nach dem Wort „Jacke“. Eine Liste mit Produkten wird angezeigt.
-1. Fügen Sie den Parameter [4&lt;60%] in **Konfiguration** > **Katalog** > **Katalogsuche** > **Mindestanzahl von Begriffen, die übereinstimmen**.
+1. Fügen Sie den Parameter [4&lt;60%] in **Konfiguration** > **Katalog** > **Katalogsuche** > **Mindestbedingungen hinzu, um ihn abzugleichen**.
 1. Löschen Sie den Konfigurations-Cache und führen Sie eine Neuindizierung durch.
 1. Suchen Sie erneut nach dem Wort „Jacke“ und beachten Sie, dass eine Liste von Produkten angezeigt wird.
-1. Gehen Sie zu **Marketing** > **SEO &amp; Search** > **Suchsynonyme**.
+1. Navigieren Sie zu **Marketing** > **SEO und Suche** > **Suchsynonyme**.
 1. Erstellen Sie Suchsynonyme, indem Sie die folgenden Synonyme hinzufügen: jacke, bagtecs, express plus.
 1. Führen Sie eine Neuindizierung durch.
 1. Führen Sie eine Produktsuche unter Verwendung eines der Synonyme durch. z. B. Jacke.
@@ -78,14 +77,14 @@ In den Suchergebnissen wird kein Produkt angezeigt.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zum Quality Patches Tool finden Sie unter:
 
-* [Quality Patches Tool veröffentlicht: ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
-* [Überprüfen Sie im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch &#x200B;](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) Quality Patches Tool verfügbar ist.
+* [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

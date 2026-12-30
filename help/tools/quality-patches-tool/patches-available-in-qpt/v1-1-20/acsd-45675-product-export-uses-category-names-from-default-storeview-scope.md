@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 # ACSD-45675: Der Produktexport verwendet Kategorienamen aus dem Standard-Ansichtsbereich des Stores
@@ -35,7 +36,7 @@ Mit dem Patch ACSD-45675 wird das Problem behoben, dass der Produktexport Katego
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3
 
@@ -43,9 +44,7 @@ Mit dem Patch ACSD-45675 wird das Problem behoben, dass der Produktexport Katego
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.0 - 2.4.5
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -53,22 +52,22 @@ Der Produktexport verwendet Kategorienamen aus dem standardmäßigen Store-Ansic
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Erstellen Sie eine benutzerdefinierte Store-**[!UICONTROL Thai]** im Hauptspeicher.
-1. **[!UICONTROL Thai]** Sie als Standard-Store-Ansicht der Haupt-Website.
+1. Erstellen Sie eine benutzerdefinierte Store-Ansicht **[!UICONTROL Thai]** im Hauptspeicher.
+1. **[!UICONTROL Thai]** zur Standardspeicheransicht der Haupt-Website machen.
 1. Erstellen Sie die folgende Kategoriestruktur unter **[!UICONTROL Default Category]**:
 
    *[!UICONTROL Default category/Tea/Black]*
 
-1. Wählen Sie die **[!UICONTROL Tea]** aus und ändern Sie die **[!UICONTROL Scope]** in **[!UICONTROL Thai]**.
-1. Legen Sie die **[!UICONTROL Category Name]** als **[!UICONTROL ชาดำ]** fest.
-1. Erstellen Sie eine einfache **[!UICONTROL SP001]** und weisen Sie die **[!UICONTROL Black]** zu.
+1. Select die Kategorie **[!UICONTROL Tea]** und ändern Sie **[!UICONTROL Scope]** in **[!UICONTROL Thai]**.
+1. **[!UICONTROL Category Name]** als **[!UICONTROL ชาดำ]** festlegen.
+1. Erstellen Sie ein einfaches Produkt **[!UICONTROL SP001]** und weisen Sie die Kategorie **[!UICONTROL Black]** zu.
 1. Stellen Sie sicher, dass die Cron nicht läuft.
 1. Führen Sie einen Produktexport durch. Nach SKU filtern und **[!UICONTROL SP001]** auswählen.
 1. Überprüfen Sie die Spalte **[!UICONTROL categories]** in der exportierten CSV-Datei.
 
 <u>Erwartete Ergebnisse</u>:
 
-Da beim Export kein Store ausgewählt wurde, sollten Sie einen Kategoriepfad wie den folgenden erhalten: *[!UICONTROL Default Category/Tea/Black]*.
+Da beim Export kein Speicher ausgewählt wurde, sollten Sie einen Kategoriepfad wie den folgenden erhalten: *[!UICONTROL Default Category/Tea/Black]*.
 
 <u>Tatsächliche Ergebnisse</u>:
 
@@ -85,4 +84,4 @@ Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Pa
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
