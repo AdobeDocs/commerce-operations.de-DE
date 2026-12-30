@@ -28,7 +28,7 @@ ht-degree: 0%
 ---
 # ACSD-47336: _[!UICONTROL Something went wrong]_-Fehler beim Verwerfen von Benachrichtigungen in Adobe Commerce Admin
 
-Mit dem Patch „ACSD-47336“ wird das Problem behoben, dass beim Verwerfen von Benachrichtigungen in der Admin [!DNL Commerce] der Fehler _[!UICONTROL Something went wrong]_angezeigt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.24 installiert ist. Die Patch-ID ist ACSD-47336. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
+Mit dem Patch „ACSD-47336“ wird das Problem behoben, dass beim Verwerfen von Benachrichtigungen in der Admin [!DNL Commerce] der Fehler _[!UICONTROL Something went wrong]_&#x200B;angezeigt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.24 installiert ist. Die Patch-ID ist ACSD-47336. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
@@ -54,11 +54,11 @@ Der/die Benutzende sieht beim Verwerfen von Benachrichtigungen in der [!DNL Comm
 
 <u>Erwartete Ergebnisse</u>:
 
-Der Fehler _[!UICONTROL Something went wrong]_sollte beim Löschen der abgeschlossenen Aufgaben nicht angezeigt werden.
+Der Fehler _[!UICONTROL Something went wrong]_&#x200B;sollte beim Löschen der abgeschlossenen Aufgaben nicht angezeigt werden.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Der Fehler _[!UICONTROL Something went wrong]_wird angezeigt.
+Der Fehler _[!UICONTROL Something went wrong]_&#x200B;wird angezeigt.
 
 ## Patch anwenden
 

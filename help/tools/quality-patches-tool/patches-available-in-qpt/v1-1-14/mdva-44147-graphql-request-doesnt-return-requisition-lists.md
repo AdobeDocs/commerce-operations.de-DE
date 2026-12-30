@@ -58,14 +58,14 @@ Der Patch MDVA-44147 behebt das Problem, dass die [!DNL GraphQL]-Anfrage [!UICON
 
    <pre>
     <code class="language-graphql">
-    mutation {
+    mutation &lbrace;
       generateCustomerToken(
         email: "test@gmail.com"
         password: "xxxxxxxx"
-        ) {
+        ) &lbrace;
           token
-        }
-      }
+        &rbrace;
+      &rbrace;
       </code>
       </pre>
 
@@ -75,33 +75,33 @@ Der Patch MDVA-44147 behebt das Problem, dass die [!DNL GraphQL]-Anfrage [!UICON
 
    <pre>
     <code class="language-graphql">
-    query {
-      customer {
+    query &lbrace;
+      customer &lbrace;
         requisition_lists(
           pageSize: 20
-          ) {
-            items {
+          ) &lbrace;
+            items &lbrace;
               uid
               name
               description
-              items(pageSize: 20) {
-                items {
+              items(pageSize: 20) &lbrace;
+                items &lbrace;
                   uid
-                  product {
+                  product &lbrace;
                     uid
                     name
                     sku
                     __typename
-                  }
+                  &rbrace;
                   quantity
-                }
+                &rbrace;
                 total_pages
-              }
-            }
+              &rbrace;
+            &rbrace;
             total_count
-          }
-        }
-      }
+          &rbrace;
+        &rbrace;
+      &rbrace;
       </code>
       </pre>
 
@@ -109,37 +109,37 @@ Der Patch MDVA-44147 behebt das Problem, dass die [!DNL GraphQL]-Anfrage [!UICON
 
    <pre>
     <code class="language-graphql">
-    {
-      "data": {
-        "customer": {
-          "requisition_lists": {
-            "items": [
-            {
+    &lbrace;
+      "data": &lbrace;
+        "customer": &lbrace;
+          "requisition_lists": &lbrace;
+            "items": &lbrack;
+            &lbrace;
               "uid": "MQ==",
               "name": "Name",
               "description": "Description",
-              "items": {
-                "items": [
-                {
+              "items": &lbrace;
+                "items": &lbrack;
+                &lbrace;
                   "uid": "MQ==",
-                  "product": {
+                  "product": &lbrace;
                     "uid": "MQ==",
                     "name": "Simple 01",
                     "sku": "s00001",
                     "__typename": "SimpleProduct"
-                    },
+                    &rbrace;,
                     "quantity": 1
-                  }
-                  ],
+                  &rbrace;
+                  &rbrack;,
                   "total_pages": 1
-                }
-              }
-              ],
+                &rbrace;
+              &rbrace;
+              &rbrack;,
               "total_count": 1
-            }
-          }
-        }
-      }
+            &rbrace;
+          &rbrace;
+        &rbrace;
+      &rbrace;
       </code>
       </pre>
 
@@ -147,38 +147,38 @@ Der Patch MDVA-44147 behebt das Problem, dass die [!DNL GraphQL]-Anfrage [!UICON
 
    <pre>
     <code class="language-graphql">
-    query {
-      customer {
+    query &lbrace;
+      customer &lbrace;
         requisition_lists(
           pageSize: 20,
-          filter: {
-            uids: {
+          filter: &lbrace;
+            uids: &lbrace;
               eq: "MQ=="
-            }
-          }
-          ) {
-            items {
+            &rbrace;
+          &rbrace;
+          ) &lbrace;
+            items &lbrace;
               uid
               name
               description
-              items(pageSize: 20) {
-                items {
+              items(pageSize: 20) &lbrace;
+                items &lbrace;
                   uid
-                  product {
+                  product &lbrace;
                     uid
                     name
                     sku
                     __typename
-                  }
+                  &rbrace;
                   quantity
-                }
+                &rbrace;
                 total_pages
-              }
-            }
+              &rbrace;
+            &rbrace;
             total_count
-          }
-        }
-      }
+          &rbrace;
+        &rbrace;
+      &rbrace;
       </code>
       </pre>
 

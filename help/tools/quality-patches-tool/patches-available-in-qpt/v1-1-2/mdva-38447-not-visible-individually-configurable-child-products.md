@@ -76,30 +76,30 @@ B2B-Module müssen installiert werden.
   $search: Zeichenfolge
   $pageSize: Int!
   $currentPage: int!
-) {
+) &lbrace;
   PRODUCT(
     Filter: $filter
     sort: $sort
     Suche: $search
     pageSize: $pageSize
     currentPage: $currentPage
-  ) {
+  ) &lbrace;
     total_count
-    page_info {
+    page_info &lbrace;
       total_pages
       current_page
       page_size
-    }
-    items {
+    &rbrace;
+    items &lbrace;
       name
       SKU
-    }
-  }
-}</pre>
+    &rbrace;
+  &rbrace;
+&rbrace;</pre>
 
 Variablen:
 
-<pre>{„filter“:{„user_group“:{„eq“:“""}},„search“:„config-100“,„sort“:{},„pageSize“:200,„currentPage“:1}
+<pre>{„filter“:{„user_group“:{„eq“:“""}&#x200B;},„search“:„config-100“,„sort“:{},„pageSize“:200,„currentPage“:1}
 </pre>
 
 <u>Erwartete Ergebnisse</u>:

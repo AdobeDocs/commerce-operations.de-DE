@@ -28,9 +28,9 @@ workflow-type: tm+mt
 source-wordcount: '302'
 ht-degree: 0%
 ---
-# ACSD-47444: _[!UICONTROL Trying to access array offset on value of type bool]_Fehler beim Zugriff auf bestimmte nicht vorhandene Kategoriepfade für bekannte Produkte in PHP 7.4
+# ACSD-47444: _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;Fehler beim Zugriff auf bestimmte nicht vorhandene Kategoriepfade für bekannte Produkte in PHP 7.4
 
-Der Patch ACSD-47444 löst das Problem, dass beim Zugriff auf bestimmte nicht vorhandene Kategoriepfade für bekannte Produkte in PHP 7.4 der Fehler _[!UICONTROL Trying to access array offset on value of type bool]_angezeigt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 installiert ist.
+Der Patch ACSD-47444 löst das Problem, dass beim Zugriff auf bestimmte nicht vorhandene Kategoriepfade für bekannte Produkte in PHP 7.4 der Fehler _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;angezeigt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 installiert ist.
 
 ## Betroffene Produkte und Versionen
 
@@ -44,7 +44,7 @@ Der Patch ACSD-47444 löst das Problem, dass beim Zugriff auf bestimmte nicht vo
 
 ## Problem
 
-Es tritt folgender Fehler auf: _[!UICONTROL Trying to access array offset on value of type bool]_beim Zugriff auf bestimmte nicht vorhandene Kategoriepfade für bekannte Produkte, in PHP 7.4.
+Es tritt folgender Fehler auf: _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;beim Zugriff auf bestimmte nicht vorhandene Kategoriepfade für bekannte Produkte, in PHP 7.4.
 
 <u>Voraussetzungen</u>:
 

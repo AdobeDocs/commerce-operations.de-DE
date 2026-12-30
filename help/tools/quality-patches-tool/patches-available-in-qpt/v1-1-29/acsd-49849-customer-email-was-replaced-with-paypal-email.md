@@ -59,7 +59,7 @@ Die E-Mail-Adresse eines Kunden wird durch eine [!DNL PayPal's]-E-Mail ersetzt, 
 1. Wechseln Sie zu **[!UICONTROL Catalog]** > **[!UICONTROL Products]** und erstellen Sie ein einfaches Produkt.
 1. Schließen Sie den Gast-Checkout mit GraphQL ab. Weitere Informationen finden Sie im Tutorial zum [Checkout für GraphQL](https://developer.adobe.com/commerce/webapi/graphql/tutorials/checkout/) in der Entwicklerdokumentation für Adobe Commerce.
 1. Verwenden Sie [!DNL PayPal Express] als Zahlungsmethode.
-1. Beachten Sie die E-Mail, die Sie in dem Schritt verwendet haben, in dem Sie [ Ihre E-Mail für den Warenkorb eingerichtet haben](https://developer.adobe.com/commerce/webapi/graphql/tutorials/checkout/set-email-address/), in der Entwicklerdokumentation von Adobe Commerce.
+1. Beachten Sie die E-Mail, die Sie in dem Schritt verwendet haben, in dem Sie [&#x200B; Ihre E-Mail für den Warenkorb eingerichtet haben](https://developer.adobe.com/commerce/webapi/graphql/tutorials/checkout/set-email-address/), in der Entwicklerdokumentation von Adobe Commerce.
 1. Nachdem die Bestellung aufgegeben wurde, wenden Sie sich an den Adobe Commerce-Administrator und überprüfen Sie die E-Mail in der erstellten Bestellung.
 
 <u>Erwartete Ergebnisse</u>:
