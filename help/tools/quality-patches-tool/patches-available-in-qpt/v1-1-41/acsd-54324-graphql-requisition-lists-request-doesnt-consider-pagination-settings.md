@@ -28,18 +28,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '394'
 ht-degree: 0%
 ---
-# ACSD-54324: Die GraphQL-`requisition_lists` berücksichtigt keine Paginierungseinstellungen
+# ACSD-54324: GraphQL-`requisition_lists`-Anfrage berücksichtigt keine Paginierungseinstellungen
 
-Mit dem Patch „ACSD-54324“ wird das Problem behoben, dass die GraphQL-`requisition_lists`-Anfrage die Paginierungseinstellungen nicht berücksichtigt und alle Ergebnisse zurückgibt. Dieser Patch ist verfügbar, wenn [!DNL Quality Patches Tool (QPT)] 1.1.41 installiert ist. Die Patch-ID ist ACSD-54324. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
+Der Patch „ACSD-54324“ behebt das Problem, dass die GraphQL `requisition_lists`-Anfrage die Paginierungseinstellungen nicht berücksichtigt und alle Ergebnisse zurückgibt. Dieser Patch ist verfügbar, wenn [!DNL Quality Patches Tool (QPT)] 1.1.41 installiert ist. Die Patch-ID ist ACSD-54324. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6
 
@@ -47,21 +48,19 @@ Mit dem Patch „ACSD-54324“ wird das Problem behoben, dass die GraphQL-`requi
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5 - 2.4.6-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Die GraphQL `requisition_lists`-Anfrage berücksichtigt keine Paginierungseinstellungen und gibt alle Ergebnisse zurück.
+Die GraphQL-`requisition_lists`-Anfrage berücksichtigt keine Paginierungseinstellungen und gibt alle Ergebnisse zurück.
 
 <u>Schritte zur Reproduktion</u>:
 
 1. Melden Sie sich bei Admin an und navigieren Sie zu **[!UICONTROL Admin]** > **[!UICONTROL Store]** > **[!UICONTROL Configuration]** > **[!UICONTROL General]** > **[!UICONTROL B2B Features]**.
 
-   * Setzen Sie *[!UICONTROL Enable Requisition List]* auf *Ja*.
+   * *[!UICONTROL Enable Requisition List]* auf *Ja* setzen.
 
-1. Melden Sie sich beim Frontend an und gehen Sie über das obere Menü oder über **[!UICONTROL My Account]** zu **[!UICONTROL My Requisition Lists]** und erstellen Sie mehrere Anforderungen (Beispiel: 7).
+1. Melden Sie sich beim Frontend an, wechseln Sie vom oberen Menü oder von **[!UICONTROL My Account]** zu **[!UICONTROL My Requisition Lists]** und erstellen Sie mehrere Anforderungen (Beispiel: 7).
 1. Nachdem Sie ein Kunden-Token generiert haben, führen Sie die folgende GraphQL-`requisition_lists`-Abfrage für den Kunden aus.
 
    * Stellen Sie sicher, dass die Seitengröße kleiner ist als die Gesamtzahl der von Ihnen erstellten Anforderungslisten (Beispiel: 4)
@@ -79,32 +78,32 @@ Die GraphQL `requisition_lists`-Anfrage berücksichtigt keine Paginierungseinste
    }
    ```
 
-1. Beachten Sie, dass der Wert des `total_count` Felds 7 anzeigt, obwohl es 4 anzeigen sollte.
+1. Beachten Sie, dass der Wert des Felds `total_count` 7 anzeigt, obwohl er 4 anzeigen sollte.
 
-   Die Anzahl der Elemente zeigt auch 7 an, wenn es mit der *Seitengröße* übereinstimmen sollte.
+   Die Anzahl der Elemente zeigt auch 7 an, wenn sie mit der *Seitengröße* übereinstimmen sollte.
 
 <u>Erwartete Ergebnisse</u>:
 
-* Die als *Seitengröße“ aufgelistete* wird unter `total_count` zurückgegeben und nicht die Gesamtzahl der Datensätze.
+* Die als *Seitengröße* aufgelistete Zahl wird unter `total_count` zurückgegeben und nicht die Gesamtzahl der Datensätze.
 * Die Anzahl der Elemente entspricht der *Seitengröße*.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Die Gesamtzahl der Datensätze wird unter `total_count` zurückgegeben, auch wenn *Seitengröße* angegeben wird.
+Die Gesamtzahl der Datensätze wird unter `total_count` zurückgegeben, selbst wenn *Seitengröße* angegeben ist.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

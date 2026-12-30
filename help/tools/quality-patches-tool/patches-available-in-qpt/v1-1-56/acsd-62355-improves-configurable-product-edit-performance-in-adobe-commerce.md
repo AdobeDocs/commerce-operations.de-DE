@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '503'
 ht-degree: 0%
 ---
 # ACSD-62355: Verbessert die konfigurierbare Leistung bei der Produktbearbeitung in Adobe Commerce
@@ -33,7 +34,7 @@ Mit dem Patch ACSD-62355 wird das Problem langsamer Ladezeiten und hoher Speiche
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p1
 
@@ -41,9 +42,7 @@ Mit dem Patch ACSD-62355 wird das Problem langsamer Ladezeiten und hoher Speiche
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -51,7 +50,7 @@ Das Laden der konfigurierbaren Produktbearbeitungsseite dauert lange, wenn das k
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Erstellen Sie im Standardattributsatz neun neue Attribute, von denen jedes [!UICONTROL Filterable] ist und [!UICONTROL Scope]: [!UICONTROL Global] aufweist.
+1. Erstellen Sie neun neue Attribute im Standardattribut. Jedes ist [!UICONTROL Filterable] und hat [!UICONTROL Scope]: [!UICONTROL Global].
    * Attribut 1: 50 Optionen
    * Attribut 2: 20 Optionen
    * Attribut 3: 10 Optionen
@@ -74,7 +73,7 @@ Das Laden der konfigurierbaren Produktbearbeitungsseite dauert lange, wenn das k
      * Verwenden Sie die letzte Option aus Attribut 1 und die erste Option aus Attribute 2 bis 9.
      * Dies führt zu einem konfigurierbaren Produkt und einem untergeordneten Produkt.
 1. Wechseln Sie zur Registerkarte **[!UICONTROL Configurations]** des konfigurierbaren Produkts.
-1. Klicken Sie auf Manuell **[!UICONTROL Add Products]** und beginnen Sie mit dem Hinzufügen der zuvor erstellten einfachen Produkte einzeln.
+1. Klicken Sie auf **[!UICONTROL Add Products]** manuell und beginnen Sie, die zuvor erstellten einfachen Produkte einzeln hinzuzufügen.
 1. Speichern Sie die Änderungen nach jedem Hinzufügen.
 1. Beachten Sie beim Hinzufügen von Produkten die Ladezeit der Seite „Konfigurierbares Produkt bearbeiten“.
 1. Nach dem Hinzufügen von 7 Produkten sollten Sie einen deutlichen Anstieg des RAM-Verbrauchs und der Seitenladezeit feststellen
@@ -91,11 +90,11 @@ Das Bearbeiten des konfigurierbaren Produkts dauert lange, bis es geladen wird, 
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

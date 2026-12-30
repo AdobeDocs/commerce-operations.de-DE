@@ -1,6 +1,6 @@
 ---
-title: 'ACSD-44938: VAT_ID kann in [!DNL GraphQL] Anfrage für Gastbenutzer nicht angewendet werden'
-description: Der Patch ACSD-44938 behebt das Problem, dass „VAT_ID“ in einer [!DNL GraphQL]-Anfrage für einen Gastbenutzer nicht angewendet werden kann. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.18 installiert ist. Die Patch-ID ist ACSD-44938. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
+title: 'ACSD-44938: VAT_ID kann in [!DNL GraphQL]-Anfrage für Gastbenutzer nicht angewendet werden'
+description: Der Patch „ACSD-44938“ behebt das Problem, dass „VAT_ID“ in einer [!DNL GraphQL]-Anfrage für einen Gastbenutzer nicht angewendet werden kann. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.18 installiert ist. Die Patch-ID ist ACSD-44938. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
 feature: Admin Workspace, GraphQL
 role: Admin
 exl-id: 62d36c27-545a-4c32-be69-a92e4b3ca2ca
@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '385'
 ht-degree: 0%
 ---
-# ACSD-44938: VAT_ID kann in [!DNL GraphQL] Anfrage für Gastbenutzer nicht angewendet werden
+# ACSD-44938: VAT_ID kann in [!DNL GraphQL]-Anfrage für Gastbenutzer nicht angewendet werden
 
-Mit dem Patch ACSD-44938 wird das Problem behoben, dass die `VAT_ID` in einer [!DNL GraphQL]-Anfrage für einen Gastbenutzer nicht angewendet werden kann. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.18 installiert ist. Die Patch-ID ist ACSD-44938. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
+Der Patch „ACSD-44938“ behebt das Problem, dass `VAT_ID` in einer [!DNL GraphQL]-Anfrage für einen Gastbenutzer nicht angewendet werden kann. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.18 installiert ist. Die Patch-ID ist ACSD-44938. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.6 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.2
 
@@ -43,22 +44,20 @@ Mit dem Patch ACSD-44938 wird das Problem behoben, dass die `VAT_ID` in einer [!
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.0 - 2.4.3-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen Versionen des Quality Patches Tool auf andere Versionen anwendbar werden. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-`VAT_ID` kann nicht auf eine [!DNL GraphQL] für einen Gastbenutzer angewendet werden.
+`VAT_ID` kann nicht auf eine [!DNL GraphQL]-Anfrage für einen Gastbenutzer angewendet werden.
 
 <u>Schritte zur Reproduktion</u>:
 
 1. Befolgen Sie die Schritte, die im [[!DNL GraphQL] Tutorial](https://developer.adobe.com/commerce/webapi/graphql/tutorials/checkout/) in unserer Entwicklerdokumentation erwähnt werden, um einen Gästekarton zu erstellen.
-1. Versuchen Sie, mithilfe von [!DNL GraphQL] `VAT_ID` für den Gastbenutzer anzuwenden.
+1. Versuchen Sie, `VAT_ID` für den Gastbenutzer mithilfe von [!DNL GraphQL] zu übernehmen.
 
 <u>Erwartete Ergebnisse</u>:
 
-`VAT_ID` kann auf dieselbe Weise angewendet werden wie für einen registrierten Kunden. Siehe [`createCustomerAddress` Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/create-address/)-Artikel in unserer Entwicklerdokumentation.
+`VAT_ID` kann auf dieselbe Weise angewendet werden wie für einen registrierten Kunden. Siehe den Artikel zur [`createCustomerAddress`-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/create-address/) in unserer Entwicklerdokumentation.
 
 <u>Tatsächliche Ergebnisse</u>:
 
@@ -68,14 +67,14 @@ Mit dem Patch ACSD-44938 wird das Problem behoben, dass die `VAT_ID` in einer [!
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
-Weitere Informationen zum [!DNL Quality Patches Tool] finden Sie unter:
+Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [Quality Patches Tool veröffentlicht: ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
-* [Überprüfen Sie im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch &#x200B;](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) Quality Patches Tool verfügbar ist.
+* [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

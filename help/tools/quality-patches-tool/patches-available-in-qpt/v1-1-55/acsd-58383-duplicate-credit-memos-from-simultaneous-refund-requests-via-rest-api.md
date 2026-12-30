@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-58383: Doppelte Gutschriften von gleichzeitigen Erstattungsanträgen über [!DNL REST API]'
-description: Wenden Sie den ACSD-58383 Patch an, um das Problem in Adobe Commerce zu beheben, bei dem die Ausgabe einer Rückerstattung über die [!DNL REST API] mit zwei identischen Anfragen, die gleichzeitig ausgeführt werden, doppelte Gutschriften erzeugt.
+description: Wenden Sie den Patch „ACSD-58383“ an, um das Adobe Commerce-Problem zu beheben, bei dem die Ausstellung einer Rückerstattung über die [!DNL REST API] mit zwei identischen Anfragen, die gleichzeitig ausgeführt werden, zu doppelten Gutschriften führt.
 feature: REST, Payments, Returns
 role: Admin, Developer
 exl-id: 962970d5-22e7-4bdc-afa0-70e1fa21ecec
@@ -26,20 +26,21 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '298'
 ht-degree: 0%
 ---
 # ACSD-58383: Doppelte Gutschriften von gleichzeitigen Erstattungsanträgen über [!DNL REST API]
 
-Mit dem Patch ACSD-58383 wird das Problem behoben, dass die Ausstellung einer Rückerstattung über die [!DNL REST API] mit zwei identischen Anfragen, die gleichzeitig ausgeführt werden, zu doppelten Gutschriften führt.
+Der Patch „ACSD-58383“ behebt das Problem, dass die Ausgabe einer Rückerstattung über die [!DNL REST API] mit zwei identischen Anfragen, die gleichzeitig ausgeführt werden, zu doppelten Gutschriften führt.
 
 Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.55 installiert ist. Die Patch-ID ist ACSD-58383. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6
 
@@ -48,9 +49,7 @@ Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p3
 
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -58,12 +57,12 @@ Doppelte Gutschriften resultieren aus zwei gleichzeitig erstellten Rückerstattu
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Konfigurieren Sie [!DNL Paypal Express] in der Commerce-[!UICONTROL Admin].
-1. Legen Sie die Zahlungsaktion auf &quot;*&quot;*.
-1. Konfigurieren Sie die [!DNL PayPal]-IPN (Instant Payment Notification) auf der [!DNL PayPal] Sandbox-Website.
+1. [!DNL Paypal Express] in der Commerce [!UICONTROL Admin] konfigurieren.
+1. Legen Sie die Zahlungsaktion auf *Verkauf* fest.
+1. Konfigurieren Sie die [!DNL PayPal] IPN (Instant Payment Notification) auf der [!DNL PayPal] Sandbox-Website.
 1. Problem-Rückerstattung auf der [!DNL PayPal] Sandbox-Website.
-1. Emulieren Sie eine IPN-Nachricht aus [!DNL PayPal] mithilfe von Entwickler-Tools. IPN muss eine Gutschrift erstellen.
-1. Erstellen Sie eine zweite Gutschrift mithilfe eines [!DNL API].
+1. IPN-Nachricht von [!DNL PayPal] mit Entwickler-Tools emulieren. IPN muss eine Gutschrift erstellen.
+1. Erstellen Sie eine zweite Gutschrift mit einem [!DNL API]-Aufruf.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -78,12 +77,12 @@ Für denselben Artikel werden zwei Gutschriften erstellt.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

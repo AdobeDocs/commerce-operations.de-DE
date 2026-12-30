@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-43348: GraphQL-Anfrage für Geschenkkarte zeigt Fehler an'
-description: Der Patch MDVA-43348 behebt das Problem, dass die GraphQL-Anfrage der Geschenkkarte einen Fehler anzeigt, wenn „gift_card_options“ „uid“ enthalten. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.12 installiert ist. Die Patch-ID lautet MDVA-43348. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
+description: Der Patch MDVA-43348 behebt das Problem, dass die GraphQL-Anfrage der Geschenkkarte einen Fehler anzeigt, wenn „gift_card_options“ „uid“ enthalten. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.12 installiert ist. Die Patch-ID lautet MDVA-43348. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
 feature: Gift, GraphQL
 role: Admin
 exl-id: 94cb939a-fad2-4f01-a641-d8d5b656d931
@@ -22,18 +22,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '402'
+source-wordcount: '347'
 ht-degree: 0%
 ---
 # MDVA-43348: GraphQL-Anfrage für Geschenkkarte zeigt Fehler an
 
-Der Patch MDVA-43348 behebt das Problem, dass die GraphQL-Anfrage der Geschenkkarte einen Fehler anzeigt, wenn `gift_card_options` „uid“ enthalten. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.12 installiert ist. Die Patch-ID lautet MDVA-43348. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
+Der Patch MDVA-43348 behebt das Problem, dass die GraphQL-Anfrage der Geschenkkarte einen Fehler anzeigt, wenn `gift_card_options` „uid“ enthält. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.12 installiert ist. Die Patch-ID lautet MDVA-43348. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.2
 
@@ -41,9 +42,7 @@ Der Patch MDVA-43348 behebt das Problem, dass die GraphQL-Anfrage der Geschenkka
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.2 - 2.4.4
 
->[!NOTE]
->
->Der Patch könnte mit neuen Versionen des Quality Patches Tool auf andere Versionen anwendbar werden. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -57,12 +56,12 @@ Die GraphQL-Anfrage für Geschenkkarten zeigt einen Fehler an, wenn die Option f
 
 <pre>
 <code class="language-graphql">
-query getProductOptionsForProductPage_bypassFastly($urlKey: String!) &lbrace;
-  products(filter: { url_key: { eq: $urlKey } }) &lbrace;
-    items &lbrace;
+query getProductOptionsForProductPage_bypassFastly($urlKey: String!) {
+  products(filter: { url_key: { eq: $urlKey } }) {
+    items {
       id
       url_key
-      ... on GiftCardProduct &lbrace;
+      ... on GiftCardProduct {
         allow_open_amount
         open_amount_min
         open_amount_max
@@ -71,15 +70,15 @@ query getProductOptionsForProductPage_bypassFastly($urlKey: String!) &lbrace;
         lifetime
         allow_message
         message_max_length
-        gift_card_options &lbrace;
+        gift_card_options {
           uid
           title
           required
-        &rbrace;
-      &rbrace;
-    &rbrace;
-  &rbrace;
-&rbrace;
+        }
+      }
+    }
+  }
+}
 </code>
 </pre>
 
@@ -93,118 +92,118 @@ Der folgende Fehler tritt bei der Anfrage für Geschenkkartendaten auf:
 
 <pre>
 <code class="language-graphql">
-&lbrace;
-  "errors": &lbrack;
-    &lbrace;
+{
+  "errors": [
+    {
       "debugMessage": "Cannot return null for non-nullable field \"CustomizableFieldOption.uid\".",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 16,
           "column": 1
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "products",
         "items",
         0,
         "gift_card_options",
         0,
         "uid"
-      &rbrack;
-    &rbrace;,
-    &lbrace;
+      ]
+    },
+    {
       "debugMessage": "Cannot return null for non-nullable field \"CustomizableFieldOption.uid\".",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 16,
           "column": 1
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "products",
         "items",
         0,
         "gift_card_options",
         1,
         "uid"
-      &rbrack;
-    &rbrace;,
-    &lbrace;
+      ]
+    },
+    {
       "debugMessage": "Cannot return null for non-nullable field \"CustomizableFieldOption.uid\".",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 16,
           "column": 1
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "products",
         "items",
         0,
         "gift_card_options",
         2,
         "uid"
-      &rbrack;
-    &rbrace;,
-    &lbrace;
+      ]
+    },
+    {
       "debugMessage": "Cannot return null for non-nullable field \"CustomizableFieldOption.uid\".",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 16,
           "column": 1
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "products",
         "items",
         0,
         "gift_card_options",
         3,
         "uid"
-      &rbrack;
-    &rbrace;,
-    &lbrace;
+      ]
+    },
+    {
       "debugMessage": "Cannot return null for non-nullable field \"CustomizableFieldOption.uid\".",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 16,
           "column": 1
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "products",
         "items",
         0,
         "gift_card_options",
         4,
         "uid"
-      &rbrack;
-    &rbrace;
-  &rbrack;,
-  "data": &lbrace;
-    "products": &lbrace;
-      "items": &lbrack;
-        &lbrace;
+      ]
+    }
+  ],
+  "data": {
+    "products": {
+      "items": [
+        {
           "id": 2,
           "url_key": "gitf-card",
           "allow_open_amount": false,
@@ -215,18 +214,18 @@ Der folgende Fehler tritt bei der Anfrage für Geschenkkartendaten auf:
           "lifetime": 0,
           "allow_message": true,
           "message_max_length": 255,
-          "gift_card_options": &lbrack;
+          "gift_card_options": [
             null,
             null,
             null,
             null,
             null
-          &rbrack;
-        &rbrace;
-      &rbrack;
-    &rbrace;
-  &rbrace;
-&rbrace;
+          ]
+        }
+      ]
+    }
+  }
+}
 </code>
 </pre>
 
@@ -234,14 +233,14 @@ Der folgende Fehler tritt bei der Anfrage für Geschenkkartendaten auf:
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zum Quality Patches Tool finden Sie unter:
 
-* [Quality Patches Tool veröffentlicht: ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
-* [Überprüfen Sie im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch &#x200B;](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) Quality Patches Tool verfügbar ist.
+* [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

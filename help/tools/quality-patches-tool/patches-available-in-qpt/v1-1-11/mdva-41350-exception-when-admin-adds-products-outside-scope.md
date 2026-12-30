@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-41350: Ausnahme, wenn Admin Produkte außerhalb ihres Zugriffs hinzufügt'
-description: Mit dem Patch MDVA-41350 wird das Problem behoben, dass ein Ausnahmefehler anstelle einer Benachrichtigung mit eingeschränktem Zugriff ausgelöst wird, wenn ein Administrator ein Produkt in der Reihenfolge nach SKU hinzufügt, auf das er keinen Zugriff hat. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.11 installiert ist. Die Patch-ID lautet MDVA-41350. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
+description: Mit dem Patch MDVA-41350 wird das Problem behoben, dass ein Ausnahmefehler anstelle einer Benachrichtigung mit eingeschränktem Zugriff ausgelöst wird, wenn ein Administrator ein Produkt in der Reihenfolge nach SKU hinzufügt, auf das er keinen Zugriff hat. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.11 installiert ist. Die Patch-ID lautet MDVA-41350. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
 feature: Admin Workspace, Products
 role: Admin
 exl-id: 4dc5ee5c-bd93-42e1-9c63-93ffb8e5f21c
@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '500'
+source-wordcount: '445'
 ht-degree: 0%
 ---
 # MDVA-41350: Ausnahme, wenn Admin Produkte außerhalb ihres Zugriffs hinzufügt
@@ -33,7 +34,7 @@ Mit dem Patch MDVA-41350 wird das Problem behoben, dass ein Ausnahmefehler anste
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.3.5-p1
 
@@ -41,9 +42,7 @@ Mit dem Patch MDVA-41350 wird das Problem behoben, dass ein Ausnahmefehler anste
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen Versionen des Quality Patches Tool auf andere Versionen anwendbar werden. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -53,10 +52,10 @@ Wenn ein Admin-Benutzer mit eingeschränktem Zugriff ein Produkt über eine SKU 
 
 1. Melden Sie sich bei Admin als Benutzer an, der nur Zugriff auf eine bestimmte Website hat.
 1. Gehen Sie zu **Verkauf** > **Bestellungen** und klicken Sie auf **Neue Bestellung erstellen**.
-1. Kunden- und Shop-Ansicht auswählen.
-1. Klicken Sie auf **Produkte hinzufügen nach SKU**.
+1. Select ist ein Kunde und eine Shop-Ansicht.
+1. Klicken Sie auf **Produkte nach SKU hinzufügen**.
 1. Suchen Sie nach einer SKU, die keiner Website zugewiesen ist oder der Website, auf die Sie Zugriff haben, nicht zugewiesen ist.
-1. Klicken Sie **Zur Bestellung hinzufügen**.
+1. Klicken Sie auf **Zur Bestellung hinzufügen**.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -70,14 +69,14 @@ Eine Ausnahme tritt auf.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zum Quality Patches Tool finden Sie unter:
 
-* [Quality Patches Tool veröffentlicht: ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
-* [Überprüfen Sie im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch &#x200B;](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) Quality Patches Tool verfügbar ist.
+* [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

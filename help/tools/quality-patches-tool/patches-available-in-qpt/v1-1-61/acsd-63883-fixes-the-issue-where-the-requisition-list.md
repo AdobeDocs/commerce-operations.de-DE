@@ -1,6 +1,6 @@
 ---
-title: 'ACSD-63883: Beheben von falschen „items_count“ in [!DNL GraphQL] Antwort für [!UICONTROL Requisition List]'
-description: Wenden Sie den Patch „ACSD-63883“ an, um das Problem zu beheben, bei dem der [!UICONTROL Requisition List] in der [!DNL GraphQL]-Antwort einen falschen „items_count“ zurückgibt.
+title: 'ACSD-63883: Falsche „items_count“ in der [!DNL GraphQL]-Antwort für [!UICONTROL Requisition List] korrigieren'
+description: Wenden Sie den Patch „ACSD-63883“ an, um das Problem zu beheben, dass [!UICONTROL Requisition List] in der [!DNL GraphQL]-Antwort eine falsche „items_count“ zurückgibt.
 feature: B2B, GraphQL
 role: Admin, Developer
 exl-id: 8946d7fb-558a-4867-a843-a61715416f25
@@ -26,18 +26,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '317'
+source-wordcount: '258'
 ht-degree: 0%
 ---
-# ACSD-63883: Beheben falscher `items_count` in [!DNL GraphQL] Antwort für [!UICONTROL Requisition List]
+# ACSD-63883: Falsches `items_count` in der [!DNL GraphQL]-Antwort für [!UICONTROL Requisition List] korrigieren
 
-Mit dem Patch „ACSD-63883“ wird das Problem behoben, dass der **[!UICONTROL Requisition List]** eine falsche `items_count` in der [!DNL GraphQL] Antwort zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.61 installiert ist. Die Patch-ID ist ACSD-63883. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce B2B 1.5.3 behoben wird.
+Der Patch „ACSD-63883“ behebt das Problem, dass **[!UICONTROL Requisition List]** in der Antwort [!DNL GraphQL] eine falsche `items_count` zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.61 installiert ist. Die Patch-ID ist ACSD-63883. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce B2B 1.5.3 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p3
 
@@ -45,13 +46,11 @@ Mit dem Patch „ACSD-63883“ wird das Problem behoben, dass der **[!UICONTROL 
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Die **[!UICONTROL Requisition List]** gibt eine falsche `items_count` in der [!DNL GraphQL] Antwort zurück.
+**[!UICONTROL Requisition List]** gibt ein falsches `items_count` in der [!DNL GraphQL]-Antwort zurück.
 
 
 <u>Schritte zur Reproduktion</u>:
@@ -60,7 +59,7 @@ Die **[!UICONTROL Requisition List]** gibt eine falsche `items_count` in der [!D
 1. Erstellen Sie einige Produkte.
 1. Kundenkonto erstellen.
 1. Klicken Sie auf **[!UICONTROL Create new Requisition List]**.
-1. Senden Sie die `addProductsToRequisitionList` [!DNL GraphQL] Mutationsanfrage mit einem Produkt, um es der [!UICONTROL Requisition List] hinzuzufügen.
+1. Senden Sie die `addProductsToRequisitionList` [!DNL GraphQL]-Mutationsanfrage mit einem Produkt, um sie [!UICONTROL Requisition List] hinzuzufügen.
 
    ```graphql
    mutation addProductsToRequisitionList(
@@ -77,8 +76,8 @@ Die **[!UICONTROL Requisition List]** gibt eine falsche `items_count` in der [!D
    }
    ```
 
-1. Senden Sie die Anfrage auf `addProductsToRequisitionList` [!DNL GraphQL]-Mutation mit drei anderen Produkten, um sie der [!UICONTROL Requisition List] hinzuzufügen.
-1. Überprüfen Sie die `items_count` in der Antwort.
+1. Senden Sie die `addProductsToRequisitionList` [!DNL GraphQL]-Mutationsanfrage mit drei anderen Produkten, um sie zu [!UICONTROL Requisition List] hinzuzufügen.
+1. Überprüfen Sie `items_count` in der Antwort.
 
 **Erwartete Ergebnisse**:
 
@@ -92,12 +91,12 @@ Die **[!UICONTROL Requisition List]** gibt eine falsche `items_count` in der [!D
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

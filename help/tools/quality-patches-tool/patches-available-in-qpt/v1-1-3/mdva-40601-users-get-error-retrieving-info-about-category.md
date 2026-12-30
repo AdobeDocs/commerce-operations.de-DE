@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-40601: Es können keine Daten über die durch das geplante Update über GraphQL geänderte Kategorie abgerufen werden'
-description: Mit dem Qualitäts-Patch für MDVA-40601 Adobe Commerce wird das Problem behoben, dass Benutzende einen Fehler erhalten, wenn Informationen über Kategorieänderungen durch geplante Updates über GraphQL abgerufen werden. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.3 installiert ist. Die Patch-ID lautet MDVA-40601. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.4 behoben wird.
+description: Mit dem Qualitäts-Patch für MDVA-40601 Adobe Commerce wird das Problem behoben, dass Benutzende einen Fehler erhalten, wenn Informationen über Kategorieänderungen durch geplante Updates über GraphQL abgerufen werden. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.3 installiert ist. Die Patch-ID lautet MDVA-40601. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.4 behoben wird.
 feature: Categories, GraphQL
 role: Admin
 exl-id: c50e9f77-66eb-4c4c-b0b5-b77db84a4a0b
@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '414'
 ht-degree: 0%
 ---
 # MDVA-40601: Es können keine Daten über die durch das geplante Update über GraphQL geänderte Kategorie abgerufen werden
@@ -35,7 +36,7 @@ Mit dem Qualitäts-Patch für MDVA-40601 Adobe Commerce wird das Problem behoben
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.3.3 und 2.4.2
 
@@ -43,9 +44,7 @@ Adobe Commerce (alle Bereitstellungsmethoden) 2.3.3 und 2.4.2
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.3.1 - 2.4.2-p2
 
->[!NOTE]
->
->Der Patch könnte mit neuen Versionen des Quality Patches Tool auf andere Versionen anwendbar werden. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -67,14 +66,14 @@ Benutzende erhalten eine Fehlermeldung, wenn sie versuchen, Informationen über 
 
    <pre>
     <code class="language-graphql">
-    query &lbrace;
-     category(id: 49) &lbrace;
+    query {
+     category(id: 49) {
       name
-      children &lbrace;
+      children {
         name
-       &rbrace;
-     &rbrace;
-   &rbrace;
+       }
+     }
+   }
    </code>
    </pre>
 
@@ -82,18 +81,18 @@ Benutzende erhalten eine Fehlermeldung, wenn sie versuchen, Informationen über 
 
    <pre>
     <code class="language-graphql">
-    &lbrace;
-      "data": &lbrace;
-        "category": &lbrace;
+    {
+      "data": {
+        "category": {
           "name": "Some category",
-          "children": &lbrack;
-            &lbrace;
+          "children": [
+            {
               "name": "Some child category"
-            &rbrace;
-          &rbrack;
-        &rbrace;
-      &rbrace;
-    &rbrace;
+            }
+          ]
+        }
+      }
+    }
     </code>
     </pre>
 
@@ -111,29 +110,29 @@ Es wird die folgende Fehlermeldung angezeigt:
 
 <pre>
 <code class="language-graphql">
-&lbrace;
-  "errors": &lbrack;
-    &lbrace;
+{
+  "errors": [
+    {
       "debugMessage": "uasort() expects parameter 1 to be array, string given",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 2,
           "column": 3
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "category"
-      &rbrack;
-    &rbrace;
-  &rbrack;,
-  "data": &lbrace;
+      ]
+    }
+  ],
+  "data": {
     "category": null
-  &rbrace;
-&rbrace;
+  }
+}
 </code>
 </pre>
 
@@ -141,14 +140,14 @@ Es wird die folgende Fehlermeldung angezeigt:
 
 Verwenden Sie je nach Bereitstellungstyp die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu Qualitäts-Patches für Adobe Commerce finden Sie unter:
 
-* [Quality Patches Tool veröffentlicht: ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
-* [Überprüfen Sie im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch &#x200B;](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) Quality Patches Tool verfügbar ist.
+* [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie im Abschnitt [Patches in QPT](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de).
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie im Abschnitt [Patches, die in QPT](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) verfügbar sind.

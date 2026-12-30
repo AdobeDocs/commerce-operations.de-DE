@@ -28,18 +28,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 6%
+source-wordcount: '319'
+ht-degree: 7%
 ---
-# ACSD-49370: Das Produktattribut hat `FilterMatchTypeInput` Typ im GraphQL-Schema
+# ACSD-49370: Das Produktattribut hat den Typ `FilterMatchTypeInput` im GraphQL-Schema
 
-Mit dem Patch ACSD-49370 wird das Problem behoben, dass das Produktattribut im GraphQL-Schema einen `FilterMatchTypeInput` aufweist. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.28 installiert ist. Die Patch-ID ist ACSD-49370. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
+Mit dem Patch „ACSD-49370“ wird das Problem behoben, dass das Produktattribut im GraphQL-Schema einen Typ `FilterMatchTypeInput` aufweist. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.28 installiert ist. Die Patch-ID ist ACSD-49370. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3-p1
 
@@ -47,47 +48,45 @@ Mit dem Patch ACSD-49370 wird das Problem behoben, dass das Produktattribut im G
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Das Produktattribut hat im GraphQL-Schema einen `FilterMatchTypeInput`.
+Das Produktattribut im GraphQL-Schema hat einen Typ `FilterMatchTypeInput`.
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Erstellen *Produktattributs* Datum und Uhrzeit“.
+1. *Datum und Uhrzeit* des Produktattributs erstellen.
 
    * [!UICONTROL Type]: [!UICONTROL DateTime]
    * [!UICONTROL Default Label]: [!UICONTROL Date Time]
    * [!UICONTROL Use in Search]: [!UICONTROL Yes]
    * [!UICONTROL Visible in Advanced Search]: [!UICONTROL Yes]
 
-1. Fragen Sie in der *GQL API*-Dokumentation nach der `ProductAttributeFilterInput` ab.
+1. Abfrage der *GQL-API*-Dokumentation nach der `ProductAttributeFilterInput`-Typdefinition.
 1. Beobachten Sie den Eingabetyp für das erstellte Attribut.
 
 <u>Erwartete Ergebnisse</u>:
 
-Das *Datum/Uhrzeit*-Attribut zeigt den `FilterRangeTypeInput` des Filtereingabetyps an.
+Das Attribut *Datum/Uhrzeit* zeigt den Filtereingabetyp `FilterRangeTypeInput` an.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Das *Datum/Uhrzeit*-Attribut zeigt den `FilterMatchInputType` des Filtereingabetyps an.
+Das Attribut *Datum/Uhrzeit* zeigt den Filtereingabetyp `FilterMatchInputType` an.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

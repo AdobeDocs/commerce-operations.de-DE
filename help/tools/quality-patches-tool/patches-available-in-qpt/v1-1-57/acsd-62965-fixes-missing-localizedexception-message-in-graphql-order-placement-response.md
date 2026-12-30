@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '372'
+source-wordcount: '313'
 ht-degree: 0%
 ---
-# ACSD-62965: Behebt `LocalizedException` fehlende Nachricht in der GraphQL-Antwort zur Bestellplatzierung
+# ACSD-62965: Fehlerbehebungen für fehlende `LocalizedException`-Nachricht in der Antwort auf die GraphQL-Bestellplatzierung
 
-Mit dem Patch ACSD-62965 wird das Problem behoben, dass die `LocalizedException` während der Bestellplatzierung nicht in der GraphQL-Antwort enthalten war. Dieser Patch ist ab dem [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.57 verfügbar. Die Patch-ID ist ACSD-62965. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Mit dem Patch „ACSD-62965“ wird das Problem behoben, dass die Nachricht `LocalizedException` bei der Auftragserteilung nicht in der GraphQL-Antwort enthalten war. Dieser Patch ist ab dem [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.57 verfügbar. Die Patch-ID ist ACSD-62965. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7
 
@@ -43,19 +44,17 @@ Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7
 
 Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Die GraphQL-Antwort für die Bestellplatzierung enthält keine `LocalizedException`, was zu unzureichenden Fehlerdetails für das Debugging führt.
+Die GraphQL-Antwort für die Bestellplatzierung enthält keine `LocalizedException`-Nachricht, was zu unzureichenden Fehlerdetails für das Debugging führt.
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Installieren Sie eine neue **[!DNL Adobe Commerce]**.
+1. Eine neue **[!DNL Adobe Commerce]**-Instanz installieren.
 1. Fügen Sie ein Produkt zum Warenkorb hinzu und fahren Sie mit dem Schritt Bestellplatzierung fort.
-1. Fügen Sie in `app/code/Magento/QuoteGraphQl/Model/Resolver/PlaceOrder.php` eine `LocalizedException` zu `Magento\Framework\Exception\LocalizedException` hinzu.
+1. Fügen Sie `LocalizedException` zu `Magento\Framework\Exception\LocalizedException` in `app/code/Magento/QuoteGraphQl/Model/Resolver/PlaceOrder.php` hinzu.
 1. Fügen Sie die Ausnahme nach der folgenden Zeile ein:
 
    ```shell
@@ -81,7 +80,7 @@ Die GraphQL-Antwort für die Bestellplatzierung enthält keine `LocalizedExcepti
    ```
 
 1. Beobachten Sie die Antwort:
-   1. Die Antwort enthält nicht die `LocalizedException`.
+   1. Die Antwort enthält nicht die Nachricht `LocalizedException`.
    1. Beispiel für die falsche Antwort:
 
       ```json
@@ -96,21 +95,21 @@ Die GraphQL-Antwort für die Bestellplatzierung enthält keine `LocalizedExcepti
 
 <u>Erwartete Ergebnisse</u>:
 
-Wenn ein `LocalizedException` auftritt, sollte die Ausnahmemeldung in die GraphQL-Antwort zur Bestellplatzierung aufgenommen werden, um die Fehlerbehandlung zu verbessern.
+Wenn `LocalizedException` auftritt, sollte die Ausnahmemeldung in die GraphQL-Antwort zur Bestellplatzierung aufgenommen werden, um die Fehlerbehandlung zu verbessern.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Wenn ein `LocalizedException` auftritt, wird die Ausnahmemeldung nicht in die GraphQL-Antwort zur Bestellplatzierung aufgenommen.
+Wenn `LocalizedException` auftritt, wird die Ausnahmemeldung nicht in die Antwort von GraphQL zur Bestellplatzierung aufgenommen.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

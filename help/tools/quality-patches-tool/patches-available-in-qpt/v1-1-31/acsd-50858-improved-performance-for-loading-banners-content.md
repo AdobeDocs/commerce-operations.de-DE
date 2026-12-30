@@ -17,18 +17,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 # ACSD-50858: Verbesserte Leistung beim Laden des Bannerinhalts
 
-Der Patch ACSD-50858 behebt ein Leistungsproblem des Banners auf der Warenkorb-/Kaufbestätigungsseite: *Übermäßige DB-Abfragen und verlängerte Seitenladezeit*. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.31 installiert ist. Die Patch-ID ist ACSD-50858. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
+Der Patch „ACSD-50858“ behebt ein Bannerleistungsproblem auf der Warenkorb-/Kaufbestätigungsseite: *Übermäßige DB-Abfragen und verlängerte Seitenladezeit*. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.31 installiert ist. Die Patch-ID ist ACSD-50858. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5-p1
 
@@ -36,13 +37,11 @@ Der Patch ACSD-50858 behebt ein Leistungsproblem des Banners auf der Warenkorb-/
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.6
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Die Bannerleistung auf der Warenkorb-/Kassenseite ist aufgrund von (*DB-Abfragen und verlängerter Seitenladezeit)*.
+Die Bannerleistung auf der Warenkorb-/Kassenseite ist aufgrund *übermäßiger DB-Abfragen und verlängerter Seitenladezeit* beeinträchtigt.
 
 Dieses Problem wurde behoben, indem die Art und Weise, wie Bannerinhalte geladen werden, überarbeitet wurde, wodurch die Anzahl der DB-Abfragen um 99,99 % und die Seitenladezeit um ~99 % reduziert wurde.
 
@@ -51,14 +50,14 @@ Dieses Problem wurde behoben, indem die Art und Weise, wie Bannerinhalte geladen
 1. Melden Sie sich bei Admin an und erstellen Sie ein einfaches Produkt.
 1. Erstellen Sie einen Kunden entweder über Admin oder das Frontend und fügen Sie eine Versandadresse hinzu.
 1. Verschieben Sie banners.php in den Ordner `magento_root/pub/`.
-1. Erzeugen Sie Banner mit dem Befehl `php pub/banners.php` . Es wird 10.000 einfache Banner und 1.000 Banner mit Verkaufsregeln generieren.
+1. Erstellen Sie Banner mit dem Befehl `php pub/banners.php`. Es wird 10.000 einfache Banner und 1.000 Banner mit Verkaufsregeln generieren.
 1. Melden Sie sich bei dem zuvor im Frontend erstellten Kunden an.
 1. Fügen Sie das zuvor erstellte Produkt zum Warenkorb hinzu.
 1. Navigieren Sie zur Kasse (Kasse/Warenkorb).
-1. Überwachen Sie die Ladezeit der `banner/ajax/load`:
+1. Ladezeit der `banner/ajax/load`-Anfrage überwachen:
 
    * Ohne `bin/magento dev:query-log:enable`
-   * Mit `bin/magento dev:query-log:enable`
+   * mit `bin/magento dev:query-log:enable`
 
      ```shell
      grep 'magento_banner_content' var/debug/db.log  | wc -l
@@ -66,18 +65,18 @@ Dieses Problem wurde behoben, indem die Art und Weise, wie Bannerinhalte geladen
 
 <u>Erwartete Ergebnisse</u>:
 
-Verringern der Anzahl von DB-Abfragen für die Ladezeit von `magento_banner_content` und Warenkorb-/Kaufbestätigungsseite.
+Verringerte Anzahl von DB-Abfragen für die Ladezeit von `magento_banner_content` und Warenkorb-/Kaufbestätigungsseite.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Erhöhung der Anzahl der DB-Abfragen für die Ladezeit von `magento_banner_content` und Warenkorb-/Kaufbestätigungsseiten.
+Erhöhung der Anzahl der DB-Abfragen für die Ladezeit von `magento_banner_content` und Warenkorb-/Kaufbestätigungsseite.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Weitere Informationen
 
@@ -145,8 +144,8 @@ for ($i = 0; $i < 1000; $i++) {
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

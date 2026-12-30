@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '435'
+source-wordcount: '376'
 ht-degree: 0%
 ---
 # ACSD-49286: Produkt zweimal in den Warenkorb gelegt, wenn mehrere Produkt-Widgets vorhanden sind
@@ -37,7 +38,7 @@ Mit dem Patch ACSD-49286 wird das Problem behoben, dass das Produkt zweimal in d
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.5-p1
 
@@ -45,9 +46,7 @@ Mit dem Patch ACSD-49286 wird das Problem behoben, dass das Produkt zweimal in d
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3 - 2.4.6
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -56,17 +55,17 @@ Produkt wird zweimal zum Warenkorb hinzugefügt, wenn mehrere Produkt-Widgets au
 <u>Schritte zur Reproduktion</u>:
 
 1. Melden Sie sich bei Admin an und gehen Sie zu **[!UICONTROL Admin]** > **[!UICONTROL Content]** > **[!UICONTROL Page]** > **[!UICONTROL Home Page]**
-1. Klicken Sie im Abschnitt Inhalt auf **[!UICONTROL Edit]** mithilfe von [!DNL Page Builder].
-1. Fügen Sie zwei Zeilenelemente zu **[!UICONTROL Content]** hinzu.
+1. Klicken Sie im Abschnitt Inhalt auf **[!UICONTROL Edit]** mit [!DNL Page Builder].
+1. Fügen Sie **[!UICONTROL Content]** zwei Zeilenelemente hinzu.
 1. Fügen Sie Produkte in beide Zeilenelemente hinzu.
 1. Legen Sie in der ersten Zeile das Erscheinungsbild des Produkts auf [!UICONTROL Product Grid] fest und wählen Sie eine anzuzeigende Kategorie aus.
 1. Legen Sie in der zweiten Zeile das Erscheinungsbild des Produkts auf [!UICONTROL Product Carousel] fest und wählen Sie eine andere anzuzeigende Kategorie aus.
-1. Gehen Sie zur Storefront-**[!UICONTROL Home Page]** und fügen Sie ein Produkt aus dem Produktraster hinzu.
+1. Gehen Sie zur Storefront **[!UICONTROL Home Page]** und fügen Sie ein Produkt aus dem Produktraster hinzu.
 1. Ein weiteres Produkt aus [!UICONTROL Product Carousel] hinzufügen.
 
 <u>Erwartete Ergebnisse</u>:
 
-Die Produktmenge sollte sich nicht verdoppeln, nachdem ein Produkt aus [!UICONTROL Product Grid] zum Warenkorb hinzugefügt wurde.
+Die Produktmenge sollte sich nicht verdoppeln, nachdem ein Produkt von [!UICONTROL Product Grid] zum Warenkorb hinzugefügt wurde.
 
 <u>Tatsächliche Ergebnisse</u>:
 
@@ -76,15 +75,15 @@ Die Produktmenge verdoppelt sich, nachdem ein Produkt aus [!UICONTROL Product Gr
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur. 
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur. 
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

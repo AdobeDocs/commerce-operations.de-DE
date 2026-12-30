@@ -1,6 +1,6 @@
 ---
-title: 'MDVA-44147: [!DNL GraphQL] Anfrage gibt [!UICONTROL Requisition Lists] nicht zurück'
-description: Der Patch MDVA-44147 behebt das Problem, dass [!DNL GraphQL] Anfrage nicht [!UICONTROL Requisition Lists] zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.14 installiert ist. Die Patch-ID lautet MDVA-44147. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
+title: 'MDVA-44147: [!DNL GraphQL]-Anfrage gibt [!UICONTROL Requisition Lists] nicht zurück'
+description: Der Patch MDVA-44147 behebt das Problem, dass die [!DNL GraphQL]-Anfrage [!UICONTROL Requisition Lists] nicht zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.14 installiert ist. Die Patch-ID lautet MDVA-44147. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
 feature: B2B, GraphQL
 role: Admin
 exl-id: 534c4e45-6521-45c0-ae4e-c60b754f432f
@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '439'
+source-wordcount: '387'
 ht-degree: 0%
 ---
-# MDVA-44147: [!DNL GraphQL] Anfrage gibt [!UICONTROL Requisition Lists] nicht zurück
+# MDVA-44147: [!DNL GraphQL]-Anfrage gibt [!UICONTROL Requisition Lists] nicht zurück
 
-Der Patch MDVA-44147 behebt das Problem, dass [!DNL GraphQL] Anfrage nicht [!UICONTROL Requisition Lists] zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.14 installiert ist. Die Patch-ID lautet MDVA-44147. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
+Der Patch MDVA-44147 behebt das Problem, dass die [!DNL GraphQL]-Anfrage [!UICONTROL Requisition Lists] nicht zurückgibt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.14 installiert ist. Die Patch-ID lautet MDVA-44147. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3-p1
 
@@ -43,66 +44,64 @@ Der Patch MDVA-44147 behebt das Problem, dass [!DNL GraphQL] Anfrage nicht [!UIC
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.2 - 2.4.4
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-[!DNL GraphQL] Anfrage gibt [!UICONTROL Requisition Lists] nicht zurück.
+[!DNL GraphQL]-Anfrage gibt [!UICONTROL Requisition Lists] nicht zurück.
 
 <u>Schritte zur Reproduktion</u>:
 
-1. Navigieren Sie zu **Store** > **Einstellungen** > **Konfiguration** > **Allgemein** > **B2B-Funktionen** und aktivieren Sie **[!UICONTROL Requisition List]**.
-1. Melden Sie sich als Kunde an und fügen Sie dem [[!UICONTROL Requisition List]](https://experienceleague.adobe.com/de/docs/commerce-admin/b2b/requisition-lists/requisition-lists) ein Produkt hinzu.
-1. Erstellen Sie eine [[!UICONTROL Customer Token]](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token/).
+1. Wechseln Sie zu **Store** > **Einstellungen** > **Konfiguration** > **Allgemein** > **B2B-Funktionen** und aktivieren Sie **[!UICONTROL Requisition List]**.
+1. Melden Sie sich als Kunde an und fügen Sie ein Produkt zu [[!UICONTROL Requisition List]](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/requisition-lists/requisition-lists) hinzu.
+1. [[!UICONTROL Customer Token]](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token/) erstellen.
 
    <pre>
     <code class="language-graphql">
-    mutation &lbrace;
+    mutation {
       generateCustomerToken(
         email: "test@gmail.com"
         password: "xxxxxxxx"
-        ) &lbrace;
+        ) {
           token
-        &rbrace;
-      &rbrace;
+        }
+      }
       </code>
       </pre>
 
-1. Verwenden Sie die folgende Abfrage, um alle [!UICONTROL Requisition Lists] vom Kunden abzurufen. Verwenden Sie den **Authorization**-Header mit dem Wert `Bearer <customer_token>`. Weitere Informationen finden Sie im [Kundenabfrage](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/customer/)-Artikel in unserer Entwicklerdokumentation.
+1. Verwenden Sie die folgende Abfrage, um alle [!UICONTROL Requisition Lists] vom Kunden abzurufen. Verwenden Sie die Kopfzeile **Authorization** mit dem Wert `Bearer <customer_token>`. Weitere Informationen finden Sie im Artikel [Kundenabfrage](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/customer/) in unserer Entwicklerdokumentation.
 
    Anfrage:
 
    <pre>
     <code class="language-graphql">
-    query &lbrace;
-      customer &lbrace;
+    query {
+      customer {
         requisition_lists(
           pageSize: 20
-          ) &lbrace;
-            items &lbrace;
+          ) {
+            items {
               uid
               name
               description
-              items(pageSize: 20) &lbrace;
-                items &lbrace;
+              items(pageSize: 20) {
+                items {
                   uid
-                  product &lbrace;
+                  product {
                     uid
                     name
                     sku
                     __typename
-                  &rbrace;
+                  }
                   quantity
-                &rbrace;
+                }
                 total_pages
-              &rbrace;
-            &rbrace;
+              }
+            }
             total_count
-          &rbrace;
-        &rbrace;
-      &rbrace;
+          }
+        }
+      }
       </code>
       </pre>
 
@@ -110,37 +109,37 @@ Der Patch MDVA-44147 behebt das Problem, dass [!DNL GraphQL] Anfrage nicht [!UIC
 
    <pre>
     <code class="language-graphql">
-    &lbrace;
-      "data": &lbrace;
-        "customer": &lbrace;
-          "requisition_lists": &lbrace;
-            "items": &lbrack;
-            &lbrace;
+    {
+      "data": {
+        "customer": {
+          "requisition_lists": {
+            "items": [
+            {
               "uid": "MQ==",
               "name": "Name",
               "description": "Description",
-              "items": &lbrace;
-                "items": &lbrack;
-                &lbrace;
+              "items": {
+                "items": [
+                {
                   "uid": "MQ==",
-                  "product": &lbrace;
+                  "product": {
                     "uid": "MQ==",
                     "name": "Simple 01",
                     "sku": "s00001",
                     "__typename": "SimpleProduct"
-                    &rbrace;,
+                    },
                     "quantity": 1
-                  &rbrace;
-                  &rbrack;,
+                  }
+                  ],
                   "total_pages": 1
-                &rbrace;
-              &rbrace;
-              &rbrack;,
+                }
+              }
+              ],
               "total_count": 1
-            &rbrace;
-          &rbrace;
-        &rbrace;
-      &rbrace;
+            }
+          }
+        }
+      }
       </code>
       </pre>
 
@@ -148,38 +147,38 @@ Der Patch MDVA-44147 behebt das Problem, dass [!DNL GraphQL] Anfrage nicht [!UIC
 
    <pre>
     <code class="language-graphql">
-    query &lbrace;
-      customer &lbrace;
+    query {
+      customer {
         requisition_lists(
           pageSize: 20,
-          filter: &lbrace;
-            uids: &lbrace;
+          filter: {
+            uids: {
               eq: "MQ=="
-            &rbrace;
-          &rbrace;
-          ) &lbrace;
-            items &lbrace;
+            }
+          }
+          ) {
+            items {
               uid
               name
               description
-              items(pageSize: 20) &lbrace;
-                items &lbrace;
+              items(pageSize: 20) {
+                items {
                   uid
-                  product &lbrace;
+                  product {
                     uid
                     name
                     sku
                     __typename
-                  &rbrace;
+                  }
                   quantity
-                &rbrace;
+                }
                 total_pages
-              &rbrace;
-            &rbrace;
+              }
+            }
             total_count
-          &rbrace;
-        &rbrace;
-      &rbrace;
+          }
+        }
+      }
       </code>
       </pre>
 
@@ -195,14 +194,14 @@ Es werden keine Ergebnisse zurückgegeben.
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
-Weitere Informationen zum [!DNL Quality Patches Tool] finden Sie unter:
+Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist, indem Sie die  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool] Handbuch verwenden.
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie anhand der  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in der [!DNL QPT] verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in [!DNL QPT] verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

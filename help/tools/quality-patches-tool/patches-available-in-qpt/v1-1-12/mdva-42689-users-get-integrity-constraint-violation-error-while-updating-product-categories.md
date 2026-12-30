@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-42689: Beim Aktualisieren von Produktkategorien während des Imports wird Benutzern der Fehler „Verletzung der Integritätsbeschränkung“ angezeigt'
-description: Mit dem Patch MDVA-42689 wird das Problem behoben, dass beim Aktualisieren von Produktkategorien während des Imports ein Fehler wegen Verletzung der Integritätsbedingung angezeigt wird. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.12 installiert ist. Die Patch-ID lautet MDVA-42689. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
+description: Mit dem Patch MDVA-42689 wird das Problem behoben, dass beim Aktualisieren von Produktkategorien während des Imports ein Fehler wegen Verletzung der Integritätsbedingung angezeigt wird. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.12 installiert ist. Die Patch-ID lautet MDVA-42689. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.5 behoben wird.
 feature: Categories, Data Import/Export, Products
 role: Admin
 exl-id: 3f81f195-5a95-45f6-8970-403b8398e759
@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '490'
+source-wordcount: '435'
 ht-degree: 0%
 ---
 # MDVA-42689: Beim Aktualisieren von Produktkategorien während des Imports wird Benutzern der Fehler „Verletzung der Integritätsbeschränkung“ angezeigt
@@ -35,7 +36,7 @@ Mit dem Patch MDVA-42689 wird das Problem behoben, dass beim Aktualisieren von P
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.3
 
@@ -43,9 +44,7 @@ Mit dem Patch MDVA-42689 wird das Problem behoben, dass beim Aktualisieren von P
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen Versionen des Quality Patches Tool auf andere Versionen anwendbar werden. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -54,12 +53,12 @@ Adobe Commerce gibt beim Aktualisieren von Produktkategorien während des Import
 <u>Schritte zur Reproduktion</u>:
 
 1. Richten Sie zwei Websites ein.
-1. Erstellen Sie Unterkategorien unter der Stammkategorie mit bis zu zwei Ebenen auf der Kategorieseite. Beispiel: Stammkategorie > &quot;**&quot;** &quot;**Uhren**.
+1. Erstellen Sie Unterkategorien unter der Stammkategorie mit bis zu zwei Ebenen auf der Kategorieseite. Beispiel: Stammkategorie > **Zahnrad** > **Überwachungen**.
 1. Erstellen Sie zwei einfache Produkte und weisen Sie beide Produkte derselben Kategorie **Zahnrad** > **Uhren** zu.
 1. Weisen Sie beiden Websites ein einfaches Produkt zu.
 1. Speichern Sie das Produkt.
 1. Bereiten Sie eine CSV-Datei für den Import vor. Es sollte zwei Produktdatensätze mit verschiedenen Store-Ansichten geben. Eines der Produkte sollte zu diesen beiden Store-Ansichten gehören.
-1. Importieren Sie jetzt die CSV-Datei, indem Sie zu **System** > **Import** > **Entitätstyp** (Produkte) navigieren.
+1. Importieren Sie jetzt die CSV-Datei, indem Sie zu **System** > **Importieren** > **Entitätstyp** (Produkte) navigieren.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -77,14 +76,14 @@ SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1302' for
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zum Quality Patches Tool finden Sie unter:
 
-* [Quality Patches Tool veröffentlicht: ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
-* [Überprüfen Sie im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch &#x200B;](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) Quality Patches Tool verfügbar ist.
+* [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

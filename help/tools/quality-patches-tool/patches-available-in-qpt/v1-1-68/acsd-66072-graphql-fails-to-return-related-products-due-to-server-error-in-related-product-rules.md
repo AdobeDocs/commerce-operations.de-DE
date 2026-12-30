@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 7%
+source-wordcount: '350'
+ht-degree: 8%
 ---
 # ACSD-66072: GraphQL kann verwandte Produkte nicht auf der Produktdetailseite zurückgeben
 
-Mit dem Patch ACSD-66072 wird das Problem behoben, dass verwandte Produkte aufgrund eines internen Serverfehlers bei der Konfiguration von **[!UICONTROL Related Products Rule]** nicht über GraphQL auf der Produktdetailseite zurückgegeben werden. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.68 installiert ist. Die Patch-ID ist ACSD-66072. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.9 behoben wird.
+Mit dem Patch „ACSD-66072“ wird das Problem behoben, dass verwandte Produkte aufgrund eines internen Serverfehlers bei der Konfiguration von **[!UICONTROL Related Products Rule]** nicht über GraphQL auf der Produktdetailseite zurückgegeben werden. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.68 installiert ist. Die Patch-ID ist ACSD-66072. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.9 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6-p8
 
@@ -43,13 +44,11 @@ Mit dem Patch ACSD-66072 wird das Problem behoben, dass verwandte Produkte aufgr
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6 - 2.4.8-p1
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Verwandte Produkte werden aufgrund eines internen Server-Fehlers bei der Konfiguration von **[!UICONTROL Related Products Rule]** nicht über GraphQL auf der Produktdetailseite zurückgegeben.
+Zugehörige Produkte werden aufgrund eines internen Serverfehlers nicht über GraphQL auf der Produktdetailseite zurückgegeben, wenn **[!UICONTROL Related Products Rule]** konfiguriert ist.
 
 <u>Schritte zur Reproduktion</u>:
 
@@ -76,7 +75,7 @@ Verwandte Produkte werden aufgrund eines internen Server-Fehlers bei der Konfigu
    bin/magento cache:clean
    ```
 
-1. Senden Sie eine POST-Anfrage an `../graphql` mit der folgenden Payload:
+1. Senden einer POST-Anfrage an `../graphql` mit der folgenden Payload:
 
    ```graphql
    query getRelatedProductsForProductPage($urlKey: String!) 
@@ -145,7 +144,7 @@ Verwandte Produkte werden aufgrund eines internen Server-Fehlers bei der Konfigu
 
 <u>Erwartete Ergebnisse</u>:
 
-Die Abfrage gibt das zugehörige Produkt zurück (`config1`).
+Die Abfrage gibt das zugehörige Produkt (`config1`) zurück.
 
 <u>Tatsächliche Ergebnisse</u>:
 
@@ -187,7 +186,7 @@ Die Abfrage gibt das zugehörige Produkt zurück (`config1`).
 }
 ```
 
-Die `var/log/exception.log` enthält:
+Die Datei `var/log/exception.log` enthält:
 
 ```text
 report.ERROR: Deprecated Functionality: explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/magento2ee/app/code/Magento/TargetRule/Model/ResourceModel/Index.php on line 557
@@ -197,11 +196,11 @@ report.ERROR: Deprecated Functionality: explode(): Passing null to parameter #2 
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.

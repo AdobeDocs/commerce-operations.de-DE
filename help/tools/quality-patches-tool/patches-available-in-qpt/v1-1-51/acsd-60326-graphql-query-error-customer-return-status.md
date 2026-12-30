@@ -1,6 +1,6 @@
 ---
-title: 'ACSD-60326: Die GraphQL-Abfrage zum [!UICONTROL Returns] des Kunden gibt einen Fehler aus'
-description: Wenden Sie den Patch ACSD-60326 an, um das Adobe Commerce-Problem zu beheben, bei dem in der GraphQL-Abfrage zum [!UICONTROL Returns] ein Fehler auftritt.
+title: 'ACSD-60326: GraphQL-Abfrage zum Status des Kunden [!UICONTROL Returns] gibt einen Fehler aus'
+description: Wenden Sie den Patch „ACSD-60326“ an, um das Adobe Commerce-Problem zu beheben, bei dem in der GraphQL-Abfrage für den Kundenstatus [!UICONTROL Returns] ein Fehler auftritt.
 feature: GraphQL, Returns, Customers
 role: Admin, Developer
 exl-id: 5cfd7e0d-8703-43a0-86d3-e69612347534
@@ -26,18 +26,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '494'
+source-wordcount: '435'
 ht-degree: 0%
 ---
-# ACSD-60326: Die GraphQL-Abfrage zum [!UICONTROL Returns] des Kunden gibt einen Fehler aus
+# ACSD-60326: GraphQL-Abfrage zum Status des Kunden [!UICONTROL Returns] gibt einen Fehler aus
 
-Mit dem Patch ACSD-60326 wird das Problem behoben, dass in der GraphQL-Abfrage zum [!UICONTROL Returns] ein Fehler auftritt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.51 installiert ist. Die Patch-ID ist ACSD-60326. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Der Patch „ACSD-60326“ behebt das Problem, dass in der GraphQL-Abfrage für den Status „Kunde [!UICONTROL Returns]&quot; ein Fehler auftritt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.51 installiert ist. Die Patch-ID ist ACSD-60326. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.6-p2
 
@@ -45,41 +46,39 @@ Mit dem Patch ACSD-60326 wird das Problem behoben, dass in der GraphQL-Abfrage z
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p2
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-GraphQL-Abfrage zum [!UICONTROL Returns] des Kunden gibt einen Fehler aus.
+GraphQL-Abfrage zum Status des Kunden [!UICONTROL Returns] gibt einen Fehler aus.
 
 <u>Schritte zur Reproduktion</u>:
 
 1. Initialisieren einer neuen Instanz mit Beispieldaten
-1. Navigieren Sie in der *[!UICONTROL Admin]* Seitenleiste zu **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Sales]** > **[!UICONTROL RMA Settings]** und setzen Sie **[!UICONTROL Enable RMA on Storefront]** auf *Ja*.
-1. Gehen Sie zu **[!UICONTROL Sales]** > **[!UICONTROL Shipping Settings]** > **[!UICONTROL Origin]** und füllen Sie die Adresse aus.
-1. Ändern Sie das Kennwort für die `roni_cost@example.com`.
-1. Melden Sie sich beim Admin-Bedienfeld an und geben Sie eine Bestellung für die `roni_cost@example.com` mit den folgenden Produkten auf:
+1. Navigieren Sie in der Seitenleiste von *[!UICONTROL Admin]* zu **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Sales]** > **[!UICONTROL RMA Settings]** und setzen Sie **[!UICONTROL Enable RMA on Storefront]** auf *Ja*.
+1. Wechseln Sie zu **[!UICONTROL Sales]** > **[!UICONTROL Shipping Settings]** > **[!UICONTROL Origin]** und geben Sie die Adresse ein.
+1. Ändern Sie das Kennwort für den Kunden `roni_cost@example.com`.
+1. Melden Sie sich beim Admin-Bedienfeld an und geben Sie eine Bestellung für den Kunden `roni_cost@example.com` mit den folgenden Produkten auf:
    * *WSH12-32-Red*
    * *WSH12-32-Purple*
    * *WSH12-32-Green*
 1. *[!UICONTROL Invoice]* und *[!UICONTROL Shipment]* für diese Bestellung erstellen.
-1. Wählen Sie **[!UICONTROL Create Returns]** aus.
-1. Navigieren Sie zu **[!UICONTROL Return Items]** > **[!UICONTROL Add Items]** und:
-   * Wählen Sie *WSH12-32-Red* und *WSH12-32-Purple*
+1. **[!UICONTROL Create Returns]** auswählen.
+1. Wechseln Sie zu **[!UICONTROL Return Items]** > **[!UICONTROL Add Items]** und:
+   * Select *WSH12-32-Red* und *WSH12-32-Purple*
    * Klicken Sie auf **[!UICONTROL Add Selected Products to returns]**:
-     * **[!UICONTROL Requested]** = *1*
-     * Setzen Sie **[!UICONTROL Return Reason]** auf *Out of Service*
-     * **[!UICONTROL Item Condition]** auf *Geöffnet*
-     * **[!UICONTROL Resolution]** auf *Rückerstattung*
+     * Satz **[!UICONTROL Requested]** = *1*
+     * **[!UICONTROL Return Reason]** auf *außer Dienst* setzen
+     * **[!UICONTROL Item Condition]** auf *Geöffnet* festlegen
+     * **[!UICONTROL Resolution]** auf *Rückerstattung* setzen
    * Klicken Sie auf **[!UICONTROL Submit Returns]**.
 1. Öffnen Sie **[!UICONTROL Returns]** und wählen Sie links **[!UICONTROL Return Items]** aus.
-   * Setzen Sie **[!UICONTROL Authorized]** für beide *=* 1
-   * **[!UICONTROL Status]** als *Autorisiert* für *WSH12-32-Purple*
-   * Legen Sie **[!UICONTROL Status]** als *Verweigert* für *WSH12-32-Red* fest
-   * **[!UICONTROL Save]** klicken
+   * Satz **[!UICONTROL Authorized]** = *1* für beide Produkte
+   * **[!UICONTROL Status]** als *Autorisiert* für *WSH12-32-Purple* festlegen
+   * **[!UICONTROL Status]** als *Verweigert* für *WSH12-32-Red* festlegen
+   * Klicken **[!UICONTROL Save]**
 1. Erstellen Sie eine neue Bestellung mit denselben Produkten.
-1. Erstellen Sie einen *[!UICONTROL Invoice]*, einen *[!UICONTROL Shipment]* und einen *[!UICONTROL Returns]* für dieselben Produkte. Autorisieren Sie beide und fahren Sie bis zum Ende des [!UICONTROL Returns] fort.
+1. Erstellen Sie *[!UICONTROL Invoice]*, *[!UICONTROL Shipment]* und *[!UICONTROL Returns]* für dieselben Produkte. Autorisieren Sie beide und fahren Sie bis zum Ende des Prozesses [!UICONTROL Returns] fort.
 1. Generieren Sie ein Kunden-Token mithilfe der folgenden GraphQL-Abfrage:
 
    ```GraphQL
@@ -164,14 +163,14 @@ Die Abfrage gibt einen internen Server-Fehler zurück:
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool] Veröffentlicht: Ein neues Tool zur Selbstbedienung hochwertiger Patches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) der Support-Wissensdatenbank.
-* [Überprüfen Sie, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) mithilfe von im [!UICONTROL Quality Patches Tool].
+* [[!DNL Quality Patches Tool] Freigegeben: Ein neues Tool zur Selbstbedienung hochwertiger Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
+* [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].

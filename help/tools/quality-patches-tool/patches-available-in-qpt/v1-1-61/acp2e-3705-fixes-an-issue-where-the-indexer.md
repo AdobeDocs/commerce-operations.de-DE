@@ -24,22 +24,23 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '341'
+source-wordcount: '282'
 ht-degree: 0%
 ---
-# ACP2E-3705: `indexer_update_all_views` Cron-Ausführung schlägt fehl, wenn `MAGE_INDEXER_THREADS_COUNT` festgelegt wird
+# ACP2E-3705: `indexer_update_all_views` Cron-Ausführung schlägt fehl, wenn `MAGE_INDEXER_THREADS_COUNT` festgelegt ist
 
 >[!NOTE]
 >
->Dieser Patch ersetzt den [ACSD-64112](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-59/acsd-64112-indexer-update-all-views-cron-execution-fails.md) für die Versionen 2.4.7 und höher.
+>Dieser Patch ersetzt das [ACSD-64112](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-59/acsd-64112-indexer-update-all-views-cron-execution-fails.md) für die Versionen 2.4.7 und höher.
 
-Mit dem Patch ACP2E-3705 wird das Problem behoben, dass die `indexer_update_all_views` Cron-Ausführung fehlschlägt, wenn `MAGE_INDEXER_THREADS_COUNT` festgelegt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.61 installiert ist. Die Patch-ID lautet ACP2E-3705. Dieses Problem wird voraussichtlich in Adobe Commerce 2.4.9 behoben.
+Mit dem Patch ACP2E-3705 wird das Problem behoben, dass die Ausführung von `indexer_update_all_views` Cron fehlschlägt, wenn `MAGE_INDEXER_THREADS_COUNT` festgelegt ist. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.61 installiert ist. Die Patch-ID lautet ACP2E-3705. Dieses Problem wird voraussichtlich in Adobe Commerce 2.4.9 behoben.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p4
 
@@ -47,20 +48,18 @@ Mit dem Patch ACP2E-3705 wird das Problem behoben, dass die `indexer_update_all_
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7 - 2.4.7-p4
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches suchen](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de). Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
-Die `indexer_update_all_views` Cron-Ausführung schlägt fehl, wenn `MAGE_INDEXER_THREADS_COUNT` auf einen Wert größer als *2* festgelegt ist, was sich speziell auf den [!UICONTROL Customer Segments]-Indexer mit aktiviertem B2B auswirkt.
+Die `indexer_update_all_views` Cron-Ausführung schlägt fehl, wenn `MAGE_INDEXER_THREADS_COUNT` auf einen Wert größer als *2* eingestellt ist, was sich speziell auf den [!UICONTROL Customer Segments]-Indexer mit aktiviertem B2B auswirkt.
 
 <u>Schritte zur Reproduktion</u>:
 
 1. QPT-Patch anwenden [ACSD-64112](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-59/acsd-64112-indexer-update-all-views-cron-execution-fails.md).
-1. Navigieren Sie zu **[!UICONTROL Admin]** > **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Category permissions]**.
+1. Wechseln Sie zu **[!UICONTROL Admin]** > **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Catalog]** > **[!UICONTROL Category permissions]**.
 1. **[!UICONTROL Category Permissions]** aktivieren.
-1. Stellen Sie die folgenden Indexer auf den **[!UICONTROL Update on Schedule]** ein:
+1. Setzen Sie die folgenden Indexer auf den Modus **[!UICONTROL Update on Schedule]**:
 
    ```shell
    bin/magento indexer:set-mode schedule catalogpermissions_category catalogpermissions_product
@@ -68,8 +67,8 @@ Die `indexer_update_all_views` Cron-Ausführung schlägt fehl, wenn `MAGE_INDEXE
 
 1. Erstellen Sie einige Produkte und weisen Sie sie einer Kategorie zu.
 1. Führt eine vollständige Neuindizierung durch.
-1. Wechseln Sie zu einer Kategorie und legen Sie **[!UICONTROL Category Permissions]** fest.
-1. Führen Sie `indexer_update_all_views` Cron-Auftrag mit `MAGE_INDEXER_THREADS_COUNT` auf *8* aus.
+1. Zu einer Kategorie gehen und **[!UICONTROL Category Permissions]** festlegen.
+1. `indexer_update_all_views` Cron-Auftrag ausführen, bei dem `MAGE_INDEXER_THREADS_COUNT` auf *8* gesetzt ist.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -77,7 +76,7 @@ Die Neuindizierung wird fehlerfrei abgeschlossen.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-Der `indexer_update_all_views` Cron-Vorgang stößt auf den folgenden Fehler:
+Beim Cron-Vorgang `indexer_update_all_views` tritt der folgende Fehler auf:
 
 ```text
 Magento\Framework\DB\Adapter\TableNotFoundException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'magento.catalogpermissions_category_cl__tmp67acb6582cec12_69065236' doesn't exist, query was: SELECT MAX(id) as max, COUNT(*) as cnt FROM (SELECT `catalogpermissions_category_cl__tmp67acb6582cec12_69065236`.* FROM
@@ -88,12 +87,12 @@ Magento\Framework\DB\Adapter\TableNotFoundException: SQLSTATE[42S02]: Base table
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool].
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
 * Adobe Commerce in Cloud-Infrastruktur: Upgrades und Patches > Anwenden von Patches im Handbuch zu Commerce in Cloud-Infrastruktur .
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch.
 * [Neuindizierung im Parallelmodus](/help/configuration/cli/manage-indexers.md#reindexing-in-parallel-mode) im Commerce-Konfigurationshandbuch.

@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-65127: Die JavaScript-Minimierung im Produktionsmodus verursacht [!DNL TinyMCE] 6 Fehler im Browser'
-description: Wenden Sie den ACSD-65127-Patch an, um das Adobe Commerce-Problem zu beheben, bei dem die Aktivierung der JavaScript-Minimierung im Produktionsmodus dazu geführt hat, dass [!DNL TinyMCE] 6 Fehler in der Browser-Konsole generiert hat, die die Funktionalität und das Benutzererlebnis beeinträchtigen.
+description: Wenden Sie den Patch ACSD-65127 an, um das Adobe Commerce-Problem zu beheben, bei dem die Aktivierung der JavaScript-Minimierung im Produktionsmodus dazu führte, dass [!DNL TinyMCE] 6 Fehler in der Browser-Konsole generierte, die die Funktionalität und das Benutzererlebnis beeinträchtigten.
 feature: Page Builder, Page Content
 role: Admin, Developer
 exl-id: c878d5a4-8059-4bfc-93a8-0a9606e866fc
@@ -24,18 +24,19 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '363'
+source-wordcount: '304'
 ht-degree: 0%
 ---
 # ACSD-65127: Die JavaScript-Minimierung im Produktionsmodus verursacht [!DNL TinyMCE] 6 Fehler im Browser
 
-Der Patch ACSD-65127 behebt das Problem, dass durch die Aktivierung der JavaScript-Minimierung im Produktionsmodus [!DNL TinyMCE] 6 Fehler in der Browser-Konsole generiert, die die Funktionalität und das Benutzererlebnis beeinträchtigen. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64 installiert ist. Die Patch-ID ist ACSD-65127. Beachten Sie, dass dieses Problem in Adobe Commerce 2.4.8 behoben wurde.
+Der Patch „ACSD-65127“ behebt das Problem, dass durch die Aktivierung der JavaScript-Minimierung im Produktionsmodus [!DNL TinyMCE] 6 Fehler in der Browser-Konsole generiert wurden, die die Funktionalität und das Benutzererlebnis beeinträchtigten. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64 installiert ist. Die Patch-ID ist ACSD-65127. Beachten Sie, dass dieses Problem in Adobe Commerce 2.4.8 behoben wurde.
 
 ## Betroffene Produkte und Versionen
 
-**Der Patch wird für die Adobe Commerce-Version erstellt:**
+**Der Patch wird für Adobe Commerce-Version:** erstellt
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.7-p4
 
@@ -43,9 +44,7 @@ Der Patch ACSD-65127 behebt das Problem, dass durch die Aktivierung der JavaScri
 
 * Adobe Commerce (alle Bereitstellungsmethoden) 2.4.4 - 2.4.7-p5
 
->[!NOTE]
->
->Der Patch könnte mit neuen [!DNL Quality Patches Tool]-Versionen auch für andere Versionen gelten. Um zu überprüfen, ob der Patch mit Ihrer Adobe Commerce-Version kompatibel ist, aktualisieren Sie das `magento/quality-patches` auf die neueste Version und überprüfen Sie die Kompatibilität auf der Seite [[!DNL Quality Patches Tool]: Nach Patches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) . Verwenden Sie die Patch-ID als Suchbegriff, um den Patch zu finden.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problem
 
@@ -63,7 +62,7 @@ Die Aktivierung der JavaScript-Minimierung im Produktionsmodus führte dazu, das
 
    >[!NOTE]
    >
-   >Es wird von Adobe nicht empfohlen, **[!UICONTROL Merge JavaScript Files]** zu aktivieren. Siehe [Zusammenführen von JS-Dateien (nicht empfohlen)](/help/implementation-playbook/best-practices/development/optimize-css-js-files.md#merge-js-files).
+   >Die Aktivierung von **[!UICONTROL Merge JavaScript Files]** wird von Adobe nicht empfohlen. Siehe [Zusammenführen von JS-Dateien (nicht empfohlen)](/help/implementation-playbook/best-practices/development/optimize-css-js-files.md#merge-js-files).
 
 1. Produktionsmodus aktivieren.
 
@@ -71,7 +70,7 @@ Die Aktivierung der JavaScript-Minimierung im Produktionsmodus führte dazu, das
 bin/magento deploy:mode:set production
 ```
 
-1. Navigieren Sie in der Admin -Seitenleiste zu **[!UICONTROL Catalog]** > **[!UICONTROL Products]**. Klicken Sie auf **[!UICONTROL Edit]** eines der aufgelisteten Produkte, blättern Sie nach unten zu **[!UICONTROL Content]** und wählen Sie **[!UICONTROL Show Editor]** aus.
+1. Navigieren Sie in der Admin-Seitenleiste zu **[!UICONTROL Catalog]** > **[!UICONTROL Products]**. Klicken Sie auf **[!UICONTROL Edit]** für ein aufgelistetes Produkt, blättern Sie nach unten zu **[!UICONTROL Content]** und wählen Sie **[!UICONTROL Show Editor]** aus.
 
 <u>Erwartete Ergebnisse</u>:
 
@@ -79,17 +78,17 @@ Keine JS-Fehler in der Browser-Konsole.
 
 <u>Tatsächliche Ergebnisse</u>:
 
-*404*-Fehler in der Browser-Konsole für die JS-`tiny_mce_6/plugins/help/js/i18n/keynav/en.js`.
+*404*-Fehler in der Browser-Konsole für JS `tiny_mce_6/plugins/help/js/i18n/keynav/en.js`.
 
 ## Patch anwenden
 
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
-* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > &#x200B;](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur
+* Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur
 
 ## Verwandtes Lesen
 
 Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 
-* [[!DNL Quality Patches Tool]: Ein Self-Service-Tool für hochwertige Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch
+* [[!DNL Quality Patches Tool]: Ein Selbstbedienungs-Tool für Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) im Tools-Handbuch
