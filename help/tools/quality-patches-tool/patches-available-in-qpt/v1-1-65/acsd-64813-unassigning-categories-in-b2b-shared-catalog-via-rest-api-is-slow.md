@@ -60,7 +60,7 @@ Die Zuweisung von Kategorien in einem [!DNL B2B] freigegebenen Katalog über die
 
 1. **[!UICONTROL B2B]**, **[!UICONTROL Company]** und **[!UICONTROL Shared Catalog]** aktivieren.
 1. Generieren Sie 30.000 aktive, vorrätige Produkte.
-1. Erstellen Sie einen [benutzerdefinierten freigegebenen Katalog](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls) und weisen Sie ihm alle Produkte zu.
+1. Erstellen Sie einen [benutzerdefinierten freigegebenen Katalog](https://experienceleague.adobe.com/de/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls) und weisen Sie ihm alle Produkte zu.
 1. Erstellen Sie eine neue Kategorie unter der standardmäßigen Stammkategorie und weisen Sie ihr einige Produkte zu.
 1. Verwenden Sie das Admin-Token, um den REST-API-Endpunkt `rest/all/V1/sharedCatalog/<shared_catalog_id>/assignCategories` mit der neuen Kategorie-ID aufzurufen.
 
@@ -97,7 +97,7 @@ Die Ausführung dauert etwa 30 Minuten oder führt zu einem Zeitüberschreitungs
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
 * Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 

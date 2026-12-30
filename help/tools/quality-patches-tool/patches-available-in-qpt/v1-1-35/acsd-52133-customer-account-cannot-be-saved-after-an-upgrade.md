@@ -29,7 +29,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Dieser Patch wird aufgrund eines Konflikts mit dem Sicherheits-Patch [APSB25-08](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-27149) nicht mehr unterstützt.
+>Dieser Patch wird aufgrund eines Konflikts mit dem Sicherheits-Patch [APSB25-08](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-27149) nicht mehr unterstützt.
 
 Mit dem Patch ACSD-52133 wird das Problem behoben, dass ein Kundenkonto nach einem Upgrade nicht gespeichert werden kann. Dieser Patch ist verfügbar, wenn [!DNL Quality Patches Tool (QPT)] 1.1.35 installiert ist. Die Patch-ID ist ACSD-52133. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.7 behoben wird.
 
@@ -83,7 +83,7 @@ Der Kunde wurde erfolgreich und fehlerfrei gespeichert.
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
 * Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur
 
 ## Verwandtes Lesen
 

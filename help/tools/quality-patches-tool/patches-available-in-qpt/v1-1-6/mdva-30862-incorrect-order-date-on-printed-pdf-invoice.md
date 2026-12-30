@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-30862: Falsches Bestelldatum auf gedruckter PDF-Rechnung'
-description: Der Patch MDVA-30862 behebt das Problem, dass ein falsches Bestelldatum auf der PDF-Rechnung gedruckt wird. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.6 installiert ist. Die Patch-ID lautet MDVA-30862. Beachten Sie, dass das Problem in Adobe Commerce 2.4.0 behoben wurde.
+description: Der Patch MDVA-30862 behebt das Problem, dass ein falsches Bestelldatum auf der PDF-Rechnung gedruckt wird. Dieser Patch ist verfügbar, wenn das [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/de/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.6 installiert ist. Die Patch-ID lautet MDVA-30862. Beachten Sie, dass das Problem in Adobe Commerce 2.4.0 behoben wurde.
 feature: Invoices, Orders
 role: Admin
 exl-id: 26ecf821-61e7-4e30-8ee4-66134e84a9dd
@@ -72,4 +72,4 @@ Weitere Informationen zum Quality Patches Tool finden Sie unter:
 * [Tool für Qualitäts-Patches veröffentlicht: Ein neues Tool zur Selbstbedienung von Qualitäts-Patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) in der Support-Wissensdatenbank.
 * [Überprüfen Sie mithilfe des Quality Patches Tool](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!DNL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

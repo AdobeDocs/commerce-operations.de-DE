@@ -27,7 +27,7 @@ ht-degree: 0%
 ---
 # ACSD-60590: Leistungssteigerung bei der Erstellung aggregierter täglicher Bestseller-Berichte
 
-Mit dem Patch ACSD-60590 wird das Problem behoben, dass die Erstellung des aggregierten Tagesberichts für Bestseller bei einer großen Anzahl von aufgegebenen Bestellungen viel Zeit in Anspruch nimmt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.52 installiert ist. Die Patch-ID ist ACSD-60590. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Mit dem Patch ACSD-60590 wird das Problem behoben, dass die Erstellung des aggregierten Tagesberichts für Bestseller bei einer großen Anzahl von aufgegebenen Bestellungen viel Zeit in Anspruch nimmt. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=de) 1.1.52 installiert ist. Die Patch-ID ist ACSD-60590. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
@@ -80,4 +80,4 @@ Weitere Informationen zu [!DNL Quality Patches Tool] finden Sie unter:
 * [Überprüfen Sie mithilfe von  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) im [!UICONTROL Quality Patches Tool]-Handbuch, ob für Ihr Adobe Commerce-Problem ein Patch verfügbar ist.
 
 
-Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) im Handbuch [!DNL Quality Patches Tool].
+Weitere Informationen zu anderen in QPT verfügbaren Patches finden Sie unter [[!DNL Quality Patches Tool]: Suchen nach Patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=de) im Handbuch [!DNL Quality Patches Tool].

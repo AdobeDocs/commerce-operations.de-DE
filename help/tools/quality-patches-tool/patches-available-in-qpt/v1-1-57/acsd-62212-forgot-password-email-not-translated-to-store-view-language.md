@@ -30,7 +30,7 @@ ht-degree: 0%
 ---
 # ACSD-62212: *[!UICONTROL Forgot Password]* E-Mail nicht in die Ansichtssprache des Speichers übersetzt
 
-Mit dem Patch „ACSD-62212“ wird das Problem behoben, dass der Inhalt der E-Mail *[!UICONTROL Forgot Password]* nicht in die Sprache der Store-Ansicht übersetzt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.57 installiert ist. Die Patch-ID ist ACSD-62212. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Mit dem Patch „ACSD-62212“ wird das Problem behoben, dass der Inhalt der E-Mail *[!UICONTROL Forgot Password]* nicht in die Sprache der Store-Ansicht übersetzt wird. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=de) 1.1.57 installiert ist. Die Patch-ID ist ACSD-62212. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
@@ -84,7 +84,7 @@ In der E-Mail konnte Folgendes beobachtet werden:
 Verwenden Sie je nach Bereitstellungsmethode die folgenden Links, um einzelne Patches anzuwenden:
 
 * Adobe Commerce oder Magento Open Source On-Premise: [[!DNL Quality Patches Tool] > Nutzung](/help/tools/quality-patches-tool/usage.md) im [!DNL Quality Patches Tool]-Handbuch.
-* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
+* Adobe Commerce in Cloud-Infrastruktur: [Upgrades und Patches > Patches anwenden](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) im Handbuch zu Commerce in Cloud-Infrastruktur.
 
 ## Verwandtes Lesen
 

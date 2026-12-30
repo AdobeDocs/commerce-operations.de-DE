@@ -30,7 +30,7 @@ ht-degree: 0%
 ---
 # ACSD-62635: In [!DNL GraphQL] werden Produkte, die sich auf mehrere Stores beziehen, falsch angezeigt
 
-Der Patch „ACSD-62635“ behebt das Problem, dass Produkte, die sich auf mehrere Stores beziehen, in der Produktabfrage [!DNL GraphQL] nicht ordnungsgemäß angezeigt werden. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.57 installiert ist. Die Patch-ID ist ACSD-62635. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Der Patch „ACSD-62635“ behebt das Problem, dass Produkte, die sich auf mehrere Stores beziehen, in der Produktabfrage [!DNL GraphQL] nicht ordnungsgemäß angezeigt werden. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=de) 1.1.57 installiert ist. Die Patch-ID ist ACSD-62635. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
