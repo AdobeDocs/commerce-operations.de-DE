@@ -32,7 +32,7 @@ ht-degree: 0%
 ---
 # ACSD-60584: Ein für eine Website erstelltes Zugriffstoken darf auf Informationen auf anderen Websites zugreifen
 
-Mit dem Patch ACSD-60584 wird das Problem behoben, dass das für den Benutzer auf einer Website erstellte Zugriffstoken auf Kundeninformationen auf anderen Websites zugreifen oder diese ändern darf. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.53 installiert ist. Die Patch-ID ist ACSD-60584. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
+Mit dem Patch ACSD-60584 wird das Problem behoben, dass das für den Benutzer auf einer Website erstellte Zugriffstoken auf Kundeninformationen auf anderen Websites zugreifen oder diese ändern darf. Dieser Patch ist verfügbar, wenn [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=de) 1.1.53 installiert ist. Die Patch-ID ist ACSD-60584. Beachten Sie, dass das Problem voraussichtlich in Adobe Commerce 2.4.8 behoben wird.
 
 ## Betroffene Produkte und Versionen
 
